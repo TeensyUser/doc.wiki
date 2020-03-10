@@ -33,13 +33,22 @@
      <li> [[TeensyStep]] </li>
      <li> [[TeensyTimerTool]] </li>
      <li><details>
-          <summary>Audio</summary>
-          <ul>
-            <li> [[Audio]]</li>
-            <li> [[XXX]]</li>
-            <li> [[YYY]] </li>         
-          </ul>
-        </details></li>
+        <summary>Encoders</summary>
+        <ul>
+          <li> [[Encoder]]</li>
+          <li> [[HWEncode]]</li>
+          <li> [[Multiplexed Encoders]]</li>
+          <li> [[Encoder Simulator] </li>         
+        </ul>
+     </details></li>
+     <li><details>
+        <summary>Audio</summary>
+        <ul>
+          <li> [[Audio]]</li>
+          <li> [[XXX]]</li>
+          <li> [[YYY]] </li>         
+        </ul>
+     </details></li>
   </ul>
 </details>
 
