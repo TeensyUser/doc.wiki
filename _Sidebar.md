@@ -5,7 +5,6 @@
   <ul>
     <li>[[Board types]]</li>
     <li>[[Datasheets]]</li>
-    <li>[[Uploaders]]</li>
   </ul>
 </details>  
 
@@ -42,6 +41,7 @@
      <li> [[PlatformIO]] </li>
      <li> [[VisualTeensy]] </li>
      <li> [[TSet]] </li>
+     <li>[[Uploaders]]</li>
   </ul>
 </details>
 
