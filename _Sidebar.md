@@ -5,6 +5,7 @@
   <ul>
     <li>[[Board types]]</li>
     <li>[[Datasheets]]</li>
+    <li>[[Breakout Boards]]
   </ul>
 </details>  
 
