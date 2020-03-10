@@ -1,5 +1,5 @@
 ## Teensy 3.X
-- Breakouts from Loglows Tindie page https://www.tindie.com/stores/loglow/
+- Loglows Teensy Tindie page https://www.tindie.com/browse/teensy/
 - YY
 
 ## Teensy 4.0
