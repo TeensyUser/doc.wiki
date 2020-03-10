@@ -17,7 +17,7 @@ https://github.com/luni64/EncPlex
 
 ![MPX_4067](https://github.com/luni64/EncPlex/blob/master/extras/Boards/ENCODER_BOARD/3d.jpg)
 
-** 74165 Shift Register Board**
+**74165 Shift Register Board**
 
 ![MPX_74165](https://github.com/luni64/EncPlex/blob/master/extras/Boards/MPX_74165/MPX_74165_3d.jpg)
 
