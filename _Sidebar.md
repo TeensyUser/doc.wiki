@@ -16,7 +16,7 @@
         <summary>USB-Serial</summary>
         <ul>
           <li> [[Setup Serial]]</li>
-          <li> [[PC <-> Teensy]]</li>
+          <li> [[Talk with the PC]]</li>
           <li> [[Multiple Serials]]</li>
         </ul>
      </details></li>
