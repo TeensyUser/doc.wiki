@@ -1,4 +1,4 @@
-**[[Home|Teensy-Users-WIKI]]**
+**[[Home]]**
 
 <details>
 <summary>Basics</summary>
