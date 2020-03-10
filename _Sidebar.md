@@ -28,6 +28,7 @@
 <details>
   <summary>Libraries</summary>
   <ul>
+     <li> [[Audio]]</li>
      <li> [[MTP]]</li>
      <li> [[TeensyStep]] </li>
      <li> [[TeensyTimerTool]] </li>
