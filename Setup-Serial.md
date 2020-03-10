@@ -33,7 +33,7 @@ This code works nicely but if you do not connect the Teensy to an USB Host the `
 ```c++
 void setup()
 {
-   while(!Serial && millis() < 500){}  //wait (at most 500 ms) until the connection to the PC is established 
+   while(!Serial && millis() < 1000){}  //wait (at most 1000 ms) until the connection to the PC is established 
    Serial.println("Start");
 }
 
