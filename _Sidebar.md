@@ -27,6 +27,13 @@
 </details>
 
 <details>
+  <summary>Displays</summary>
+  <ul>
+     <li> [[ILI9341]]</li>    
+  </ul>
+</details>
+
+<details>
   <summary>Libraries</summary>
   <ul>     
      <li> [[MTP]]</li>
