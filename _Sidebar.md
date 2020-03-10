@@ -12,7 +12,14 @@
 <details>
   <summary>PC Communication</summary>
   <ul>
-     <li> [[Serial]]</li>
+     <li><details>
+        <summary>USB-Serial</summary>
+        <ul>
+          <li> [[Setup Serial]]</li>
+          <li> [[PC Communication]]</li>
+          <li> [[Multiple Serials]]</li>
+        </ul>
+     </details></li>
      <li> [[HID]] </li>
   </ul>
 </details>
