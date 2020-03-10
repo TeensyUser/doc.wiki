@@ -27,9 +27,11 @@
 
 <details>
   <summary>Libraries</summary>
-  <ul>
-     <li> 
-        <details>
+  <ul>     
+     <li> [[MTP]]</li>
+     <li> [[TeensyStep]] </li>
+     <li> [[TeensyTimerTool]] </li>
+     <li><details>
           <summary>Audio</summary>
           <ul>
             <li> [[Audio]]</li>
@@ -37,9 +39,6 @@
             <li> [[YYY]] </li>         
           </ul>
         </details></li>
-     <li> [[MTP]]</li>
-     <li> [[TeensyStep]] </li>
-     <li> [[TeensyTimerTool]] </li>
   </ul>
 </details>
 
