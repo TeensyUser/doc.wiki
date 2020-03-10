@@ -80,7 +80,7 @@
 <details>
   <summary>Troubleshooting</summary>
   <ul>    
-     <li>[[XXX]]</li>
+     <li>[[FAQ]]</li>
   </ul>
 </details>
 
