@@ -2,41 +2,46 @@
 
 <details>
 <summary>Basics</summary>
-<ul>
-  <li>[[Datasheets]]</li>
-  <li>[[Uploaders]]</li>
-</ul>
+  <ul>
+    <li>[[Board types]]</li>
+    <li>[[Datasheets]]</li>
+    <li>[[Uploaders]]</li>
+  </ul>
 </details>  
 
 <details>
-<summary>PC Communication</summary>
-<ul>
-<li> [[Serial]]</li>
-<li> [[HID]] </li>
-</ul>
+  <summary>PC Communication</summary>
+  <ul>
+     <li> [[Serial]]</li>
+     <li> [[HID]] </li>
+  </ul>
 </details>
 
-<summary>Connecting Peripherals
-- [[I2C]]
-- [[SPI]]
-- [[CAN]]
+<details>
+  <summary>PC Connecting Peripherals</summary>
+  <ul>
+     <li> [[I2C]]</li>
+     <li> [[SPI]] </li>
+     <li> [[CAN]] </li>
+  </ul>
+</details>
 
 <details>
-<summaryBasi</summary>
-<ul>
-  <li>[[Datasheets]]</li>
-  <li>[[Uploaders]]</li>
-</ul>
-</details>  
+  <summary>Libraries</summary>
+  <ul>
+     <li> [[MTP]]</li>
+     <li> [[TeensyStep]] </li>
+     <li> [[TeensyTimerTool]] </li>
+  </ul>
+</details>
 
-**Libraries**
-- [[MTP]]
-- [[TeensyStep]]
-- [[TeensyTimerTool]]
-
-**CH2**
 <details>
-<summary>More Pages</summary>
-- [[Page 1]]
-- [[Page 2]]
-</details>  
+  <summary>Build Systems</summary>
+  <ul>
+     <li> [[Arduino IDE]]</li>
+     <li> [[PlatformIO]] </li>
+     <li> [[VisualTeensy]] </li>
+     <li> [[TSet]] </li>
+  </ul>
+</details>
+
