@@ -36,9 +36,9 @@
         <summary>Encoders</summary>
         <ul>
           <li> [[Encoder]]</li>
-          <li> [[HWEncode]]</li>
+          <li> [[Quad Encoder]]</li>
           <li> [[Multiplexed Encoders]]</li>
-          <li> [[Encoder Simulator] </li>         
+          <li> [[Simulator]] </li>         
         </ul>
      </details></li>
      <li><details>
