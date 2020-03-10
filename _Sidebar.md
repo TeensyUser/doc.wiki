@@ -18,7 +18,7 @@
 </details>
 
 <details>
-  <summary>PC Connecting Peripherals</summary>
+  <summary>Connecting Peripherals</summary>
   <ul>
      <li> [[I2C]]</li>
      <li> [[SPI]] </li>
