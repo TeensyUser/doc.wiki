@@ -74,10 +74,5 @@
   </ul>
 </details>
 
-<details>
-  <summary>Troubleshooting</summary>
-  <ul>    
-     <li>[[FAQ]]</li>
-  </ul>
-</details>
+[[FAQ]]
 
