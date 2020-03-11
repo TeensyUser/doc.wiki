@@ -1,9 +1,14 @@
 ## Teensy 3.X
 - Loglows Teensy Tindie page https://www.tindie.com/browse/teensy/
 - YY
+- OSH park PCB to access Teensy 3.2 bottom pads from FrankB (https://oshpark.com/shared_projects/cYQjHdCu)
+- OSH park PCB to access Teensy 3.5/3.6 bottom pads from W7PUA (https://oshpark.com/shared_projects/H0aJfAiW)
+- pcbs.io PCB to convert Teensy 3.5/3.6 pinout to Teensy 3.2 from FrankB (https://pcbs.io/share/8gXO3)
+- Burgess World tindie.com store for Arduino shield for Teensy 3.2, ESP8266 wifi, bluetooth (https://www.tindie.com/products/cburgess129/arduino-teensy-v44-with-wifibluetoothnrf24l01/)
 
 ## Teensy 4.0
 - PJRC has this list [breakout-board-for-teensy-4-0](https://www.pjrc.com/breakout-board-for-teensy-4-0/)
+- Burgess World tindie.com store for Arduino shield for Teensy 4.0, ESP8266 wifi, bluetooth (https://www.tindie.com/products/cburgess129/arduino-teensy4-teensy-40-expansion-board/?pt=ac_prod_search)
 
 ### Trainer4edu/FRDM Teensy 4.0 boards:
 - Information: (https://www.trainer4edu.com/edubase_teensy/frdm_4236.html)
