@@ -72,7 +72,7 @@ void loop()
 }
 ```
 
-This code works nicely but if you do not connect the Teensy to an USB Host the ```while(!Serial){}``` will wait forever and the rest of your code will never start, which can be very confusing. To allow for start even if no PC is connected you can add a timeout the connection checking: 
+This code works nicely but if you do not connect the Teensy to an USB Host the ```while(!Serial){}``` will wait forever and the rest of your code will never start, which can be very confusing. To avoid this you can add a timeout the connection checking as shown below:
 
 ```c++
 void setup()
