@@ -1,0 +1,1 @@
+* PJRC.com has a useful tutorial: [Better SPI Bus Design in 3 Steps](https://www.pjrc.com/better-spi-bus-design-in-3-steps/)
