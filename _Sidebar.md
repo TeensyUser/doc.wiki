@@ -10,7 +10,7 @@
 </details>  
 
 <details>
-  <summary>PC Communication</summary>
+  <summary>Interfaces</summary>
   <ul>
      <li><details>
         <summary>USB-Serial</summary>
@@ -19,17 +19,12 @@
           <li> [[Talk with the PC]]</li>
           <li> [[Multiple Serials]]</li>
         </ul>
-     </details></li>
-     <li> [[HID]] </li>
-  </ul>
-</details>
-
-<details>
-  <summary>Connecting Peripherals</summary>
-  <ul>
+     </details></li>  
+     <li> [[UART]] </li>
      <li> [[I2C]]</li>
      <li> [[SPI]] </li>
      <li> [[CAN]] </li>
+     <li> [[HID]] </li>
   </ul>
 </details>
 
@@ -42,6 +37,14 @@
 
 <details>
   <summary>MIDI</summary>
+  <ul>
+     <li> [[Introduction]]</li>    
+     <li> [[TBD]]</li>  
+     <li> [[TBD]]</li> 
+  </ul>
+</details>
+<details>
+  <summary>Audio</summary>
   <ul>
      <li> [[Introduction]]</li>    
      <li> [[TBD]]</li>  
