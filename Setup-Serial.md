@@ -40,10 +40,6 @@ void setup()
 void loop()
 {
 }
-```
-
-### Hardware Serial
-TBD
 
 ### Misc notes on ARM Teensy USB Serial when it is compiled in:
 * Teensy uses native USB hardware - not a converter chip
@@ -51,3 +47,7 @@ TBD
 * Teensy is ready to use in less than 300 ms - but waits until then to enter setup()
 * Using "Serial.begin(115200);" is optional and USB has begun before setup() entry
 * As indicated the Host for Teensy device may never connect, or take some time after setup() entry
+```
+
+### Hardware Serial
+TBD
