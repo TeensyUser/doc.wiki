@@ -83,7 +83,7 @@
      <li> [[PCB Fabs]] </li>
      <li> [[Useful Parts]] </li>     
      <li> [[Vendors]] </li>
-     <li> [[Teensy 40: SPDIF in and Audioshield]] </li>     
+     <li> [[Teensy 40 SPDIF in and Audioshield]] </li>     
   </ul>
 </details>
 
