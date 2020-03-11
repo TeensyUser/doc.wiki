@@ -7,3 +7,5 @@ VisualTeensy is open source and is published under the MIT Licence.
 GitHub repository: https://github.com/luni64/VisualTeensy   
 Download binaries: https://github.com/luni64/VisualTeensy/releases
 
+![VisualTeensy](https://github.com/luni64/VisualTeensy/raw/master/media/quickStart.jpg)
+
