@@ -41,28 +41,22 @@
 </details>
 
 <details>
+  <summary>MIDI</summary>
+  <ul>
+     <li> [[Introduction]]</li>    
+     <li> [[TBD]]</li>  
+     <li> [[TBD]]</li> 
+  </ul>
+</details>
+
+<details>
   <summary>Libraries</summary>
-  <ul>     
-     <li> [[MTP]]</li>
-     <li> [[TeensyStep]] </li>
-     <li> [[TeensyTimerTool]] </li>
-     <li><details>
-        <summary>Encoders</summary>
-        <ul>
-          <li> [[Encoder]]</li>
-          <li> [[Quad Encoder]]</li>
-          <li> [[Multiplexed Encoders]]</li>
-          <li> [[Simulator]] </li>         
-        </ul>
-     </details></li>
-     <li><details>
-        <summary>Audio</summary>
-        <ul>
-          <li> [[Audio]]</li>
-          <li> [[XXX]]</li>
-          <li> [[YYY]] </li>         
-        </ul>
-     </details></li>
+  <ul>  
+     <li> Peripherals   
+     <li> USB Connectivity
+     <li> Moving Motors
+     <li> Rotary Encoders      
+     <li> Audio / MIDI
   </ul>
 </details>
 
