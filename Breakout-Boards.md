@@ -14,6 +14,7 @@
 - Information: (https://www.trainer4edu.com/edubase_teensy/frdm_4236.html)
 - OSH park PCB without USB host (https://oshpark.com/shared_projects/vzG532jm)
 - OSH park PCB with USB host (https://oshpark.com/shared_projects/GFFDokGT)
+- Thread (https://forum.pjrc.com/threads/57913-Is-there-a-third-Teensy-4-0-breakout-board)
 
 ### Blackketter Teensy 4.0 boards:
 - Thread (https://forum.pjrc.com/threads/57672-Another-Teensy-4-0-Breakout-Board)
