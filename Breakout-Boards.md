@@ -8,6 +8,7 @@
 ## Teensy 4.0
 - PJRC has this list [breakout-board-for-teensy-4-0](https://www.pjrc.com/breakout-board-for-teensy-4-0/)
 - Burgess World tindie.com store for Arduino shield for Teensy 4.0, ESP8266 wifi, bluetooth (https://www.tindie.com/products/cburgess129/arduino-teensy4-teensy-40-expansion-board/?pt=ac_prod_search)
+- Hyperbolic Labs tindie.com store for Teensy 4.0 Ultimate Breakout Board (https://www.tindie.com/products/Hyperbolic_Designs/teensy-40-ultimate-breakout-board/) -- sold out since October 2019
 
 ### Trainer4edu/FRDM Teensy 4.0 boards:
 - Information: (https://www.trainer4edu.com/edubase_teensy/frdm_4236.html)
