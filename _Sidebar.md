@@ -3,6 +3,7 @@
 <details>
 <summary>Basics</summary>
   <ul>
+    <li>[[First Things]]</li>
     <li>[[Board types]]</li>
     <li>[[Datasheets]]</li>
     <li>[[Breakout Boards]]
