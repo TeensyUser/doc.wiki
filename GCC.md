@@ -1,5 +1,5 @@
 
-# Additional files:
+## Additional files:
 
 Teensyduino produces additional files, which are useful if you want to dig more in to the internals or for optimizing.
 
@@ -19,7 +19,7 @@ Example for Teensy 4:
 
 Now when we do a new build, an additional .symnm file is created, which is clearer and sorted -- and therefore easier to read.
 
-# Newer Toolchain
+## Newer Toolchain
 Newer Toolchains are not always better. The one Teensyduino uses is quite old - but good.
 If you want to try a newer one, that's easyly doable:
 
@@ -29,3 +29,6 @@ If you want to try a newer one, that's easyly doable:
 4. Edit bords.txt. There is a line 
 `teensy40.build.toolchain=arm/bin/` - change that to `teensy40.build.toolchain=arm9/bin/`
 5. done :)
+
+## Broken objdump for M7 (Teensy 4)
+The objdump for the current GCC is broken and emmits more or less unreadable lst files. Copying an objdump from a newer toolchain to the GCC folder fixes this. See https://forum.pjrc.com/threads/58814-Code-generated-for-Teensy40?p=224844&viewfull=1#post224844
