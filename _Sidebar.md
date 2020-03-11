@@ -98,6 +98,8 @@
 <summary>Tips'n Tricks</summary>
   <ul>
     <li>[[GCC]]</li>
+    <li>[[Using the STL]]</li>   
+    <li>[[Better Callbacks]]</li>
   </ul>
 </details>  
 [[FAQ]]
