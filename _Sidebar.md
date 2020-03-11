@@ -71,7 +71,18 @@
      <li> [[PlatformIO]] </li>
      <li> [[VisualTeensy]] </li>
      <li> [[TSet]] </li>
-     <li>[[Uploaders]]</li>
+     <li> [[Uploaders]]</li>
+  </ul>
+</details>
+
+<details>
+  <summary>Electronics</summary>
+  <ul>
+     <li> [[ECAD]]</li>
+     <li> [[3d files]]</li>
+     <li> [[PCB Fabs]] </li>
+     <li> [[Useful Parts]] </li>     
+     <li> [[Vendors]] </li>     
   </ul>
 </details>
 
