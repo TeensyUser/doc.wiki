@@ -12,21 +12,21 @@
 
 <details>
   <summary>Interfaces</summary>
+  <ul>   
+    <li> [[UART]] </li>
+    <li> [[I2C]]</li>
+    <li> [[SPI]] </li>
+    <li> [[CAN]] </li>
+  </ul>  
+</details>
+
+<details>
+  <summary>Communication</summary>
   <ul>
-     <li><details>
-        <summary>USB-Serial</summary>
-        <ul>
-          <li> [[Setup Serial]]</li>
-          <li> [[Talk with the PC]]</li>
-          <li> [[Multiple Serials]]</li>
-        </ul>
-     </details></li>  
-     <li> [[UART]] </li>
-     <li> [[I2C]]</li>
-     <li> [[SPI]] </li>
-     <li> [[CAN]] </li>
-     <li> [[HID]] </li>
-  </ul>
+    <li> [[USB Serial]] </li>     
+    <li> [[HID]] </li>
+    <li> [[SEREMU]]</li>   
+  </ul>  
 </details>
 
 <details>
