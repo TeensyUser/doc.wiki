@@ -1,0 +1,16 @@
+List of libraries for using the USB ports in host and device mode
+
+### MTP
+MTP Responder for Teensy 4.0 and T3.x
+
+<details>
+<summary>Details</summary>
+<ul>
+ <li>Copying files from Teensy to PC and from PC to Teensy is working </li>
+ <li>Disk I/O is buffered to get some speed-up overcoming uSD latency issues</li>
+ <li>Both Serialemu and true Serial may be used- True Serial port is, however, showing up as Everything in Com port. This 
+     is a workaround to get Serial working. </li>
+</details>
+
+**Links:** GitHub repository: https://github.com/WMXZ-EU/MTP_t4
+
