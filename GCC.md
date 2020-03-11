@@ -18,3 +18,14 @@ Example for Teensy 4:
 `recipe.hooks.postbuild.4.pattern="{compiler.path}stdout_redirect" "{build.path}/{build.project_name}.symnm" "{compiler.path}{build.toolchain}{build.command.nm}" -n -S --defined-only -C "{build.path}/{build.project_name}.elf"`
 
 Now when we do a new build, an additional .symnm file is created, which is clearer and sorted -- and therefore easier to read.
+
+# Newer Toolchain
+Newer Toolchains are not always better. The one Teensyduino is quite old - but good.
+If you want to try a newer one, that's easyly doable:
+
+1. There is a directory "arm" under Arduino/hardware/tools - copy the whole directory and name it i.e. "arm9" - in result, you should have two directories now, "arm" and "arm9"
+2. Download a newer toolchain from https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/gnu-rm/downloads
+3. Extract it to the new directory - choose overwrite to overwrite the old version (additionnal files from the original version will stay)
+4. Edit bords.txt. There is a line 
+`teensy40.build.toolchain=arm/bin/` - change that to `teensy40.build.toolchain=arm9/bin/`
+5. done :)
