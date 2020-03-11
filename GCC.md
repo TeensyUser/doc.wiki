@@ -31,4 +31,43 @@ If you want to try a newer one, that's easyly doable:
 5. done :)
 
 ## Broken objdump for M7 (Teensy 4)
-The objdump for the current GCC is broken and emmits more or less unreadable lst files. Copying an objdump from a newer toolchain to the GCC folder fixes this. See https://forum.pjrc.com/threads/58814-Code-generated-for-Teensy40?p=224844&viewfull=1#post224844
+The objdump for the current GCC is broken and emmits more or less unreadable lst files. Copying an objdump from a newer toolchain to the GCC folder fixes this. 
+Here the output of a working objdump
+```
+00000060 <setup>:
+#include "Arduino.h"
+
+void setup()
+{
+  pinMode(LED_BUILTIN,OUTPUT);
+      60:	movs	r1, #1
+      62:	movs	r0, #13
+      64:	b.w	150 <pinMode>
+
+00000068 <loop>:
+			return (CORE_PIN13_PINREG & CORE_PIN13_BITMASK) ? 1 : 0;
+      68:	ldr	r3, [pc, #36]	; (90 <loop+0x28>)
+      6a:	ldr	r2, [r3, #8]
+      6c:	tst.w	r2, #8
+				CORE_PIN13_PORTCLEAR = CORE_PIN13_BITMASK;
+      70:	mov.w	r2, #8
+			return (CORE_PIN13_PINREG & CORE_PIN13_BITMASK) ? 1 : 0;
+      74:	bne.n	82 <loop+0x1a>
+}
+
+void loop()
+{
+  digitalWriteFast(LED_BUILTIN,!digitalReadFast(LED_BUILTIN));
+  delay(500);
+      76:	mov.w	r0, #500	; 0x1f4
+				CORE_PIN13_PORTSET = CORE_PIN13_BITMASK;
+      7a:	str.w	r2, [r3, #132]	; 0x84
+      7e:	b.w	94 <delay>
+      82:	mov.w	r0, #500	; 0x1f4
+				CORE_PIN13_PORTCLEAR = CORE_PIN13_BITMASK;
+      86:	str.w	r2, [r3, #136]	; 0x88
+      8a:	b.w	94 <delay>
+      8e:	nop
+      90:	.word	0x42004000
+```
+See https://forum.pjrc.com/threads/58814-Code-generated-for-Teensy40?p=224844&viewfull=1#post224844
