@@ -6,7 +6,7 @@ Teensyduino produces additional files, which are useful if you want to dig more 
 In principle this should be possible with any of the build systems.
 Teensyduino creates an .LST and a .SYM file in the build directory.
 
-There is nothing that can't be improved - the generated .SYM file is a bit confusing because the tool nm is not used. But we can easily change that:
+There is nothing that can't be improved - the generated .SYM file is a bit confusing because the tool _nm_ is not used. But we can easily change that:
 
 Example for Teensy 4:
 1. Add a line to boards.txt:
