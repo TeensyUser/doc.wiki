@@ -23,7 +23,7 @@
 <details>
   <summary>Communication</summary>
   <ul>
-    <li> [[USB Serial]|Serial] </li>     
+    <li> [[USB Serial|Serial]] </li>     
     <li> [[HID]] </li>
     <li> [[SEREMU]]</li>   
   </ul>  
