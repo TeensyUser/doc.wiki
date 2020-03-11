@@ -1,0 +1,1 @@
+Reference cards on PJRC.COM: https://www.pjrc.com/teensy/pinout.html
