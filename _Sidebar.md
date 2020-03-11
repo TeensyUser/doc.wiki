@@ -55,11 +55,11 @@
 <details>
   <summary>Libraries</summary>
   <ul>  
-     <li> [[Peripherals]]
-     <li> [[USB Connectivity]]
+     <li> [[Peripherals]]    
      <li> [[Moving Motors]]
      <li> [[Rotary Encoders]]      
      <li> [[Audio / MIDI]]
+     <li> [[USB Connectivity]]
   </ul>
 </details>
 
