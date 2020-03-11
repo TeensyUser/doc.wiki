@@ -20,7 +20,7 @@ Example for Teensy 4:
 Now when we do a new build, an additional .symnm file is created, which is clearer and sorted -- and therefore easier to read.
 
 # Newer Toolchain
-Newer Toolchains are not always better. The one Teensyduino is quite old - but good.
+Newer Toolchains are not always better. The one Teensyduino uses is quite old - but good.
 If you want to try a newer one, that's easyly doable:
 
 1. There is a directory "arm" under Arduino/hardware/tools - copy the whole directory and name it i.e. "arm9" - in result, you should have two directories now, "arm" and "arm9"
