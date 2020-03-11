@@ -75,5 +75,12 @@
   </ul>
 </details>
 
+<details>
+<summary>Fun stuff</summary>
+  <ul>
+    <li>[[Light Sabers]]</li>
+  </ul>
+</details>  
+
 [[FAQ]]
 
