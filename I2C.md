@@ -25,3 +25,5 @@
 - If no devices have pull-up resistors, I2C requests may hang.
 - Most newer Adafruit and Sparkfun I2C devices provide their own pull-up resistors.
 - For the main I2C bus, there is an example program (**Wire** -> **Scanner**) that probes the main I2C bus to see what devices are present.  If this example hangs, you need to add pull-up resistors.
+- The Teensy Audio shields and the Teensy Prop shields, each provide 2.2K pull-up resistors on the main I2C bus.
+- The Adafruit Teensy -> feather adapter does **not** provide pull-up resistors.
