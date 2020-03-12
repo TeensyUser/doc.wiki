@@ -31,7 +31,7 @@ If you want to try a newer one, that's easyly doable:
 5. done :)
 
 ## Broken objdump for M7 (Teensy 4)
-The objdump for the current GCC is broken and emmits more or less unreadable lst files. Copying an objdump from a newer toolchain to the GCC folder fixes this. 
+The objdump for the current GCC is broken and emitts more or less unreadable lst files. Copying an objdump from a newer (GCC 9) toolchain to the GCC folder fixes this. 
 Here the output of a working objdump
 ```
 00000060 <setup>:
