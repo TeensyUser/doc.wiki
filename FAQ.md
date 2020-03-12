@@ -1,8 +1,9 @@
 * [My Teensy won't communicate via USB Serial](#FAQ1)  
-* [Next](#FAQ2)
+* [My Teensy doesn't Show up as Serial Device](#FAQ2)
+* [Printing floats with printf doesn't work on my TeensyLC](#FAQ3)
+
 
 [//]:#(======================================================================================================)
-
 ### <a name='FAQ1'></a> My Teensy won't communicate via USB Serial
 - Cables
   - Did you check your cable? There are a lot of charge only cables out there which have no communication lines.  
@@ -11,11 +12,16 @@
 - Sketch
   - Did you wait for an established USB connection before sending data (see [here](../Serial) for details)?
  
-[//]:#(======================================================================================================)
 
-### <a name='FAQ2'></a> Next
+[//]:#(======================================================================================================)
+### <a name='FAQ2'></a> My Teensy doesn't Show Up as Serial Device
+
+TBD
+
+
+[//]:#(======================================================================================================)
+### <a name='FAQ3'></a> Printing floats with printf doesn't work on my TeensyLC
 
 TBD
 
 [//]:#(======================================================================================================)
-
