@@ -21,5 +21,7 @@
 - On I2C buses that support 5 volts, a common value for the pull-up resistors is 4.7K ohms.  On I2C buses that are 3.3 volts only, a common value for the pull-up resistors is 2.2K ohms.  However, complex I2C buses can need different values for the resistors.
 - Many I2C devices provide their own pull-up resistors.
 - You can have multiple pull-up resistors on the I2C bus, and generally they will work together.  However, having multiple pull-up resistors can mean the devices might not be able to handle faster I2C bus speeds.
+- If you have multiple pull-up resistors on an I2C bus, it is similar to having a single resistor of the sum of each of the resistors on the bus.
 - If no devices have pull-up resistors, I2C requests may hang.
+- Most newer Adafruit and Sparkfun I2C devices provide their own pull-up resistors.
 - For the main I2C bus, there is an example program (**Wire** -> **Scanner**) that probes the main I2C bus to see what devices are present.  If this example hangs, you need to add pull-up resistors.
