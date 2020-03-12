@@ -41,9 +41,9 @@ void SimpleTimer::tick()
 }
 ```
 
-- The constructor takes and stores the timer period and a callback function and resets the elapsedMicros based timer variable. 
+- The constructor takes and stores the timer period and the callback function and resets the elapsedMicros based timer variable. 
 
-- The `tick()` function does the actual timing. You should call it as often as possible. It simply checks if the elapsed time is larger than the timer period and, in this case, invokes the callback function. 
+- The `tick()` function does the actual timing. You should call it as often as possible. It simply checks if the elapsed time is larger than the timer period and, in this case, invokes the callback function and resets the timer.  
 
 ### Usage
 
