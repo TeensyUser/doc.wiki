@@ -1,6 +1,6 @@
-The usual way to provide a callback mechanism in embedded programming is to store the address of a user supplied callback function in a variable. If you want to invoke the callback you would simply call it through the stored pointer. While this works of course, it has some nasty drawbacks. The most annoying is, that you can not easily use a member function as a callback. 
+The usual way to provide a callback mechanism in embedded programming is to store the address of a user supplied callback function in a variable. If you want to invoke the callback you would simply call it through the stored pointer. While this works of course, it has some nasty drawbacks. The most annoying is, that you can not easily attach a member function to a function pointer callback. 
 
-This tutorial demonstrates how to use `std::function<>` to implement a callback mechanism without the limitations of a plain function pointer. 
+This tutorial demonstrates how to use `std::function<>` to implement a modern c++ callback mechanism without the limitations of a plain function pointer. 
 
 ## A Simple Timer Class
 
