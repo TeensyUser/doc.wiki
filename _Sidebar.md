@@ -40,17 +40,13 @@
 <details>
   <summary>MIDI</summary>
   <ul>
-     <li> [[Introduction]]</li>    
-     <li> [[TBD]]</li>  
-     <li> [[TBD]]</li> 
+     <li> [[Introduction]]</li>
   </ul>
 </details>
 <details>
   <summary>Audio</summary>
   <ul>
      <li> [[Introduction]]</li>    
-     <li> [[TBD]]</li>  
-     <li> [[TBD]]</li> 
   </ul>
 </details>
 
