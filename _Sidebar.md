@@ -5,7 +5,6 @@
   <ul>
     <li>[[First Things]]</li>
     <li>[[Forum Search]]</li>
-    <li>[[Board types]]</li>
     <li>[[Datasheets]]</li>
     <li>[[Pins]]</li>
     <li>[[Breakout Boards]]
