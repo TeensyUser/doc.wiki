@@ -1,7 +1,8 @@
 # I2C
-- I2C is a shared bus system that allows multiple devices to be hooked to a microprocessor.
+- I2C is a shared bus system that allows multiple devices to be hooked to a microprocessor using short wires.
 - Devices can either be the I2C master or slave.
-- Each I2C slave has an address it listens to.  On some devices there are solder pads or pins that allow you to configure which I2C address is used.
+- Each I2C slave has an address it listens to.  On some devices there are solder pads or pins that allow you to configure which I2C address is used.  Other devices have an I2C command that allows you to change the I2C address.  Other I2C devices just have a single I2C address.
+- There are I2C multiplexers out there that allow you to connect multiple I2C devices that have the same address.  One such multiplexer is the Adafruit TCA9548A board (https://www.adafruit.com/product/2717) that allows you to split an I2C bus into 8 separate I2C buses. 
 - An older Arduino I2C tutorial is at: (http://www.gammon.com.au/i2c).
 - I2C has 4 pins: Power, ground, **SDA**, and **SCL**.
 
