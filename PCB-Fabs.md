@@ -5,3 +5,7 @@
   - Small boards start at about USD 5 for 10pcs. 
   - Most board colors without additional price 
   - Manufacturing time about 1 week, shipment to Germany usually 2 Weeks (cheapest option) 
+- **JLPCB** (https://jlcpcb.com/)
+  - like Seeed, 2$ / pcs
+- **PCBWAY** (www.pcbway.com)
+  - like Seed
