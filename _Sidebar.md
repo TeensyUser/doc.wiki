@@ -18,6 +18,7 @@
     <li> [[I2C]]</li>
     <li> [[SPI]] </li>
     <li> [[CAN]] </li>
+    <li> [[Pins & Ports]]</li>
   </ul>  
 </details>
 
