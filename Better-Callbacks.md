@@ -152,7 +152,7 @@ void FrequencyGenerator::onTimer()
     digitalWriteFast(pin, !digitalReadFast(pin));
 }
 ```
-The idea of the implementation is to define a member function `onTimer()` which simply toggles the output pin and attach this function as a callback to the timer in `setFrequency(float)`.
+The idea of this implementation is to define a member function `onTimer()` which simply toggles the output pin and attach this function as a callback to the timer in `setFrequency(float)`.
 
 Unfortunately, the compiler doesn't like our smart idea at all and complains that we try to pass the address of a non-static member function to `timer.begin`, which expects an address of a void function returning void;
 
@@ -168,9 +168,74 @@ The root cause for this compiler error is, that all non static member functions 
 
 ## <a name='Usingstd::functioninsteadoffunctionpointers'></a>Using std::function instead of function pointers
 
-Opposed to a simple function pointer a std::function accepts pretty much any object which can be called. (If you are interested in more details there is a nice writeup on stackoverflow
-[Should I use std::function or a function pointer in C++?
-](https://stackoverflow.com/q/25848690/1842762))
+Opposed to a traditional function pointer a std::function typed variable accepts pretty much any object which can be called. (If you are interested in more details there is a nice writeup on stackoverflow [Should I use std::function or a function pointer in C++?](https://stackoverflow.com/q/25848690/1842762))
+
+
+Before implementing this scheme for the frequency generator class, we'll have a look at some
+examples demonstrating what we can do with our new toy.
+
+### <a name='FunctorsasCallbackObjects'></a>Functors -  Add Context to Callbacks
+
+Functors are normal c++ classes with an overridden function call operator. Here a very simple example:
+
+(Complete code can be downloaded [here]((https://github.com/TeensyUser/doc/tree/master/examples/Better-Callbacks/03_Functors)))
+```c++
+class PulseGenerator
+{
+ public:
+    PulseGenerator(unsigned _pin, unsigned _pulseLength)
+        : pin(_pin), pulseLength(_pulseLength)
+    {
+        pinMode(pin, OUTPUT);
+    }
+
+    void operator()()
+    {
+        digitalWriteFast(pin, HIGH);
+        delayMicroseconds(pulseLength);
+        digitalWriteFast(pin, LOW);
+    }
+
+ protected:
+    unsigned pin, pulseLength;
+};
+```
+
+The PulseGenerator constructor just stores the passed in pin number and pulse length. The actual pulse generation is done in the overloaded operator(). Since `std::function<>` variables accept functors we can, without any change in the SimpleTimer class, use a PulseGenerator object as callback. Whenever the timer invokes its callback the overloaded operator() of the pulse generator will called.
+
+
+```c++
+SimpleTimer timer;
+
+void setup()
+{
+    timer.begin(10'000, PulseGenerator(0,2000)); // use a functor as callback and call it every 10ms
+}
+
+void loop()
+{
+    timer.tick();
+}
+```
+
+As expected, this sketch produces a train of 2ms pulses with 10ms period.
+
+
+![image](https://user-images.githubusercontent.com/12611497/76687973-fe561200-6628-11ea-9333-295507bf4e4b.png)
+
+That's nice, but we can do even better.
+
+TBD
+
+### <a name='anameLambdaExpressions'></a><a name='LambdaExpressions
+TBD
+
+### <a name='LambdaExpressionsandCallbackswithContext'></a>Lambda Expressions and Callbacks with Context
+TBD
+
+## <a name='AsimpleFunctionGeneratorClass'></a>A simple FunctionGenerator Class
+
+WIP WIP WIP
 
 So, let's improve our timer example by using a std::function<>. Actually, all we have to do is to exchange the type of the callback_t alias at the top of SimpleTimer.h from a function pointer to a `std::function<>`:
 
@@ -188,19 +253,6 @@ class SimpleTimer
  ...
 ```
 
-
-Before implementing this from the FrequencyGenerator class, here some examples what we can do with our new toy.
-
-### <a name='FunctorsasCallbackObjects'></a>Functors as Callback Objects
-TBD
-
-### <a name='anameLambdaExpressions'></a><a name='LambdaExpressions
-TBD
-
-### <a name='LambdaExpressionsandCallbackswithContext'></a>Lambda Expressions and Callbacks with Context
-TBD
-
-## <a name='AsimpleFunctionGeneratorClass'></a>A simple FunctionGenerator Class
 
 ![image](https://user-images.githubusercontent.com/12611497/76678531-169e4080-65d9-11ea-970e-a7e63e53e3d2.png)
 
