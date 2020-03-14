@@ -9,7 +9,7 @@ This tutorial demonstrates how to use `std::function<>` instead of the usual fun
 	* [Functors as Callback Objects](#FunctorsasCallbackObjects)
 	* [<a name='LambdaExpressions](#anameLambdaExpressions)
 	* [Lambda Expressions and Callbacks with Context](#LambdaExpressionsandCallbackswithContext)
-* [A simple FunctionGenerator Class](#AsimpleFunctionGeneratorClass)
+* [Improved Frequency Generator](#AsimpleFunctionGeneratorClass)
 
 <!-- vscode-markdown-toc-config
 	numbering=false
