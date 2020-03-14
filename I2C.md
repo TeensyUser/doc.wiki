@@ -27,3 +27,12 @@
 - For the main I2C bus, there is an example program (**Wire** -> **Scanner**) that probes the main I2C bus to see what devices are present.  If this example hangs, you need to add pull-up resistors.
 - The Teensy Audio shields and the Teensy Prop shields, each provide 2.2K pull-up resistors on the main I2C bus.
 - The Adafruit Teensy -> feather adapter does **not** provide pull-up resistors.
+
+## Multiple I2C ports
+- Most Teensys can have more than one I2C bus
+- All ARM Teensys have the first I2C bus on pins 18/A4 (SDA0) and 19/A5 (SCL0)
+- Teensy 4.0 has 2 additional I2C buses (17/A3 and 16/A2 are SDA1/SCL1; 25/A11 and 24/A10 are SDA2/SCL2);
+- Teensy 3.6 has 3 additional I2C buses (38/A19 and 37/A18 are SDA1/SCL1; 4 and 3 are SDA2/SCL2; 56 and 57 are SDA3/SCL3);
+- Teensy 3.5 has 2 additional I2C buses (38/A19 and 37/A18 are SDA1/SCL1; 4 and 3 are SDA2/SCL2);
+- Teensy 3.1 and 3.2 have 1 additional I2C bus (30/A19 and 29/18 are SDA1/SCL1);
+- Teensy LC has 1 additional I2C bus (23/A9 and 22/A8 are SDA1/SCL1).
