@@ -15,7 +15,7 @@
 
 ## Libraries
 - The main I2C library is in `#include <Wire.h>` (https://www.pjrc.com/teensy/td_libs_Wire.html)
-- An alternative I2C library for Teensy LC & 3.2/3.5/3.6 is `#include <i2c_t3.h>` (https://github.com/nox771/i2c_t3)
+- An alternative I2C library for Teensy LC & 3.0, 3.1, 3.2, 3.5, and 3.6 is `#include <i2c_t3.h>` (https://github.com/nox771/i2c_t3)
 - Unfortunately, i2c_t3.h has not yet been ported to the Teensy 4.0.
 - Within a sketch, you can only use either *Wire.h* or *i2c_t3.h*.  If you call any library that uses *Wire.h*, you can't use *i2c_t3.h* without cloning each of the libraries that used *Wire.h*, renaming the library, and changing *Wire.h* to *i2c_t3.h*.
 
@@ -36,7 +36,7 @@
 ## Multiple I2C ports
 - Most Teensys can have more than one I2C bus.
 - Some Teensys can use alternate pins for some of the I2C pins.  See the *Wire.h* or *i2c_t3.h* documentation for more details.
-- All ARM Teensys have the first I2C bus on pins 18/A4 (SDA0) and 19/A5 (SCL0)
+- All ARM Teensys have the first I2C bus on pins 18/A4 (SDA0) and 19/A5 (SCL0);
 - Teensy 4.0 has 2 additional I2C buses (17/A3 and 16/A2 are SDA1/SCL1; 25/A11 and 24/A10 are SDA2/SCL2);
 - Teensy 3.6 has 3 additional I2C buses (38/A19 and 37/A18 are SDA1/SCL1; 4 and 3 are SDA2/SCL2; 56 and 57 are SDA3/SCL3);
 - Teensy 3.5 has 2 additional I2C buses (38/A19 and 37/A18 are SDA1/SCL1; 4 and 3 are SDA2/SCL2);
