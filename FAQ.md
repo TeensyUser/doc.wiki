@@ -13,7 +13,7 @@
     <li><a href="#UPL_2">How do I upload firmware over the air (OTA)?</a></li> 
     <li><a href="#UPL_3">Can I upload firmware from within my PC application?</a></li> 
     <li><a href="#UPL_4">Can I read the firmware back from a Teensy</a></li> 
-    <li><a href="UPL_5"> Why do I need to press the program button to upload</li>
+    <li><a href="#UPL_5"> Why do I need to press the program button to upload</li>
   </ul>
 </details>
 
@@ -67,7 +67,7 @@ Nuget package: https://www.nuget.org/packages/lunoptics.TeensySharp/
 No
 
 ***********************************************
-### <a name='UPL_5'> Why do I need to press the program button to upload
+### <a name='UPL_5'>Why do I need to press the program button to upload
 Usually you don't need to press the program button if you use the stock Teensy uploader or external uploaders like [TyTools](https://github.com/Koromix/tytools). Here some trouble shooting recommendations: 
 
 #### Generally
