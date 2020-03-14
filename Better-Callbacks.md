@@ -110,7 +110,7 @@ Called at 900 ms
 
 Now, let's use our SimpleTimer class to implement a frequency generator. Of course the timer, which will generate the output signal, can be regarded as implementation detail. Thus, we try to hide it away from the user and encapsulate it in the frequency generator class.
 
-Here the declaration (goes into FrequencyGenerator.h)
+Here the declaration: (FrequencyGenerator.h)
 ```c++
 #pragma once
 #include "SimpleTimer.h"
@@ -130,7 +130,7 @@ class FrequencyGenerator
 };
 ```
 
-and the definition (goes into FrequencyGenerator.cpp)
+and the definition: (FrequencyGenerator.cpp)
 
 ```c++
 #include "FrequencyGenerator.h"
@@ -178,7 +178,7 @@ examples demonstrating what we can do with our new toy.
 
 Functors are normal c++ classes with an overridden function call operator. Here a very simple example:
 
-(Complete code can be downloaded [here]((https://github.com/TeensyUser/doc/tree/master/examples/Better-Callbacks/03_Functors)))
+(Complete code can be downloaded [here](https://github.com/TeensyUser/doc/tree/master/examples/Better-Callbacks/03_Functors))
 ```c++
 class PulseGenerator
 {
