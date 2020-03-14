@@ -21,7 +21,7 @@
 [//]:#(======================================================================================================)
 ### <a name='SERIAL_1'></a> My Teensy won't communicate via USB Serial
 - Cables
-  - Did you check your cable? There are a lot of charge only cables out there which have no communication lines.  
+  - Did you check your cable? There are a lot of charge only cables out there which have no communication lines. 
     **NOTE:** good cables can go bad.
   - Teensy 4.x uses 480 Mbps USB unlike prior Teensys that work at 12 Mbps. So, cheap/bad cables which worked fine with a T3.x might fail with a T4.x.
 - Sketch
@@ -66,15 +66,16 @@ Nuget package: https://www.nuget.org/packages/lunoptics.TeensySharp/
 ### <a name='UPL_4'>Can I read the firmware back from a Teensy 
 No
 
+***********************************************
 ### <a name='UPL_5'> Why do I need to press the program button to upload
 Usually you don't need to press the program button if you use the stock Teensy uploader or external uploaders like [TyTools](https://github.com/Koromix/tytools). Here some trouble shooting recommendations: 
 
 #### Generally
 * Make sure you don't have 'No-USB' selected in the USB-Type options. With this setting your Teensy does not appear on the USB bus and can not be reprogrammed without pressing the button. 
 
-#### Win7
-* If you set the USB-Type to 'Serial' you need to make sure to have the Serial driver installed (https://www.pjrc.com/teensy/td_download.html). Otherwise the uploader can not switch your Teensy to bootloader mode. If you don't want to install the driver you need to choose any other USB-Type to allow uploading without pressing the button.
+* Make sure you don't have another uploader or any other program grabbing the port running in the background. E.g. if you normally use TyCommander and have Teensy.exe running in the background, Teensy.exe will detect a changed firmware and starts uploading it immediately which blocks TyCommander from accessing the board of course. 
 
-* Check if you have Serial enabled in the USB options. Please note that the Arduino IDE does not save this setting per project but globally. If you worked on another 
+* Make sure your sketch doesn't crash the USB Stack. To check, press the button and upload a known good sketch (e.g. blink.ino). If uploading works without button with the running blink.ino, It is likely that something is wrong with your sketch. 
 
-TBC
+#### Win7 specifics
+* If you set the USB-Type to 'Serial' you need to make sure to have the Serial driver installed (https://www.pjrc.com/teensy/td_download.html). Otherwise, the uploader can not switch your Teensy to bootloader mode. If you don't want to install the driver you need to choose any other USB-Type to allow uploading without pressing the button.
