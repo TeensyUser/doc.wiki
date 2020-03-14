@@ -38,7 +38,7 @@ https://forum.pjrc.com/threads/59851-Problem-with-compiler-optimisatioon-and-spr
 ***********************************************
 ### <a name='UPL_1'>Is there a command line uploader?
 Yes, [here](https://www.pjrc.com/teensy/loader_cli.html) you find some information about the usage and installation. Sources can be found [here](https://github.com/PaulStoffregen/teensy_loader_cli).   
-**Note:** Looks like the CLI can only program Teensies in usb serial mode without pressing the program button. For USB modes you need to start the bootloader by pressing the programming button first. (Please remove this remark if it is fixed already)
+**Note:** Looks like the CLI can only program Teensies in usb serial mode without pressing the program button. For other USB modes you need to first start the bootloader by pressing the programming button. (*Please remove this remark if it is fixed already*)
 
 How do I upload firmware over the air (OTA)?
 TBD
