@@ -37,19 +37,16 @@ The code required for the printf type of functions gets very large when you use 
 **Note:** TeensyLC uses 'Smallest Code' as default.  
 https://forum.pjrc.com/threads/59851-Problem-with-compiler-optimisatioon-and-sprintf?p=231902#post231902
 
-
-
-
-
-
 ***********************************************
 ### <a name='UPL_1'>Is there a command line uploader?
-Yes, [here](https://www.pjrc.com/teensy/loader_cli.html) you find some information about the usage and installation. Sources can be found [here](https://github.com/PaulStoffregen/teensy_loader_cli).   
+* Yes, [here](https://www.pjrc.com/teensy/loader_cli.html) you find some information about the usage and installation. Sources can be found [here](https://github.com/PaulStoffregen/teensy_loader_cli).   
 **Note:** Looks like the CLI can only program Teensies in usb serial mode without pressing the program button. For other USB modes you need to first start the bootloader by pressing the programming button. (*Please remove this remark if it is fixed already*)
 
+* [TyTools](https://github.com/Koromix/tytools) also contain a CLI version. 
+
+***********************************************
 How do I upload firmware over the air (OTA)?
 TBD
-
 ***********************************************
 ### <a name='UPL_3'>Can I upload firmware from within my PC application?</a>
 
