@@ -1,14 +1,16 @@
 
-This tutorial demonstrates how to use `std::function<>` instead of the usual function pointer approach to implement a callback mechanism. It ended up being a bit long but using modern c++ is so much fun that it might be worth following it through anyway :-)
+This tutorial demonstrates how to use `std::function<>` instead of the usual function pointer approach to implement a callback mechanism. It ended up being a bit long but using modern c++ is so much fun that it might be worth following through anyway :-). Complete and compiling examples can be downloaded from the [GitHub repo](https://github.com/TeensyUser/doc/tree/master/examples/Better-Callbacks)
+
+**Contents**
 
 <!-- vscode-markdown-toc -->
 * [Traditional Callbacks](#TraditionalCallbacks)
 	* [Simple Timer Class as Callback Provider](#SimpleTimerClassasCallbackProvider)
 	* [A Frequency Generator using the SimpleTimer Class](#AFrequencyGeneratorusingtheSimpleTimerClass)
 * [Using std::function instead of function pointers](#Usingstd::functioninsteadoffunctionpointers)
-	* [Functors - Add Context to Callbacks](#FunctorsasCallbackObjects)
-	* [Lambda Expressions and Encapsulation](#LambdaExpressionsandCallbackswithContext)
-* [Improved Frequency Generator](#AsimpleFunctionGeneratorClass)
+	* [Functors -  Add Context to Callbacks](#Functors-AddContexttoCallbacks)
+	* [Lambda Expressions and Encapsulation](#LambdaExpressionsandEncapsulation)
+* [A simple FunctionGenerator Class](#AsimpleFunctionGeneratorClass)
 
 <!-- vscode-markdown-toc-config
 	numbering=false
@@ -16,19 +18,13 @@ This tutorial demonstrates how to use `std::function<>` instead of the usual fun
 	/vscode-markdown-toc-config -->
 <!-- /vscode-markdown-toc -->
 
-The usual way to provide a callback mechanism is to store the address of a user supplied callback function in a member variable of the callback provider. The  provider can then invoke the callback by simply calling it using the stored address. While this works of course, it has some nasty drawbacks. E.g., passing context, or using a member function as a callback can only be achieved by some ugly workarounds.
-
 ## <a name='TraditionalCallbacks'></a>Traditional Callbacks
+The traditional way to provide a callback mechanism is to store the address of a user supplied callback function in a member variable of the callback provider. The  provider can then invoke the callback by simply calling it using its stored address. While this of course works, it has some nasty drawbacks. E.g., passing context, or using a member function as a callback can only be achieved by some ugly workarounds.
 
 ### <a name='SimpleTimerClassasCallbackProvider'></a>Simple Timer Class as Callback Provider
 
-In the course of this tutorial we will use the following simple software timer as an example of a class providing a callback mechanism.
-
-Here the class declaration. Complete sketch can be found [here](https://github.com/TeensyUser/doc/tree/master/examples/Better-Callbacks).
+In the course of this tutorial we will use the following simple software timer as an example of a class providing a callback mechanism. Here the class declaration (the complete sketch can be found [here](https://github.com/TeensyUser/doc/tree/master/examples/Better-Callbacks)):
 ```c++
-#pragma once
-#include "Arduino.h"
-
 using callback_t = void (*)(void);   // c++ way to define a function pointer (since c++11)
 //typedef void (*callback_t)(void);  // traditional C typedef way works as well
 
@@ -45,10 +41,8 @@ class SimpleTimer
 };
 ```
 
-Class definition:
+...and here the corresponding definition:
 ```c++
-#include "SimpleTimer.h"
-
 void SimpleTimer::begin(unsigned _period, callback_t _callback)
 {
     period = _period;
@@ -74,8 +68,6 @@ How does it work?
 You use the timer class as shown below. Here we define the callback function ```onTimer()``` and attach it to the timer which will call it every 100ms.
 
 ```c++
-#include "SimpleTimer.h"
-
 SimpleTimer timer;
 
 void setup()
@@ -103,17 +95,12 @@ Called at 900 ms
 ...
 ```
 
-(Complete sketch can be downloaded [here](https://github.com/TeensyUser/doc/tree/master/examples/Better-Callbacks/TraditionalCallbacks))
-
 ### <a name='AFrequencyGeneratorusingtheSimpleTimerClass'></a>A Frequency Generator using the SimpleTimer Class
 
-Now, let's use our SimpleTimer class to implement a frequency generator. Of course the timer, which will generate the output signal, can be regarded as implementation detail. Thus, we try to hide it away from the user and encapsulate it in the frequency generator class.
+Now, let's use our SimpleTimer class to implement a frequency generator. The fact that we use a SimpleTimer to generate the frequency can be considered an implementation detail. Thus, we should try to hide the SimpleTimer away from the user and encapsulate it in the frequency generator class instead.
 
-Here the declaration: (FrequencyGenerator.h)
+Here the declaration:
 ```c++
-#pragma once
-#include "SimpleTimer.h"
-
 class FrequencyGenerator
 {
  public:
@@ -122,18 +109,16 @@ class FrequencyGenerator
     void setFrequency(float Hz);
 
  protected:
-    SimpleTimer timer;
+    SimpleTimer timer;  // encapsulate the timer
     unsigned pin;
 
-    void onTimer();
+    void onTimer();     // callback function
 };
 ```
 
-and the definition: (FrequencyGenerator.cpp)
+and here the definition:
 
 ```c++
-#include "FrequencyGenerator.h"
-
 FrequencyGenerator::FrequencyGenerator(unsigned _pin)
 {
     pin = _pin;
@@ -151,7 +136,7 @@ void FrequencyGenerator::onTimer()
     digitalWriteFast(pin, !digitalReadFast(pin));
 }
 ```
-The idea of this implementation is to define a member function `onTimer()` which simply toggles the output pin and attach this function as a callback to the timer in `setFrequency(float)`.
+The design idea is to define a member function `onTimer()` which simply toggles the output pin and then attach this function as  callback to the encapsulated timer.
 
 Unfortunately, the compiler doesn't like our smart idea at all and complains that we try to pass the address of a non-static member function to `timer.begin`, which expects an address of a void function returning void;
 
@@ -162,22 +147,20 @@ FrequencyGenerator.cpp:12:32: error: invalid use of non-static member function
                                 ^
 ```
 
-The root cause for this compiler error is, that all non static member functions carry an implicit, invisible, compiler generated parameter which is needed to identify the actual object the member function belongs to. Thus, the signature of the `onTimer` function doesn't fit to the required type (void function returning void). We could of course fix this by making ```onTimer()``` static. But, this would make it impossible to use more than one FrequencyGenerator at the same time, since all objects would share the same static `onTimer()` callback.
+The root cause for this compiler error is, that all non static member functions carry an implicit, invisible, compiler generated parameter which is needed to identify the actual object the member function belongs to. Thus, the real signature of the `onTimer` function doesn't fit to the required type (void function returning void). We could of course fix this by making ```onTimer()``` static. But, this would make it impossible to use more than one FrequencyGenerator at the same time, since all objects would share the same static `onTimer()` callback.
 
 
 ## <a name='Usingstd::functioninsteadoffunctionpointers'></a>Using std::function instead of function pointers
 
-Opposed to a traditional function pointer a std::function typed variable accepts pretty much any object which can be called. (If you are interested in more details there is a nice writeup on stackoverflow [Should I use std::function or a function pointer in C++?](https://stackoverflow.com/q/25848690/1842762))
+Opposed to a traditional function pointer, a std::function typed variable accepts pretty much any object which can be called. (If you are interested in more details there is a nice writeup on stackoverflow [Should I use std::function or a function pointer in C++?](https://stackoverflow.com/q/25848690/1842762))
 
 
 Before implementing this scheme for the frequency generator class, we'll have a look at some
 examples demonstrating what we can do with our new toy.
 
-### <a name='FunctorsasCallbackObjects'></a>Functors -  Add Context to Callbacks
+### <a name='Functors-AddContexttoCallbacks'></a>Functors -  Add Context to Callbacks
 
-Functors are normal c++ classes with an overridden function call operator. Here a very simple example:
-
-(Complete code can be downloaded [here](https://github.com/TeensyUser/doc/tree/master/examples/Better-Callbacks/03_Functors))
+Functors are normal c++ classes with an overridden function call operator. Here a very simple example (the complete code can be downloaded [here](https://github.com/TeensyUser/doc/tree/master/examples/Better-Callbacks/03_Functors)):
 ```c++
 class PulseGenerator
 {
@@ -226,7 +209,7 @@ That's nice, but we can do even better.
 
 TBD
 
-### <a name='anameLambdaExpressions'></a>Lambda Expressions and Encapsulation
+### <a name='LambdaExpressionsandEncapsulation'></a>Lambda Expressions and Encapsulation
 TBD
 
 ## <a name='AsimpleFunctionGeneratorClass'></a>A simple FunctionGenerator Class
