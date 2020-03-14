@@ -12,6 +12,7 @@
     <li><a href="#UPL_1">Is there a command line uploader?</a></li> 
     <li><a href="#UPL_2">How do I upload firmware over the air (OTA)?</a></li> 
     <li><a href="#UPL_3">Can I upload firmware from within my PC application?</a></li> 
+    <li><a href="#UPL_4">Can I read the firmware back from a Teensy</a></li> 
   </ul>
 </details>
 
@@ -55,3 +56,6 @@ GitHub: https://github.com/luni64/TeensySharp
 Nuget package: https://www.nuget.org/packages/lunoptics.TeensySharp/
 
 ***********************************************
+
+### <a name='UPL_4'>Can I read the firmware back from a Teensy 
+No
