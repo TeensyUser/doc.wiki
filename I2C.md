@@ -8,6 +8,11 @@
 - An older Arduino I2C tutorial is at: (http://www.gammon.com.au/i2c).
 - I2C has 4 pins: Power, ground, **SDA**, and **SCL**.
 
+## I2C debugging
+- There are various I2C drivers and oscilloscopes out there to allow debugging I2C connections
+- Excamera Labs provides: https://i2cdriver.com/ and https://i2cdriver.com/mini.html
+
+
 ## Libraries
 - The main I2C library is in `#include <Wire.h>` (https://www.pjrc.com/teensy/td_libs_Wire.html)
 - An alternative I2C library for Teensy LC & 3.2/3.5/3.6 is `#include <i2c_t3.h>` (https://github.com/nox771/i2c_t3)
