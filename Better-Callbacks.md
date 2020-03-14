@@ -1,14 +1,13 @@
 
-This tutorial demonstrates how to use `std::function<>` instead of the usual function pointer approach to implement a callback mechanism.
+This tutorial demonstrates how to use `std::function<>` instead of the usual function pointer approach to implement a callback mechanism. It ended up being a bit long but using modern c++ is so much fun that it might be worth following it through anyway :-)
 
 <!-- vscode-markdown-toc -->
 * [Traditional Callbacks](#TraditionalCallbacks)
 	* [Simple Timer Class as Callback Provider](#SimpleTimerClassasCallbackProvider)
 	* [A Frequency Generator using the SimpleTimer Class](#AFrequencyGeneratorusingtheSimpleTimerClass)
 * [Using std::function instead of function pointers](#Usingstd::functioninsteadoffunctionpointers)
-	* [Functors as Callback Objects](#FunctorsasCallbackObjects)
-	* [<a name='LambdaExpressions](#anameLambdaExpressions)
-	* [Lambda Expressions and Callbacks with Context](#LambdaExpressionsandCallbackswithContext)
+	* [Functors - Add Context to Callbacks](#FunctorsasCallbackObjects)
+	* [Lambda Expressions and Encapsulation](#LambdaExpressionsandCallbackswithContext)
 * [Improved Frequency Generator](#AsimpleFunctionGeneratorClass)
 
 <!-- vscode-markdown-toc-config
@@ -227,10 +226,7 @@ That's nice, but we can do even better.
 
 TBD
 
-### <a name='anameLambdaExpressions'></a><a name='LambdaExpressions
-TBD
-
-### <a name='LambdaExpressionsandCallbackswithContext'></a>Lambda Expressions and Callbacks with Context
+### <a name='anameLambdaExpressions'></a>Lambda Expressions and Encapsulation
 TBD
 
 ## <a name='AsimpleFunctionGeneratorClass'></a>A simple FunctionGenerator Class
