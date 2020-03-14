@@ -41,15 +41,9 @@
 </details>
 
 <details>
-  <summary>MIDI</summary>
+  <summary>Audio & MIDI</summary>
   <ul>
      <li> [[Introduction]]</li>
-  </ul>
-</details>
-<details>
-  <summary>Audio</summary>
-  <ul>
-     <li> [[Introduction]]</li>    
   </ul>
 </details>
 
