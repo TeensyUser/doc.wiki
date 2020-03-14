@@ -13,6 +13,7 @@
     <li><a href="#UPL_2">How do I upload firmware over the air (OTA)?</a></li> 
     <li><a href="#UPL_3">Can I upload firmware from within my PC application?</a></li> 
     <li><a href="#UPL_4">Can I read the firmware back from a Teensy</a></li> 
+    <li><a href="UPL_5"> Why do I need to press the program button to upload</li>
   </ul>
 </details>
 
@@ -35,6 +36,11 @@ TBD
 The code required for the printf type of functions gets very large when you use floating point numbers. If you set the Optimize option to 'Smallest Code', the linker uses a reduced sets of standard libraries which do not implement printf for floats.   
 **Note:** TeensyLC uses 'Smallest Code' as default.  
 https://forum.pjrc.com/threads/59851-Problem-with-compiler-optimisatioon-and-sprintf?p=231902#post231902
+
+
+
+
+
 
 ***********************************************
 ### <a name='UPL_1'>Is there a command line uploader?
@@ -59,3 +65,16 @@ Nuget package: https://www.nuget.org/packages/lunoptics.TeensySharp/
 
 ### <a name='UPL_4'>Can I read the firmware back from a Teensy 
 No
+
+### <a name='UPL_5'> Why do I need to press the program button to upload
+Usually you don't need to press the program button if you use the stock Teensy uploader or external uploaders like [TyTools](https://github.com/Koromix/tytools). Here some trouble shooting recommendations: 
+
+#### Generally
+* Make sure you don't have 'No-USB' selected in the USB-Type options. With this setting your Teensy does not appear on the USB bus and can not be reprogrammed without pressing the button. 
+
+#### Win7
+* If you set the USB-Type to 'Serial' you need to make sure to have the Serial driver installed (https://www.pjrc.com/teensy/td_download.html). Otherwise the uploader can not switch your Teensy to bootloader mode. If you don't want to install the driver you need to choose any other USB-Type to allow uploading without pressing the button.
+
+* Check if you have Serial enabled in the USB options. Please note that the Arduino IDE does not save this setting per project but globally. If you worked on another 
+
+TBC
