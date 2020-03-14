@@ -75,7 +75,7 @@ Usually you don't need to press the program button if you use the stock Teensy u
 
 * Make sure your sketch doesn't crash the USB Stack. To check, press the button and upload a known good sketch (e.g. blink.ino). If uploading works without button with the running blink.ino, It is likely that something is wrong with your sketch. 
 
-### Windows
+#### Windows
 * Uninstall ALL serial and ALL HID ports that are not active to get rid of screwed-up ports. (Obviously with Teensy disconnected).
 
 #### Win7 specifics
