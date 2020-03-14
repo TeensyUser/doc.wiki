@@ -51,7 +51,7 @@ For Win10 applications there is [TeensySharp](https://github.com/luni64/TeensySh
 * Provide information when a Teensy is connected or removed from the USB Tree
 * Uploading of firmware (hex files) from within the user application.
 
-GitHub: https://github.com/luni64/TeensySharp
+GitHub: https://github.com/luni64/TeensySharp   
 Nuget package: https://www.nuget.org/packages/lunoptics.TeensySharp/
 
 ***********************************************
