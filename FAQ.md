@@ -40,5 +40,5 @@ Yes, [here](https://www.pjrc.com/teensy/loader_cli.html) you find some informati
 **Note:** Looks like the CLI can only program Teensies in usb serial mode without pressing the program button. For USB modes you need to start the bootloader by pressing the programming button first. (Please remove this remark if it is fixed already)
 
 ***********************************************
-### <a name='UPL_2'>How to upload over the air (OTA)
+### <a name='UPL_2'>How do I upload firmware over the air (OTA)?
 TBD
