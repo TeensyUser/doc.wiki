@@ -1,5 +1,5 @@
 <details>
-<summary>Serial</summary>
+<summary>USB Serial Communication</summary>
   <ul>
     <li><a href="#SERIAL_1">My Teensy won't communicate via USB Serial</a></li> 
     <li><a href="#SERIAL_2">My Teensy doesn't Show Up as Serial Device</a></li> 
@@ -7,10 +7,11 @@
   </ul>
 </details>  
 <details>
-<summary>Uploading</summary>
+<summary>Uploading Firmware</summary>
   <ul>
     <li><a href="#UPL_1">Is there a command line uploader?</a></li> 
-    <li><a href="#UPL_2">How to upload over the air (OTA)?</a></li> 
+    <li><a href="#UPL_2">How do I upload firmware over the air (OTA)?</a></li> 
+    <li><a href="#UPL_3">Can I upload firmware from within my PC application?</a></li> 
   </ul>
 </details>
 
@@ -39,6 +40,18 @@ https://forum.pjrc.com/threads/59851-Problem-with-compiler-optimisatioon-and-spr
 Yes, [here](https://www.pjrc.com/teensy/loader_cli.html) you find some information about the usage and installation. Sources can be found [here](https://github.com/PaulStoffregen/teensy_loader_cli).   
 **Note:** Looks like the CLI can only program Teensies in usb serial mode without pressing the program button. For USB modes you need to start the bootloader by pressing the programming button first. (Please remove this remark if it is fixed already)
 
-***********************************************
-### <a name='UPL_2'>How do I upload firmware over the air (OTA)?
+How do I upload firmware over the air (OTA)?
 TBD
+
+***********************************************
+### <a name='UPL_3'>Can I upload firmware from within my PC application?</a>
+
+For Win10 applications there is [TeensySharp](https://github.com/luni64/TeensySharp) which provides some helper classes to handle the following common tasks:
+* Finding all Teensies on the USB tree (get a list with entries for each found board containing its serialnumber and the name of the COM port to which it is connected)
+* Provide information when a Teensy is connected or removed from the USB Tree
+* Uploading of firmware (hex files) from within the user application.
+
+GitHub: https://github.com/luni64/TeensySharp
+Nuget package: https://www.nuget.org/packages/lunoptics.TeensySharp/
+
+***********************************************
