@@ -13,7 +13,7 @@
 </details>  
 
 <details>
-  <summary>Interfaces</summary>
+  <summary>Connectivity</summary>
   <ul>   
     <li> [[UART]] </li>
     <li> [[I2C]]</li>
@@ -25,7 +25,7 @@
 </details>
 
 <details>
-  <summary>Communication</summary>
+  <summary>PC Communication</summary>
   <ul>
     <li> [[USB Serial|Serial]] </li>     
     <li> [[HID]] </li>
