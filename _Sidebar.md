@@ -19,6 +19,7 @@
     <li> [[I2C]]</li>
     <li> [[SPI]] </li>
     <li> [[CAN]] </li>
+    <li> [[SD Cards]]</li>
     <li> [[Pins & Ports]]</li>
   </ul>  
 </details>
