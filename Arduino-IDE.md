@@ -3,7 +3,7 @@
 * Teensyduino is not compatible to the WEB Editor version of Arduino
 
 * Arduino can be used in a portable mode. This is for example useful if you want to "freeze" a setup including compiler, Teensyduino and libraries for a special project. 
-See here for details. https://www.arduino.cc/en/Guide/PortableIDE
+See here for details. https://www.arduino.cc/en/Guide/PortableIDE and [this forum post]( https://forum.pjrc.com/threads/60026-Windows-10-app-vs-downloaded-Arduino-app?p=232963&viewfull=1#post232963)
 
 * **For Windows only:** The *Windows app* is not compatible to Teensyduino
 
