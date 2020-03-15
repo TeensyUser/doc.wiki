@@ -23,13 +23,13 @@
     <li><a href="#UPL_2">How do I upload firmware over the air (OTA)?</a></li> 
     <li><a href="#UPL_3">Can I upload firmware from within my PC application?</a></li> 
     <li><a href="#UPL_4">Can I read the firmware back from a Teensy</a></li> 
-    <li><a href="#UPL_5"> Why do I need to press the program button to upload</li>
+    <li><a href="#UPL_5">Why do I need to press the program button to upload</a></li>
   </ul>
 </details>
 <details>
 <summary>Miscellaneous</summary>
   <ul>
-    <li><a href="#MISC_1">How can I read the serialnumber from code</a></li>   
+    <li><a href="#MISC_1">How can I read the serial number from code</a></li>   
   </ul>
 </details>
 
@@ -131,9 +131,10 @@ Try to re-format the SD card with the official formatter: https://www.sdcard.org
 
 [//]:#(======================================================================================================)
 [//]:#(MISC)
+[//]:#(======================================================================================================)
 
 ******************
-### <a name='#MISC_1'>How can I read the serialnumber from code</a>
+### <a name='#MISC_1'></a>How can I read the serial number from code
 https://github.com/sstaub/TeensyID
 
 
