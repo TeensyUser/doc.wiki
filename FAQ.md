@@ -92,3 +92,5 @@ Usually you don't need to press the program button if you use the stock Teensy u
 #### Win7 specifics
 * If you set the USB-Type to 'Serial' you need to make sure to have the Serial driver installed (https://www.pjrc.com/teensy/td_download.html). Otherwise, the uploader can not switch your Teensy to bootloader mode. If you don't want to install the driver you need to choose any other USB-Type to allow uploading without pressing the button.
 
+###SD Card does not work as expected
+Try to re-format the SD card with the official formatter: https://www.sdcard.org/downloads/formatter/
