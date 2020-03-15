@@ -17,7 +17,7 @@ void loop()
 ```
 
 On the PC side you can use one of the various HID libraries to read the packages from or send packages to the Teensy. 
-Here a c# example for Win10 using [Mike ò Brians hidlibrary](https://www.nuget.org/packages/hidlibrary/3.3.24). It looks for a device with the correct VID/PID and selects its the RawHID interface. It then waits for HID Reports and prints the first byte on the console. 
+Here a c# example for Win10 using [Mike ò Brians hidlibrary](https://www.nuget.org/packages/hidlibrary/3.3.24). It looks for a device with the correct VID/PID and selects its RawHID interface. It then waits for HID Reports and prints the first byte on the console. 
 
 ```c#
 using HidLibrary;
