@@ -12,8 +12,10 @@ See here for details. https://www.arduino.cc/en/Guide/PortableIDE and [this foru
 * Before installing the newest version of the IDE make sure that it is supported by Teensyduino. You find this information on the [Teensyduino download page](https://www.pjrc.com/teensy/td_download.html)
 
 ## Tipps & Tricks
+### Switch on verbose compiler output. 
+On first installation the IDE does not show the full compiler output. You can (and should) activate this in the preferences dialog. (File > Preferences > Show verbose output during compilation). 
 
-### How to reformat my sketch
+### How to reformat a sketch
 Within the IDE 'Ctrl+T' is the 'Tools / Auto Format'.
 It applies a reasonable set of indents and formatting to some standard.  This is best used before posting code to the FORUM.  Additionally when looking for build or syntax errors it can quickly point to a missing brace or other error that can result in compiler confusion in indicating the true source of the error.
 
@@ -25,8 +27,10 @@ The hex file location during a normal build is in a TEMP directory - the path to
 
 Additionally using [both on the 'Sketch' menu] 'Ctrl + Alt + S' will 'Export a compiled Binary' into the Sketch folder.  To 'Show Sketch Folder' use 'Ctrl + K'.  That file can then be saved or moved.
 
-### Zip install without admin rights
-To maintain one or more installs without using the executable installer the 'ZIP' file can be downloaded and extracted to any folder.  In that folder is 'arduino.exe' that will start the IDE.  To install TeensyDuino - point to that folder.
+### Windows: Zip install without admin rights
+To maintain one or more installs without using the executable installer the 'ZIP' file can be downloaded and extracted to any folder.  In that folder is 'arduino.exe' that will start the IDE. To install TeensyDuino - point to that folder. 
+
+Downloading the Teensyduino installer will usually place the file `TeensyduinoInstall.exe` into the download folder. Windows won't let you execute this without admin rights. Just rename `TeensyduinoInstall.exe`  it to something not containing 'install' (e.g. `tdi.exe`) and move it out of the download folder. Voilà, it now installs without admin rights. Seems to be quite easy to outsmart Windows :-)
 
 ### Please add more info
 * 2+2=4
