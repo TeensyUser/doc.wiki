@@ -46,8 +46,6 @@ Forum posts:
 * https://forum.pjrc.com/threads/56963-Teensy-HID-C-project?p=210528&viewfull=1#post210528
 ***
 
-## Teensy 2
-
 ### Teensy hidlisten
 Teensy 2 only: https://www.pjrc.com/teensy/hid_listen.html 
 
