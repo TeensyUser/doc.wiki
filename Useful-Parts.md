@@ -1,3 +1,5 @@
+###  General
+  Good link for searching electronics: https://octopart.com/ (distributor independent) 
 
 ### <a name="SD_Connector"></a>SD Connector for Teensy 4
   * [HFW8R-1STE1LF](https://octopart.com/hfw8r-1ste1lf-amphenol+icc-90335451?r=sp&s=gTtl6o9rSF-hi7xJEviQyw)
@@ -6,10 +8,14 @@ Fits the solder pad layout on the teensy 4 but the lock tabs are a little too wi
 
 It is expected that a Teensy 4.1 will be released that uses a Teensy 3.5/3.6 form factor and will include a micro-SD card reader.
 
-
-### <a name="headers"></a>Small pin headers    
 The page for breakout boards (https://github.com/TeensyUser/doc/wiki/Breakout-Boards) lists some alternatives for bringing out the SD card pins for the Teensy 4.0.
 
-###  Generally    
-  Good link for searching electronics: https://octopart.com/ (distributor independent) 
+### <a name="headers"></a>Short pin headers    
+
+| Type | Link  |   
+|--    |--     |
+|[36-pin 0.1" Short Female Header - Pack of 5](https://www.adafruit.com/product/3008) |<img src="https://cdn-shop.adafruit.com/970x728/3008-01.jpg" width="200"/> |
+|[36-pin 0.1" Short Break-away Male Header - Pack of 10](https://www.adafruit.com/product/3009) |<img src="https://cdn-shop.adafruit.com/970x728/3009-00.jpg" width="200"/> |
+
+
 
