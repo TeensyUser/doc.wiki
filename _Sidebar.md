@@ -19,7 +19,7 @@
     <li> [[I2C]]</li>
     <li> [[SPI]] </li>
     <li> [[CAN]] </li>
-    <li> [[SD Cards]]</li>
+    <li> <a href="https://github.com/TeensyUser/doc/wiki/FAQ#sd-card">FAQ: SD Card</a></li>
     <li> [[Pins & Ports]]</li>
   </ul>  
 </details>
