@@ -4,6 +4,7 @@
     <li><a href="#SERIAL_1">My Teensy won't communicate via USB Serial</a></li> 
     <li><a href="#SERIAL_2">My Teensy doesn't Show Up as Serial Device</a></li> 
     <li><a href="#SERIAL_3">Printing floats with printf doesn't work on my TeensyLC</a></li>  
+    <li><a href="#SERIAL_4">Windows screwed up my ports, how do I recover?</a></li>
   </ul>
 </details>  
 <details>
@@ -38,6 +39,16 @@ The code required for the printf type of functions gets very large when you use 
 https://forum.pjrc.com/threads/59851-Problem-with-compiler-optimisatioon-and-sprintf?p=231902#post231902
 
 ***********************************************
+
+### <a name="#SERIAL_4"> Windows screwed up my ports, how do I recover?
+Windows stores some information like the port number it assigned to which combination of VID/PID/MI/SN of the device. This allows devices like Teensies to automatically get the same port number after rebooting or changing the hub port you connected it to. Sometimes (seldom) Windows screws up this information and gets confused. 
+
+- It might assign the same port number to more than one device
+- It might not detect your device correctly. 
+
+Usually you can detect this error condition in the device manager where it marks those ports with a yellow warning sign. In those cases try to uninstall the device. Use the key combination WIN & BREAK to open control panel, look for the device in the device manager, right click and uninstall. After that remove the device from your usb hub and reconnect. 
+
+***********************************************
 ### <a name='UPL_1'>Is there a command line uploader?
 * Yes, [here](https://www.pjrc.com/teensy/loader_cli.html) you find some information about the usage and installation of the PJRC CLI. Sources can be found [here](https://github.com/PaulStoffregen/teensy_loader_cli).   
 **Note:** Looks like the CLI can only program Teensies in usb serial mode without pressing the program button. For other USB modes you need to first start the bootloader by pressing the programming button. (*Please remove this remark if it is fixed already*)
@@ -45,7 +56,7 @@ https://forum.pjrc.com/threads/59851-Problem-with-compiler-optimisatioon-and-spr
 * [TyTools](https://github.com/Koromix/tytools) also contain a CLI version. 
 
 ***********************************************
-How do I upload firmware over the air (OTA)?
+### How do I upload firmware over the air (OTA)?
 
 TBD
 ***********************************************
@@ -76,7 +87,7 @@ Usually you don't need to press the program button if you use the stock Teensy u
 * Make sure your sketch doesn't crash the USB Stack. To check, press the button and upload a known good sketch (e.g. blink.ino). If, after you uploaded blink.ino, uploading works without button, it is likely that something is wrong with your sketch. 
 
 #### Windows
-* Uninstall ALL serial and ALL HID ports that are not active to get rid of screwed-up ports. (Obviously with Teensy disconnected).
+* Uninstall ALL serial and ALL HID ports that are not active to get rid of screwed-up ports. (Obviously with Teensy disconnected). See [here](https://github.com/TeensyUser/doc/wiki/FAQ/_edit#-windows-screwed-up-my-ports-how-do-i-recover) for details. 
 
 #### Win7 specifics
 * If you set the USB-Type to 'Serial' you need to make sure to have the Serial driver installed (https://www.pjrc.com/teensy/td_download.html). Otherwise, the uploader can not switch your Teensy to bootloader mode. If you don't want to install the driver you need to choose any other USB-Type to allow uploading without pressing the button.
