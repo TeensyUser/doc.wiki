@@ -87,7 +87,7 @@ Usually you don't need to press the program button if you use the stock Teensy u
 * Make sure your sketch doesn't crash the USB Stack. To check, press the button and upload a known good sketch (e.g. blink.ino). If, after you uploaded blink.ino, uploading works without button, it is likely that something is wrong with your sketch. 
 
 #### Windows
-* Uninstall ALL serial and ALL HID ports that are not active to get rid of screwed-up ports. (Obviously with Teensy disconnected). See [here](https://github.com/TeensyUser/doc/wiki/FAQ/_edit#-windows-screwed-up-my-ports-how-do-i-recover) for details. 
+* Uninstall ALL serial and ALL HID ports that are not active to get rid of screwed-up ports. (Obviously with Teensy disconnected). See <a href="#SERIAL_4">here</a> for details. 
 
 #### Win7 specifics
 * If you set the USB-Type to 'Serial' you need to make sure to have the Serial driver installed (https://www.pjrc.com/teensy/td_download.html). Otherwise, the uploader can not switch your Teensy to bootloader mode. If you don't want to install the driver you need to choose any other USB-Type to allow uploading without pressing the button.
