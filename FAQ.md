@@ -92,5 +92,14 @@ Usually you don't need to press the program button if you use the stock Teensy u
 #### Win7 specifics
 * If you set the USB-Type to 'Serial' you need to make sure to have the Serial driver installed (https://www.pjrc.com/teensy/td_download.html). Otherwise, the uploader can not switch your Teensy to bootloader mode. If you don't want to install the driver you need to choose any other USB-Type to allow uploading without pressing the button.
 
+## SD Card
+### SD Shield
+Arduino - SD shield often have level converter builtin.
+These are a) **not needed** as all Teensy 3.x + teensy 4 work with 3.3V and b) lead to problems because the level converters are usually too slow for Teensy.
+
+### Teensy 3.5, 3.6
+With the SD Library, use BUILTIN_SDCARD as "pin":
+`const int chipSelect = BUILTIN_SDCARD;`
+
 ### SD Card does not work as expected
 Try to re-format the SD card with the official formatter: https://www.sdcard.org/downloads/formatter/
