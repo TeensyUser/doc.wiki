@@ -40,7 +40,7 @@ https://forum.pjrc.com/threads/59851-Problem-with-compiler-optimisatioon-and-spr
 
 ***********************************************
 
-### <a name='#SERIAL_4'> Windows screwed up my ports, how do I recover?
+### <a name='#SERIAL_4'></a>Windows screwed up my ports, how do I recover?
 Windows stores some information like the port number it assigned to which combination of VID/PID/MI/SN of the device. This allows devices like Teensies to automatically get the same port number after rebooting or changing the hub port you connected it to. Sometimes (seldom) Windows screws up this information and gets confused. 
 
 - It might assign the same port number to more than one device
