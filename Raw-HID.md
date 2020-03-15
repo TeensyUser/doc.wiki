@@ -1,4 +1,4 @@
-Using Raw HID is very easy. If you want to send data to the PC all you need to do is filling a 64 byte buffer and send it using  `usb_rawhid_send`. Here an example: 
+Using Raw HID is very easy. If you want to send data to the PC all you need to do is filling a 64 byte buffer and send it using  `usb_rawhid_send`. Here an example which sends an incrementing value in the first byte of the buffer. 
 
 ```c++
 uint8_t buf[64];
