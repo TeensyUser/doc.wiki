@@ -28,7 +28,7 @@
   <summary>PC Communication</summary>
   <ul>
     <li> [[USB Serial|Serial]] </li>     
-    <li> [[HID]] </li>
+    <li> [[HID|Raw-HID]] </li>
     <li> [[SEREMU]]</li>   
   </ul>  
 </details>
