@@ -20,6 +20,9 @@ Anyone: please add
 ### Where is my *.hex file?
 Anyone: please add
 
+### Zip install without admin rights
+Anyone: please add
+
 ### Please add more info
 
 
