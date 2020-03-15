@@ -1,4 +1,13 @@
 <details>
+<summary>SD Cards</summary>
+  <ul>
+    <li><a href='#UPL_SD1'>SD Shields</a></li>
+    <li><a href='#UPL_SD2'>Teensy 3.5, 3.6: BUILTIN_SDCARD</a></li>
+    <li><a href='#UPL_SD3'>SD Card does not work as expected</a></li>
+  </ul>
+</details>
+
+<details>
 <summary>USB Serial Communication</summary>
   <ul>
     <li><a href="#SERIAL_1">My Teensy won't communicate via USB Serial</a></li> 
@@ -93,13 +102,13 @@ Usually you don't need to press the program button if you use the stock Teensy u
 * If you set the USB-Type to 'Serial' you need to make sure to have the Serial driver installed (https://www.pjrc.com/teensy/td_download.html). Otherwise, the uploader can not switch your Teensy to bootloader mode. If you don't want to install the driver you need to choose any other USB-Type to allow uploading without pressing the button.
 
 ## <a name='UPL_SD'></a>SD Card
-### SD Shield
-Arduino - SD shield often have level converters builtin.
+### <a name='UPL_SD1'></a>SD Shields
+Arduino - SD shields often have level converters builtin.
 These are a) **not needed** as all Teensy 3.x + teensy 4 work with 3.3V and b) lead to problems because the level converters are usually too slow for Teensy.
 
-### Teensy 3.5, 3.6
+### <a name='UPL_SD2'></a>Teensy 3.5, 3.6: BUILTIN_SDCARD
 With the SD Library, use BUILTIN_SDCARD as "pin":
 `const int chipSelect = BUILTIN_SDCARD;`
 
-### SD Card does not work as expected
+### <a name='UPL_SD3'></a>SD Card does not work as expected
 Try to re-format the SD card with the official formatter: https://www.sdcard.org/downloads/formatter/
