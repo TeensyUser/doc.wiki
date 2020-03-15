@@ -43,7 +43,7 @@
 <details>
   <summary>Audio & MIDI</summary>
   <ul>
-     <li><a href="https://github.com/TeensyUser/doc/wiki/FAQ#sd-card">SD Card</a></li>
+     <li><a href="https://github.com/TeensyUser/doc/wiki/FAQ#sd-card">FAQ: SD Card</a></li>
   </ul>
 </details>
 
