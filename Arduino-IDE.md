@@ -29,7 +29,8 @@ Additionally using [both on the 'Sketch' menu] 'Ctrl + Alt + S' will 'Export a c
 To maintain one or more installs without using the executable installer the 'ZIP' file can be downloaded and extracted to any folder.  In that folder is 'arduino.exe' that will start the IDE.  To install TeensyDuino - point to that folder.
 
 ### Please add more info
-2+2=4
+* 2+2=4
+* Chuck Norris got Coronavirus. Now the Coronavirus is in isolation.
 
 
 
