@@ -1,4 +1,4 @@
-## Pinouts
+### Pinouts
 
 * Michael Meissner created a great table which gives [a good overview about different boards and their pin layouts](https://docs.google.com/spreadsheets/d/1LSi0c17iqtvpKuNSYksMG306_FpWdJcniSRR6aGNNYQ/edit?usp=sharing).  The first sheet lists the Teensy 3.0, 3.1/3.2, 3.5, 3.6, and LC pins showing their commonality and differences.  The second sheet lists the pins used on various shields.  The third sheet lists various Adafruit processors using the feather layout (including the Teensy with the Teensy -> feather adapter).  The fourth sheet lists the pins used on various feather wings (shields).  The fifth sheet lists the pinouts of some I2C boards.  Other sheets list various other microprocessor pinouts.
 
@@ -10,6 +10,6 @@
 
 * The Teensy 3.1, 3.2, 3.5, and 3.6 pinout cards did not list the pins used by the digital I2S bus.  The PJRC.COM link for the Teensy audio shield documents these pins.  Pin 9 is **BCLK**, pin 11 is **MCLK**, pin 13 is **DOUT**, pin 22 is **DIN**, and pin 23 is **LRCLK**.  Note **BCLK** (pin 11) and **MCLK** (pin 13) overlap with the normal SPI0 pins, so you will need to use the alternate pins (pin 7 is the alternate **MOSI**, and pin 14 is the alternate **SCLK**).
 
-## How to use the alternative pin functions
+### How to use the alternative pin functions
 TBD...
 
