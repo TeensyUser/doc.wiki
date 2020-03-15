@@ -106,6 +106,8 @@ Usually you don't need to press the program button if you use the stock Teensy u
 Arduino - SD shields often have level converters builtin.
 These are a) **not needed** as all Teensy 3.x + teensy 4 work with 3.3V and b) lead to problems because the level converters are usually too slow for Teensy.
 
+[SD-Connector for Teensy 4](https://github.com/TeensyUser/doc/wiki/Useful-Parts#sd-connector-for-teensy-4)
+
 ### <a name='UPL_SD2'></a>Teensy 3.5, 3.6: BUILTIN_SDCARD
 With the SD Library, use BUILTIN_SDCARD as "pin":
 `const int chipSelect = BUILTIN_SDCARD;`
