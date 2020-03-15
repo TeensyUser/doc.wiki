@@ -11,11 +11,14 @@ See here for details. https://www.arduino.cc/en/Guide/PortableIDE and [this foru
 
 ## Tipps & Tricks
 
+### How to reformat my sketch
+Anyone: please add
+
 ### How to get a clean build
-TBD
+Anyone: please add
 
 ### Where is my *.hex file?
-TBD
+Anyone: please add
 
 ### Please add more info
 
