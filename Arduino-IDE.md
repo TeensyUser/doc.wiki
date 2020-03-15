@@ -1,0 +1,22 @@
+## Which version to use?
+
+* Teensyduino is not compatible to the WEB Editor version of Arduino
+
+* Arduino can be used in a portable mode. This is for example useful if you want to "freeze" a setup including compiler, Teensyduino and libraries for a special project. 
+See here for details. https://www.arduino.cc/en/Guide/PortableIDE
+
+* **For Windows only:** The *Windows app* is not compatible to Teensyduino
+
+* Before installing the newest version of the IDE make sure that it is supported by Teensyduino. You find this information on the [Teensyduino download page](https://www.pjrc.com/teensy/td_download.html)
+
+## Tipps & Tricks
+
+### How to get a clean build
+TBD
+
+### Where is my *.hex file?
+TBD
+
+
+
+
