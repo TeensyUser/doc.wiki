@@ -59,7 +59,7 @@
 </details>
 
 <details>
-  <summary>Build Systems</summary>
+  <summary>Compiling & Uploading</summary>
   <ul>
      <li> [[Arduino IDE]]</li>
      <li> [[PlatformIO]] </li>
