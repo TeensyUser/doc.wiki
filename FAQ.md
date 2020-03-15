@@ -40,7 +40,7 @@ https://forum.pjrc.com/threads/59851-Problem-with-compiler-optimisatioon-and-spr
 
 ***********************************************
 
-### <a name='#SERIAL_4'></a>Windows screwed up my ports, how do I recover?
+### <a name='SERIAL_4'>Windows screwed up my ports, how do I recover?
 Windows stores some information like the port number it assigned to which combination of VID/PID/MI/SN of the device. This allows devices like Teensies to automatically get the same port number after rebooting or changing the hub port you connected it to. Sometimes (seldom) Windows screws up this information and gets confused. 
 
 - It might assign the same port number to more than one device
@@ -49,7 +49,7 @@ Windows stores some information like the port number it assigned to which combin
 Usually you can detect this error condition in the device manager where it marks those ports with a yellow warning sign. In those cases try to uninstall the device. Use the key combination WIN & BREAK to open control panel, look for the device in the device manager, right click and uninstall. After that remove the device from your usb hub and reconnect. 
 
 ***********************************************
-### <a name='UPL_1'>Is there a command line uploader?
+### <a name='UPL_1'></a>Is there a command line uploader?
 * Yes, [here](https://www.pjrc.com/teensy/loader_cli.html) you find some information about the usage and installation of the PJRC CLI. Sources can be found [here](https://github.com/PaulStoffregen/teensy_loader_cli).   
 **Note:** Looks like the CLI can only program Teensies in usb serial mode without pressing the program button. For other USB modes you need to first start the bootloader by pressing the programming button. (*Please remove this remark if it is fixed already*)
 
@@ -76,7 +76,7 @@ Nuget package: https://www.nuget.org/packages/lunoptics.TeensySharp/
 No
 
 ***********************************************
-### <a name='UPL_5'>Why do I need to press the program button to upload
+### <a name='UPL_5'>Why do I need to press the program button to upload</a>
 Usually you don't need to press the program button if you use the stock Teensy uploader or external uploaders like [TyTools](https://github.com/Koromix/tytools). Here some trouble shooting recommendations: 
 
 #### Generally
