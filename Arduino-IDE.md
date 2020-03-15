@@ -5,6 +5,8 @@
 * Arduino can be used in a portable mode. This is for example useful if you want to "freeze" a setup including compiler, Teensyduino and libraries for a special project. 
 See here for details. https://www.arduino.cc/en/Guide/PortableIDE and [this forum post]( https://forum.pjrc.com/threads/60026-Windows-10-app-vs-downloaded-Arduino-app?p=232963&viewfull=1#post232963)
 
+* Portable mode is checked/activated as the IDE opens.  So closing the IDE and renaming the 'portable' directory can easily be used to create an environment where it is used or not used.
+
 * **For Windows only:** The *Windows app* is **not** compatible to Teensyduino
 
 * Before installing the newest version of the IDE make sure that it is supported by Teensyduino. You find this information on the [Teensyduino download page](https://www.pjrc.com/teensy/td_download.html)
@@ -12,18 +14,22 @@ See here for details. https://www.arduino.cc/en/Guide/PortableIDE and [this foru
 ## Tipps & Tricks
 
 ### How to reformat my sketch
-Anyone: please add
+Within the IDE 'Ctrl+T' is the 'Tools / Auto Format'.
+It applies a reasonable set of indents and formatting to some standard.  This is best used before posting code to the FORUM.  Additionally when looking for build or syntax errors it can quickly point to a missing brace or other error that can result in compiler confusion in indicating the true source of the error.
 
 ### How to get a clean build
-Anyone: please add
+Noted below the hex file is placed in a TEMP directory. Manually deleting the intermediate files and folders in that TEMP folder will force a clean build.  Also closing and reopening the IDE would force a clean build.  Generally a change to the 'Tools' menu for the build or board type has resulted in a rebuild, of course if the change makes the build not be as desired, it requires a change back and another rebuild.
 
 ### Where is my *.hex file?
-Anyone: please add
+The hex file location during a normal build is in a TEMP directory - the path to that will show in the console window when Verbose output is selected in 'File / Preferences'.
+
+Additionally using [both on the 'Sketch' menu] 'Ctrl + Alt + S' will 'Export a compiled Binary' into the Sketch folder.  To 'Show Sketch Folder' use 'Ctrl + K'.  That file can then be saved or moved.
 
 ### Zip install without admin rights
-Anyone: please add
+To maintain one or more installs without using the executable installer the 'ZIP' file can be downloaded and extracted to any folder.  In that folder is 'arduino.exe' that will start the IDE.  To install TeensyDuino - point to that folder.
 
 ### Please add more info
+2+2=4
 
 
 
