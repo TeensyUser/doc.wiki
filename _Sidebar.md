@@ -37,7 +37,7 @@
   <summary>Displays</summary>
   <ul>
      <li> [[ILI9341]]</li>    
-     <li> [[SSD1306 OLED]]</li>
+     <li> [[SSD1306 OLEDs|OLED]]</li>
      <li> [[HD44780 Compatibles]]
   </ul>
 </details>
