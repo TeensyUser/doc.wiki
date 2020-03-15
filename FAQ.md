@@ -26,6 +26,13 @@
     <li><a href="#UPL_5"> Why do I need to press the program button to upload</li>
   </ul>
 </details>
+<details>
+<summary>Miscellaneous</summary>
+  <ul>
+    <li><a href="#MISC_1">How can I read the serialnumber from code</a></li>   
+  </ul>
+</details>
+
 
 ***
 [//]:#(======================================================================================================)
@@ -112,5 +119,21 @@ These are a) **not needed** as all Teensy 3.x + teensy 4 work with 3.3V and b) l
 With the SD Library, use BUILTIN_SDCARD as "pin":
 `const int chipSelect = BUILTIN_SDCARD;`
 
+*******
+
 ### <a name='UPL_SD3'></a>SD Card does not work as expected
 Try to re-format the SD card with the official formatter: https://www.sdcard.org/downloads/formatter/
+
+********
+
+### <a name='UPL_SD3'></a>SD Card does not work as expected
+Try to re-format the SD card with the official formatter: https://www.sdcard.org/downloads/formatter/
+
+[//]:#(======================================================================================================)
+[//]:#(MISC)
+
+******************
+### <a name='#MISC_1'>How can I read the serialnumber from code</a>
+https://github.com/sstaub/TeensyID
+
+
