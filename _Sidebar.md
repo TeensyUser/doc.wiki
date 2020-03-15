@@ -20,7 +20,7 @@
     <li> [[SPI]] </li>
     <li> [[CAN]] </li>
     <li> <a href="https://github.com/TeensyUser/doc/wiki/FAQ#sd-card">FAQ: SD Card</a></li>
-    <li> [[Pins & Ports]]</li>
+    <li> [[Pins]]</li>
   </ul>  
 </details>
 
