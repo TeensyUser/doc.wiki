@@ -98,8 +98,52 @@ TBD
 
 ## <a name='how-to-communicate-with-a-pc-application'></a>How to Communicate with a PC Application 
 
+To send data via the virtual serial port to a PC you can use one of the methods explained above. Here a very simple example sending increasing numbers as string. All source code can be downloaded from [here](https://github.com/TeensyUser/doc/tree/master/examples/Serial)
+```c++
+void setup()
+{}
+
+void loop()
+{
+  static unsigned cnt = 0; 
+  Serial.println(cnt++);  
+  delay(50);
+}
+```
+
 ### <a name='windows,-c#'></a>Windows, C#
-TBD
+Using C# you can receive the sent strings as shown in the console program below. To find out the port number windows assigned to our teensy, we can use [TeensySharp](https://github.com/luni64/TeensySharp). Besides other stuff, it provides a list of all connected Teensies and their port numbers. Please note: In a real life application you'd certainly have the user select one of the found Teensies and add some checks for the availability of the port. 
+
+```c#
+using System;
+using System.IO.Ports;
+using System.Linq;
+using TeensySharp;
+
+namespace SerialReceiver
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            var watcher = new TeensyWatcher();
+            var teensy = watcher.ConnectedDevices.FirstOrDefault();  // Use the first teensy we find on the Bus                      
+            
+            SerialPort port = new SerialPort(teensy.Port);           // open a serial port for the teensy
+            port.Open();            
+            while(!Console.KeyAvailable)
+            {
+                Console.WriteLine(port.ReadLine());
+            }
+            port.Close();
+        }
+    }
+}
+```
+Here the output of the PC application: 
+
+![image](https://user-images.githubusercontent.com/12611497/76795071-a9510200-67c8-11ea-9307-d262856b0b5e.png)
+
 
 ### <a name='linux'></a>LINUX
 TBD
