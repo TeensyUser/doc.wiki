@@ -124,17 +124,13 @@ With the SD Library, use BUILTIN_SDCARD as "pin":
 ### <a name='SD3'></a>SD Card does not work as expected
 Try to re-format the SD card with the official formatter: https://www.sdcard.org/downloads/formatter/
 
-********
-
-### <a name='SD3'></a>SD Card does not work as expected
-Try to re-format the SD card with the official formatter: https://www.sdcard.org/downloads/formatter/
+******************
 
 [//]:#(======================================================================================================)
 [//]:#(MISC)
 [//]:#(======================================================================================================)
 ## <a name='MISC'></a>Miscellaneous
-******************
 ### <a name='MISC_1'></a>How can I read the serial number from code
 https://github.com/sstaub/TeensyID
-
+*******
 
