@@ -88,13 +88,56 @@ void loop()
 
 
 ### <a name='sending-text'></a>Sending Text
-TBD
+```c++
+Serial.println("some text");
+```
 
 ### <a name='sending-binary-data'></a>Sending Binary Data
-TBD
+```c++
+// write a byte to the port
+Serial.write(42); 
+
+// write a buffer to the port  
+constexpr size_t bufSize = 1024;         // 1kB buffer
+uint8_t buf[bufSize];
+for (unsigned i = 0; i < bufSize; i++)   // fill with increasing number
+{
+    buf[i] = i;
+}
+Serial.write(buf,bufSize);               // write complete buffer to port      
+```
 
 ### <a name='receiving-data'></a>Receiving Data
-TBD
+```c++
+void setup()
+{
+  pinMode(LED_BUILTIN, OUTPUT);
+}
+
+void loop()
+{
+  while (Serial.available())
+  {
+    uint8_t b = Serial.read(); // read one byte from the port
+
+    switch (b)
+    {
+    case '+':
+      digitalWriteFast(LED_BUILTIN, HIGH);
+      break;
+
+    case '-':
+      digitalWriteFast(LED_BUILTIN, LOW);
+    default:
+      break;
+    }
+  }
+
+  static unsigned cnt = 0;
+  Serial.println(cnt++);
+  delay(50);
+}
+```
 
 ## <a name='how-to-communicate-with-a-pc-application'></a>How to Communicate with a PC Application 
 
