@@ -88,6 +88,7 @@
 <summary>Fun stuff</summary>
   <ul>
     <li>[[Light Sabers]]</li>
+    <li>[[Animated Eyes]]</li>
   </ul>
 </details>  
 
