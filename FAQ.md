@@ -1,9 +1,9 @@
 <details>
 <summary>SD Cards</summary>
   <ul>
-    <li><a href='#UPL_SD1'>SD Shields</a></li>
-    <li><a href='#UPL_SD2'>Teensy 3.5, 3.6: BUILTIN_SDCARD</a></li>
-    <li><a href='#UPL_SD3'>SD Card does not work as expected</a></li>
+    <li><a href='#SD1'>SD Shields</a></li>
+    <li><a href='#SD2'>Teensy 3.5, 3.6: BUILTIN_SDCARD</a></li>
+    <li><a href='#SD3'>SD Card does not work as expected</a></li>
   </ul>
 </details>
 
@@ -108,33 +108,33 @@ Usually you don't need to press the program button if you use the stock Teensy u
 #### Win7 specifics
 * If you set the USB-Type to 'Serial' you need to make sure to have the Serial driver installed (https://www.pjrc.com/teensy/td_download.html). Otherwise, the uploader can not switch your Teensy to bootloader mode. If you don't want to install the driver you need to choose any other USB-Type to allow uploading without pressing the button.
 
-## <a name='UPL_SD'></a>SD Card
-### <a name='UPL_SD1'></a>SD Shields
+## <a name='SD'></a>SD Card
+### <a name='SD1'></a>SD Shields
 Arduino - SD shields often have level converters builtin.
 These are a) **not needed** as all Teensy 3.x + teensy 4 work with 3.3V and b) lead to problems because the level converters are usually too slow for Teensy.
 
 [SD-Connector for Teensy 4](https://github.com/TeensyUser/doc/wiki/Useful-Parts#sd-connector-for-teensy-4)
 
-### <a name='UPL_SD2'></a>Teensy 3.5, 3.6: BUILTIN_SDCARD
+### <a name='SD2'></a>Teensy 3.5, 3.6: BUILTIN_SDCARD
 With the SD Library, use BUILTIN_SDCARD as "pin":
 `const int chipSelect = BUILTIN_SDCARD;`
 
 *******
 
-### <a name='UPL_SD3'></a>SD Card does not work as expected
+### <a name='SD3'></a>SD Card does not work as expected
 Try to re-format the SD card with the official formatter: https://www.sdcard.org/downloads/formatter/
 
 ********
 
-### <a name='UPL_SD3'></a>SD Card does not work as expected
+### <a name='SD3'></a>SD Card does not work as expected
 Try to re-format the SD card with the official formatter: https://www.sdcard.org/downloads/formatter/
 
 [//]:#(======================================================================================================)
 [//]:#(MISC)
 [//]:#(======================================================================================================)
-
+## <a name='MISC'></a>Miscellaneous
 ******************
-### <a name='#MISC_1'></a>How can I read the serial number from code
+### <a name='MISC_1'></a>How can I read the serial number from code
 https://github.com/sstaub/TeensyID
 
 
