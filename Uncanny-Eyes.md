@@ -11,4 +11,7 @@ Phillip Burgess has moved on from this sketch, making versions of the the script
 
 The ST773_t3 driver contains two versions of the Uncanny Eyes project:
  * ST773_t3 -> UncannyEyes7735: This is the version for 128x128 displays;
- * ST773_t3 -> UncannyEyes_async_st7789_240x240: This is the version for the Teensy 4.0 that uses two 240x240 displays. 
+ * ST773_t3 -> UncannyEyes_async_st7789_240x240: This is the version for the Teensy 4.0 that uses two 240x240 displays.
+
+Here is an image of the Uncanny Eyes in action:
+![Uncanny Eyes on a pumpkin with spider](http://www.the-meissners.org/2019-small-albums/2019-costume-and-props/small/2019-01-23-09-48-003-sfprop.jpg)
