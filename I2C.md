@@ -42,3 +42,10 @@
 - Teensy 3.5 has 2 additional I2C buses (38/37 are SDA1/SCL1; 4/3 are SDA2/SCL2);
 - Teensy 3.1 and 3.2 have 1 additional I2C bus (30/29 are SDA1/SCL1);
 - Teensy LC has 1 additional I2C bus (23/22 are SDA1/SCL1).
+
+## I2C cabling
+There are 3 main ways I2C provide cabling:
+ - **Through hole pins**: Many I2C devices provide 4 holes to solder in male/female pin headers or solder wires directly.  Some devices provide two sets of holes to allow daisy chaining to connect multiple devices.  There is no commonality in terms of order of the 4 pins (power, ground, *SCL*, and *SDA*).  If you are bringing out custom cables, most devices group the power/ground pins together and the *SCL*/*SDA* pins together, so you can bring out 2 sets of 2 pin cables to be able to connect to most devices.
+ - **JST PH** connections (2mm pitch): Adafruit uses 4 pin *JST PH* connections for many of its I2C devices, and calls it **STEMMA**.  The Grove and Gravity systems also use 4 pin *JST PH* connectors for various 3/4 pin devices, and the I2C cables use the same order.
+ - **JST SH** connections (1mm pitch): Adafruit uses the 4 pin *JST SH* connections for the smaller boards, and calls the cabling **STEMMA QT**.  Sparkfun uses the same connector, and calls it **QWIIC**.
+ - **Differences**: Adafruit has a page that explains the differences between the various cabling system: [What is Stemma](https://learn.adafruit.com/introducing-adafruit-stemma-qt/what-is-stemma).
