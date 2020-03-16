@@ -1,5 +1,6 @@
 ## Germany:
 * [Antratek](https://www.antratek.de/teensy-4-0)
+* [Conrad](https://www.conrad.de/de/marken/pjrc.html)
 * [Eckstein](https://eckstein-shop.de/navi.php?qs=teensy&seite=1)
 * [EXP-Tech](https://www.exp-tech.de/plattformen/teensy/)
 * [Reichelt](https://www.reichelt.de/)
