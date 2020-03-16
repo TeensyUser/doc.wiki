@@ -1,0 +1,12 @@
+# Uncanny Eyes
+Uncanny Eyes is a sketch written by Phillip Burgess.  It uses 1 or 2 square SPI displays:
+ * 128x128 1.44" TFT LCD: (https://www.adafruit.com/product/2088)
+ * 128x128 1.5" OLED: (https://www.adafruit.com/product/1431)
+ * 240x240 1.54" TFT LCD: (https://www.adafruit.com/product/3787)
+
+The original script used the Teensy 3.1/3.2 and either two 128x128 TFT or OLED displays:
+ * Adafruit how to page: (https://learn.adafruit.com/animated-electronic-eyes)
+
+The ST773_t3 driver contains two versions of the Uncanny Eyes project:
+ * ST773_t3 -> UncannyEyes7735: This is the version for 128x128 displays;
+ * ST773_t3 -> UncannyEyes_async_st7789_240x240: This is the version for the Teensy 4.0 that uses two 240x240 displays. 
