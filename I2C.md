@@ -34,7 +34,7 @@
 - The Adafruit Teensy -> feather adapter does **not** provide pull-up resistors.
 
 ## Multiple I2C ports
-- Most Teensys can have more than one I2C bus.
+- Most Teensys have more than one I2C bus.
 - Some Teensys can use alternate pins for some of the I2C pins.  See the *Wire.h* or *i2c_t3.h* documentation for more details.
 - All ARM Teensys have the first I2C bus on pins 18/19 (SDA0/SCL0);
 - Teensy 4.0 has 2 additional I2C buses (17/16 are SDA1/SCL1; 25/24 are SDA2/SCL2);
@@ -42,6 +42,7 @@
 - Teensy 3.5 has 2 additional I2C buses (38/37 are SDA1/SCL1; 4/3 are SDA2/SCL2);
 - Teensy 3.1 and 3.2 have 1 additional I2C bus (30/29 are SDA1/SCL1);
 - Teensy LC has 1 additional I2C bus (23/22 are SDA1/SCL1).
+- Unfortunately a lot of Arduino I2C device libraries were written on devices that only bring out one I2C bus, so the library doesn't have options to specify a different I2C bus.  If you want to use a second or third I2C bus, you might have to clone and rename the device library so that it either has an option to specify the I2C bus or just always uses a specific I2C bus.  
 
 ## I2C cabling
 There are 3 main ways I2C provide cabling:
