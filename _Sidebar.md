@@ -88,7 +88,7 @@
 <summary>Fun stuff</summary>
   <ul>
     <li>[[Light Sabers]]</li>
-    <li>[[Animated Eyes]]</li>
+    <li>[[Uncanny Eyes]]</li>
   </ul>
 </details>  
 
