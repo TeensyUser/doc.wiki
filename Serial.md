@@ -108,6 +108,10 @@ Serial.write(buf,bufSize);               // write complete buffer to port
 ```
 
 ### <a name='receiving-data'></a>Receiving Data
+
+Data transmission over USB is very fast. Do not read one byte per loop. It is better to read until the receive buffer is empty before continuing with other work. The following example switches the board LED on/off if it receives a '+' or '-' respectively. 
+
+
 ```c++
 void setup()
 {
@@ -119,23 +123,20 @@ void loop()
   while (Serial.available())
   {
     uint8_t b = Serial.read(); // read one byte from the port
-
     switch (b)
     {
-    case '+':
+    case '+': // enter '+' to switch LED ON                 
       digitalWriteFast(LED_BUILTIN, HIGH);
       break;
 
-    case '-':
+    case '-': // enter '-' to switch LED OFF
       digitalWriteFast(LED_BUILTIN, LOW);
     default:
       break;
     }
   }
 
-  static unsigned cnt = 0;
-  Serial.println(cnt++);
-  delay(50);
+  // do something else
 }
 ```
 
