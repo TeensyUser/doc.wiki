@@ -17,7 +17,8 @@ See here for details. https://www.arduino.cc/en/Guide/PortableIDE and [this foru
 ### Switch on verbose compiler output. 
 On first installation the IDE does not show the full compiler output. You can (and should) activate this in the preferences dialog. (File > Preferences > Show verbose output during compilation). 
 
-### Another preference option is to use an "External Editor". All open files must be saved when selecting this option at first in the IDE - then the IDE will load and show the file direct from disk when building, but editing in the IDE is blocked to allow external editor control of the content. Once external file edits are saved returning to the IDE allows normal building and upload.
+### Another preference option is to use an "External Editor".
+All open files must be saved when selecting this option at first in the IDE - then the IDE will load and show the file direct from disk when building, but editing in the IDE is blocked to allow external editor control of the content. Once external file edits are saved returning to the IDE allows normal building and upload.
 
 ### How to reformat a sketch
 Within the IDE 'Ctrl+T' is the 'Tools / Auto Format'.
