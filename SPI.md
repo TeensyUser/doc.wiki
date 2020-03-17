@@ -10,14 +10,15 @@ Each SPI bus has 3 dedicated pins shared with all devices on the SPI bus:
 * Some SPI devices have other pins, such as a reset pin.
 * The Teensy 3.2 pinout card uses the name *DOUT* instead of *MOSI* and *DIN* instead of *MISO*.
 
-## SPI tutorials
+## SPI documentation and tutorials
+* [TI documentation](http://www.ti.com/lit/ug/sprugp2a/sprugp2a.pdf)
 * [Sparkfun tutorial](https://learn.sparkfun.com/tutorials/serial-peripheral-interface-spi/all)
 * [Arduino tutorial](https://www.arduino.cc/en/reference/SPI)
 * [Nick Gammon tutorial](http://www.gammon.com.au/spi)
 * [PJRC.com has a useful tutorial on Better SPI Bus Design in 3 Steps](https://www.pjrc.com/better-spi-bus-design-in-3-steps/)
 
 ## Debugging SPI systems
- * [SPIdriver -- hardware to help debug SPI](https://spidriver.com/)
+* [SPIdriver -- hardware to help debug SPI](https://spidriver.com/)
 
 ## First SPI bus
 * On ARM Teensies, the first SPI bus uses Pin 11 (*MOSI0*), Pin 12 (*MISO0*), and Pin 13 (*SCLK0*) as the standard pins.  This is compatible with many of the older Arduino systems.
