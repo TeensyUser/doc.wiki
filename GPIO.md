@@ -1,7 +1,4 @@
-
-## GPIO
-
-Work in progress
+**Work in progress**
 
 Pin Info: [[Pins]]
 
