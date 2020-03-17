@@ -12,8 +12,12 @@ See here for details. https://www.arduino.cc/en/Guide/PortableIDE and [this foru
 * Before installing the newest version of the IDE make sure that it is supported by Teensyduino. You find this information on the [Teensyduino download page](https://www.pjrc.com/teensy/td_download.html)
 
 ## Tipps & Tricks
+### IDE Preferences can be adjusted on dialog under (File > Preferences) or "Ctrl + ,"
+
 ### Switch on verbose compiler output. 
 On first installation the IDE does not show the full compiler output. You can (and should) activate this in the preferences dialog. (File > Preferences > Show verbose output during compilation). 
+
+### Another preference option is to use an "External Editor". All open files must be saved when selecting this option at first in the IDE - then the IDE will load and show the file direct from disk when building, but editing in the IDE is blocked to allow external editor control of the content. Once external file edits are saved returning to the IDE allows normal building and upload.
 
 ### How to reformat a sketch
 Within the IDE 'Ctrl+T' is the 'Tools / Auto Format'.
