@@ -20,7 +20,7 @@
     <li> [[SPI]] </li>
     <li> [[CAN]] </li>
     <li> [[SD-Card]]</li>
-    <li> [[Pins]]</li>
+    <li> [[GPIO]]</li>
   </ul>  
 </details>
 
