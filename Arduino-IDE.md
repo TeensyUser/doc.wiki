@@ -12,7 +12,7 @@ See here for details. https://www.arduino.cc/en/Guide/PortableIDE and [this foru
 * Before installing the newest version of the IDE make sure that it is supported by Teensyduino. You find this information on the [Teensyduino download page](https://www.pjrc.com/teensy/td_download.html)
 
 ## Tipps & Tricks
-### IDE Preferences can be adjusted on dialog under (File > Preferences) or "Ctrl + ,"
+### IDE Preferences can be adjusted on dialog under (File > Preferences) or "Ctrl+,"
 
 ### Switch on verbose compiler output. 
 On first installation the IDE does not show the full compiler output. You can (and should) activate this in the preferences dialog. (File > Preferences > Show verbose output during compilation). 
