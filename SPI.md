@@ -16,6 +16,9 @@ Each SPI bus has 3 dedicated pins shared with all devices on the SPI bus:
 * [Nick Gammon tutorial](http://www.gammon.com.au/spi)
 * [PJRC.com has a useful tutorial on Better SPI Bus Design in 3 Steps](https://www.pjrc.com/better-spi-bus-design-in-3-steps/)
 
+## Debugging SPI systems
+ * [SPIdriver -- hardware to help debug SPI](https://spidriver.com/)
+
 ## First SPI bus
 * On ARM Teensies, the first SPI bus uses Pin 11 (*MOSI0*), Pin 12 (*MISO0*), and Pin 13 (*SCLK0*) as the standard pins.  This is compatible with many of the older Arduino systems.
 * See the pinout cards for your Teensy for the Alternate pins (Teensy 4.0 does not have alternate SPI pins).
