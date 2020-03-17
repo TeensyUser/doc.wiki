@@ -4,7 +4,7 @@ All ARM Teenys have at least 1 SPI bus, some have more than one.
 Each SPI bus has 3 dedicated pins shared with all devices on the SPI bus:
 * *MOSI* -- data from Teensy to the device;
 * *MISO* -- data from the device to the Teensy; (and)
-* *SCLK* -- clock;
+* *SCLK* -- clock.
 * Each device has at least one additional pin per device (*CS*) that says the device is active;
 * Some SPI devices have a *D/C* pin that says whether the data being sent is data or command;
 * Some SPI devices have other pins, such as a reset pin.
