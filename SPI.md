@@ -8,6 +8,7 @@ Each SPI bus has 3 dedicated pins shared with all devices on the SPI bus:
 * Each device has at least one additional pin per device (*CS*) that says the device is active;
 * Some SPI devices have a *D/C* pin that says whether the data being sent is data or command;
 * Some SPI devices have other pins, such as a reset pin.
+* The Teensy 3.2 pinout card uses the name *DOUT* instead of *MOSI* and *DIN* instead of *MISO*.
 
 ## SPI tutorials
 * [Sparkfun tutorial](https://learn.sparkfun.com/tutorials/serial-peripheral-interface-spi/all)
