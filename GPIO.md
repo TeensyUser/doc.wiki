@@ -17,7 +17,7 @@ To setup the pins for one of the various input or output modes you can use the `
 | INPUT_DISABLE    | Disables the pin |
 
 
-Here an example demonstrating how to read and write digital pins. It also shows the effect of PULLUP and PULLDOWN input modes. (Code for this section can be found [here](https://github.com/TeensyUser/doc/tree/master/examples/GPIO)
+Here an example demonstrating how to read and write digital pins. It also shows the effect of PULLUP and PULLDOWN input modes. (Code for this section can be found [here](https://github.com/TeensyUser/doc/tree/master/examples/GPIO))
 
 ```c++
 constexpr int inputPin = 0;
@@ -56,7 +56,7 @@ void printDigitalVal(int pin, int val)
 WIP: Shortly explain  Registers
 
 
-The following sketch prints out the relation between pin number, the port and the bit in the corresponding port. It uses the [pins library](https://github.com/luni64/pins) to get the required information and uses a standard c++ vector to store and sort the values. 
+The following sketch prints out the relationship between the pin number, the port and the bit number in the corresponding port. It uses the [pins library](https://github.com/luni64/pins) to extract the required information. Data is stored in a standard [c++ vector](http://www.cplusplus.com/reference/vector/vector/) to store and [sort](http://www.cplusplus.com/reference/algorithm/sort/?kw=sort) the values. 
 
 The full code can be found [here](https://github.com/TeensyUser/doc/tree/master/examples/GPIO)
 
@@ -159,22 +159,21 @@ And here a part of the printout
 Teensy 3.0, 3.1, 3.2
 -----------------------------------------------------
 Sorted by pin number:     |   Sorted by Port and Bit
-Pin  0  PORT_B  Bit: 16   |   PORT_A  Bit  2  Pin: 33  
+Pin  0  PORT_B  Bit: 16   |   PORT_A  Bit  4  Pin: 33  
 Pin  1  PORT_B  Bit: 17   |   PORT_A  Bit  5  Pin: 24  
 Pin  2  PORT_D  Bit:  0   |   PORT_A  Bit 12  Pin:  3  
 Pin  3  PORT_A  Bit: 12   |   PORT_A  Bit 13  Pin:  4  
 Pin  4  PORT_A  Bit: 13   |   PORT_B  Bit  0  Pin: 16  
 Pin  5  PORT_D  Bit:  7   |   PORT_B  Bit  1  Pin: 17  
-Pin  6  PORT_D  Bit:  4   |   PORT_B  Bit  1  Pin: 32  
-Pin  7  PORT_D  Bit:  2   |   PORT_B  Bit  2  Pin: 19  
-Pin  8  PORT_D  Bit:  3   |   PORT_B  Bit  3  Pin: 18  
-Pin  9  PORT_C  Bit:  3   |   PORT_B  Bit 16  Pin:  0  
-Pin 10  PORT_C  Bit:  4   |   PORT_B  Bit 17  Pin:  1  
+Pin  6  PORT_D  Bit:  4   |   PORT_B  Bit  2  Pin: 19  
+Pin  7  PORT_D  Bit:  2   |   PORT_B  Bit  3  Pin: 18  
+Pin  8  PORT_D  Bit:  3   |   PORT_B  Bit 16  Pin:  0  
+Pin  9  PORT_C  Bit:  3   |   PORT_B  Bit 17  Pin:  1  
+Pin 10  PORT_C  Bit:  4   |   PORT_B  Bit 18  Pin: 32  
 Pin 11  PORT_C  Bit:  6   |   PORT_B  Bit 19  Pin: 25  
 Pin 12  PORT_C  Bit:  7   |   PORT_C  Bit  0  Pin: 15  
 Pin 13  PORT_C  Bit:  5   |   PORT_C  Bit  1  Pin: 22  
 Pin 14  PORT_D  Bit:  1   |   PORT_C  Bit  2  Pin: 23  
-Pin 15  PORT_C  Bit:  0   |   PORT_C  Bit  3  Pin:  9  
 ...
 
 ```
