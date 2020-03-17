@@ -28,3 +28,5 @@ Some SPI displays on the Teensy 3.2, 3.5, and 3.6 systems have special optimizat
 * Pin 20/A6 or 23/A9; (and)
 * Pin 21/A7 or 22/A8.
 * [Explanation of these fast pins](https://forum.pjrc.com/threads/33014-SPI-Chip-Selects-(Teensy-3-1-vs-3-2)?p=96072#post96072)
+* The Teensy 4.0 has limited optimizations for pin 10 being a special *CS* pin.
+* The Teensy LC does not have these optimizations.
