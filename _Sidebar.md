@@ -8,7 +8,7 @@
     <li>[[Datasheets]]</li>
     <li>[[Pins]]</li>
     <li>[[Teensy Vendors|Vendors]]</li>
-    <li>[[Breakout Boards]]
+    <li>[[Breakout Boards]]</li>
   </ul>
 </details>  
 
