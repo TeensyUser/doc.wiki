@@ -1,7 +1,7 @@
 ## Teensy 3.x:
 TBD
 ## Teensy 4:
-The Teensy 4 core has a inbuilt function:
+The Teensy 4 core has an inbuilt function:
 
 ```c       
 extern float tempmonGetTemp(void);
