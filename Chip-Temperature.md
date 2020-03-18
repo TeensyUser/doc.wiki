@@ -16,3 +16,5 @@ void loop() {
   delay(500);
 }
 ```
+
+Note: Temperature conversion formula from degree Celsius to Fahrenheit is given by F = (C * 9.0f / 5.0f) + 32.0f
