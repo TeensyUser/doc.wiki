@@ -3,9 +3,9 @@
 - [Teensy prop shield with motion sensor](https://www.pjrc.com/store/prop_shield.html)
 - [Teensy low cost prop shield, no motion sensor](https://www.pjrc.com/store/prop_shield_lowcost.html)
 - [Teensy audio adapter](https://www.pjrc.com/store/teensy3_audio.html)
-- [Burgess World tindie.com store for Arduino shield for Teensy 4.0, ESP8266 wifi, bluetooth](https://www.tindie.com/products/cburgess129/arduino-teensy4-teensy-40-expansion-board/?pt=ac_prod_search)
-- [Burgess World tindie.com store for Arduino shield for Teensy 3.2, ESP8266 wifi, bluetooth](https://www.tindie.com/products/cburgess129/arduino-teensy-v44-with-wifibluetoothnrf24l01/)
-- [HighCee Aerial Robotics, JST GH-1.25-4P connectors for I2C0, I2C1, CAN0, CAN1, SER2 and SER5](https://www.tindie.com/products/arbutus/teensy-4-carrier-and-breakout/)
+- [Burgess World: Arduino shield for Teensy 4.0, ESP8266 wifi, bluetooth](https://www.tindie.com/products/cburgess129/arduino-teensy4-teensy-40-expansion-board/?pt=ac_prod_search)
+- [Burgess World: Arduino shield for Teensy 3.2, ESP8266 wifi, bluetooth](https://www.tindie.com/products/cburgess129/arduino-teensy-v44-with-wifibluetoothnrf24l01/)
+- [HighCee Aerial Robotics: JST GH-1.25-4P connectors for I2C0, I2C1, CAN0, CAN1, SER2 and SER5](https://www.tindie.com/products/arbutus/teensy-4-carrier-and-breakout/)
 - [Break out Teensy 3.2/4.0 to use screw terminals](https://www.tindie.com/products/raster/teensy-breakout-board-v14/)
 - [Phin6 MIDI Controller (powered by Teensy)](https://www.tindie.com/products/KnickKnackSound/phin6-midi-controller-powered-by-teensy/)
 
