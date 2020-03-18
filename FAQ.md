@@ -120,7 +120,7 @@ With the SD Library, use BUILTIN_SDCARD as "pin":
 
 *******
 
-### <a name='SD4'></a>Teensy 4.0: BUILTIN_SDCARD
+### <a name='SD3'></a>Teensy 4.0: BUILTIN_SDCARD
 With the SD Library, use BUILTIN_SDCARD as "pin":
 `const int chipSelect = BUILTIN_SDCARD;`
 
