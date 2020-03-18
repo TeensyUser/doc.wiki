@@ -1,5 +1,5 @@
 ## China
-- **JLPCB** (https://jlcpcb.com/)
+- **JLCPCB** (https://jlcpcb.com/)
   - like Seeed, 2$ / 5 pcs
 - **PCBWAY** (www.pcbway.com)
   - like Seeed
