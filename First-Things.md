@@ -5,7 +5,7 @@
 * Pressing the Button puts the Teensy into a HID mode to present a link to program the Teensy
 * Reference cards can be found here https://www.pjrc.com/teensy/pinout.html
 
-### Early Teensy 1 and 2 are of 8 bit AVR type microcontrollers
-
 ### Current Teensy boards use 32 bit ARM microcontrollers
 Includes Teensy :: LC, 3.2, 3.5, 3.6 and 4.0
+
+### Early Teensy 1 and 2 are of 8 bit AVR type microcontrollers
