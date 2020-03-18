@@ -5,8 +5,9 @@
 - [Teensy audio adapter](https://www.pjrc.com/store/teensy3_audio.html)
 - [Burgess World tindie.com store for Arduino shield for Teensy 4.0, ESP8266 wifi, bluetooth](https://www.tindie.com/products/cburgess129/arduino-teensy4-teensy-40-expansion-board/?pt=ac_prod_search)
 - [Burgess World tindie.com store for Arduino shield for Teensy 3.2, ESP8266 wifi, bluetooth](https://www.tindie.com/products/cburgess129/arduino-teensy-v44-with-wifibluetoothnrf24l01/)
-- [HighCee Aerial Robotics](https://www.tindie.com/products/arbutus/teensy-4-carrier-and-breakout/)
+- [HighCee Aerial Robotics, JST GH-1.25-4P connectors for I2C0, I2C1, CAN0, CAN1, SER2 and SER5](https://www.tindie.com/products/arbutus/teensy-4-carrier-and-breakout/)
 - [Break out Teensy 3.2/4.0 to use screw terminals](https://www.tindie.com/products/raster/teensy-breakout-board-v14/)
+
 ## Breakout boards to adapt Teensy to other systems
 - [Adafruit Teensy -> Feather Adapter](https://www.adafruit.com/product/3200)
 - [Sparkfun Teensy -> Arduino shield](https://www.sparkfun.com/products/15716)
