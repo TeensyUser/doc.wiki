@@ -22,6 +22,7 @@
 - [Dual CAN-Bus adapter for Teensy 3.5, 3.6](https://www.tindie.com/products/fusion/dual-can-bus-adapter-for-teensy-35-36/)
 - [Teensy Adapter for RetroShield](https://www.tindie.com/products/8bitforce/teensy-adapter-for-retroshield/)
 - [Lightsaber Prop Shield for Teensy 3.2](https://www.tindie.com/products/FirebrandForge/lightsaber-prop-shield-for-teensy-32/)
+- [Fredick Hübinette's Teensy Saber Electronics V3](https://fredrik.hubbe.net/lightsaber/v3/)
 - [Teensy Beats Shield Bare PCB](https://www.tindie.com/products/1b5e5667/teensy-beats-shield-bare-pcb/)
 
 ## Teensy 3.X to access the bottom solder pads
