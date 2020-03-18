@@ -8,7 +8,7 @@ Fits the solder pad layout on the teensy 4 but the lock tabs are a little too wi
 
 It is expected that a Teensy 4.1 will be released that uses a Teensy 3.5/3.6 form factor and will include a micro-SD card reader.
 
-The page for breakout boards (https://github.com/TeensyUser/doc/wiki/Teensy-Shields-and-Breakout-Boards) lists some alternatives for bringing out the SD card pins for the Teensy 4.0.
+[Alternatives for bringing out the SD card pins on the Teensy 4.0](https://github.com/TeensyUser/doc/wiki/Teensy-Shields-and-Breakout-Boards).
 
 ### <a name="headers"></a>Short pin headers    
 
