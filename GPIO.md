@@ -51,6 +51,11 @@ void printDigitalVal(int pin, int val)
 }
 ```
 
+
+### Pin interrupts
+
+TBD
+
 ### Low Level access
 
 WIP: Shortly explain  Registers
