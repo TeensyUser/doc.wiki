@@ -1,5 +1,5 @@
 ## Teensy 3.x:
-The internal temperature can be read out at different resolutions. Try changing the resolution and you will get very different results. Also, the readout values have to be treated with a calibration function using an intercept and a slope. These have to be empirically derived using reference thermometers.
+The internal temperature can be read out at different resolutions. Try changing the resolution and you will get very different results. Also, the readout values have to be treated with a calibration function using an intercept and a slope. These have to be empirically derived using reference thermometers. It seems the calibration is very different between different individual Teensys.
 
 ```c  
 analogReadResolution(16);
