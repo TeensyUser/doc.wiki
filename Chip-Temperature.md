@@ -1,5 +1,6 @@
 ## Teensy 3.x:
-xxx
+The internal temperature can be read out at different resolutions. Try changing the resolution and you will get very different results. Also, the readout values have to be treated with a calibration function using an intercept and a slope. These have to be empirically derived using reference thermometers.
+
 ```c  
 analogReadResolution(16);
   // for 10bit resolution
@@ -7,8 +8,8 @@ analogReadResolution(16);
   // for 16bit resolution
   temperature = -0.0293 * analogRead(70) + 440.5;
 ```
+https://forum.pjrc.com/threads/49558-Reading-Teensy-internal-temperature-sensor?highlight=internal+temperature
 
-xxx
 ## Teensy 4:
 The Teensy 4 core has an inbuilt function:
 
