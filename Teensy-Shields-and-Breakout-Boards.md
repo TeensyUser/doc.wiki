@@ -1,12 +1,15 @@
-# Breakout Boards
-
-## Breakout boards to adapt Teensy to other systems
-- [Adafruit Teensy -> Feather Adapter](https://www.adafruit.com/product/3200)
-- [Sparkfun Teensy -> Arduino shield](https://www.sparkfun.com/products/15716)
+# Teensy Shields and Breakout Boards
+## Teensy Shields
+- [Teensy prop shield with motion sensor](https://www.pjrc.com/store/prop_shield.html)
+- [Teensy low cost prop shield, no motion sensor](https://www.pjrc.com/store/prop_shield_lowcost.html)
+- [Teensy audio adapter](https://www.pjrc.com/store/teensy3_audio.html)
 - [Burgess World tindie.com store for Arduino shield for Teensy 4.0, ESP8266 wifi, bluetooth](https://www.tindie.com/products/cburgess129/arduino-teensy4-teensy-40-expansion-board/?pt=ac_prod_search)
 - [Burgess World tindie.com store for Arduino shield for Teensy 3.2, ESP8266 wifi, bluetooth](https://www.tindie.com/products/cburgess129/arduino-teensy-v44-with-wifibluetoothnrf24l01/)
 - [HighCee Aerial Robotics](https://www.tindie.com/products/arbutus/teensy-4-carrier-and-breakout/)
 - [Break out Teensy 3.2/4.0 to use screw terminals](https://www.tindie.com/products/raster/teensy-breakout-board-v14/)
+## Breakout boards to adapt Teensy to other systems
+- [Adafruit Teensy -> Feather Adapter](https://www.adafruit.com/product/3200)
+- [Sparkfun Teensy -> Arduino shield](https://www.sparkfun.com/products/15716)
 
 ## Teensy 3.X to access the bottom solder pads
 - [Loglows Teensy Tindie page](https://www.tindie.com/browse/teensy/)
