@@ -6,7 +6,7 @@ float temperature = 999.9;
 
 void setup() {
   while (!Serial);
-analogReadResolution(16);
+  analogReadResolution(16);
 }
 
 void loop() {
