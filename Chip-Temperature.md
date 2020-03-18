@@ -1,5 +1,14 @@
 ## Teensy 3.x:
-TBD
+xxx
+```c  
+analogReadResolution(16);
+  // for 10bit resolution
+  //temperature = -1.8626 * analogRead(70) + 434.5;
+  // for 16bit resolution
+  temperature = -0.0293 * analogRead(70) + 440.5;
+```
+
+xxx
 ## Teensy 4:
 The Teensy 4 core has an inbuilt function:
 
