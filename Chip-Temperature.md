@@ -2,14 +2,13 @@
 The internal temperature can be read out at different resolutions. Try changing the resolution and you will get very different results. Also, the readout values have to be treated with a calibration function using an intercept and a slope. These have to be empirically derived using a reference thermometer. It seems the intercept and slope values differ largely between individual Teensys.
 
 ```c  
-float temperature = 999.9;
-
 void setup() {
   while (!Serial);
   analogReadResolution(16);
 }
 
 void loop() {
+  float temperature;
   // for 10bit resolution
   //temperature = -1.8626 * analogRead(70) + 434.5;
   // for 16bit resolution
