@@ -1,17 +1,22 @@
-## Teensy 3.X
+# Breakout Boards
+
+## Breakout boards to adapt Teensy to other systems
+- [Adafruit Teensy -> Feather Adapter](https://www.adafruit.com/product/3200)
+- [Sparkfun Teensy -> Arduino shield](https://www.sparkfun.com/products/15716)
+- [Burgess World tindie.com store for Arduino shield for Teensy 4.0, ESP8266 wifi, bluetooth](https://www.tindie.com/products/cburgess129/arduino-teensy4-teensy-40-expansion-board/?pt=ac_prod_search)
+- [Burgess World tindie.com store for Arduino shield for Teensy 3.2, ESP8266 wifi, bluetooth](https://www.tindie.com/products/cburgess129/arduino-teensy-v44-with-wifibluetoothnrf24l01/)
+- [HighCee Aerial Robotics](https://www.tindie.com/products/arbutus/teensy-4-carrier-and-breakout/)
+
+## Teensy 3.X to access the bottom solder pads
 - [Loglows Teensy Tindie page](https://www.tindie.com/browse/teensy/)
 - [OSH park PCB to access Teensy 3.2 bottom pads from FrankB](https://oshpark.com/shared_projects/cYQjHdCu)
 - [OSH park PCB to access Teensy 3.5/3.6 bottom pads from W7PUA](https://oshpark.com/shared_projects/H0aJfAiW)
 - [pcbs.io PCB to convert Teensy 3.5/3.6 pinout to Teensy 3.2 from FrankB](https://pcbs.io/share/8gXO3)
-- [Burgess World tindie.com store for Arduino shield for Teensy 3.2, ESP8266 wifi, bluetooth](https://www.tindie.com/products/cburgess129/arduino-teensy-v44-with-wifibluetoothnrf24l01/)
-- [Adafruit Feather Adapter, also works on Teensy 4.0](https://www.adafruit.com/product/3200)
 
-## Teensy 4.0
+## Teensy 4.0 to access the bottom solder pads
 - [PJRC has this list: breakout-board-for-teensy-4-0](https://www.pjrc.com/breakout-board-for-teensy-4-0/)
-- [Burgess World tindie.com store for Arduino shield for Teensy 4.0, ESP8266 wifi, bluetooth](https://www.tindie.com/products/cburgess129/arduino-teensy4-teensy-40-expansion-board/?pt=ac_prod_search)
 - [Hyperbolic Labs tindie.com store for Teensy 4.0 Ultimate Breakout Board](https://www.tindie.com/products/Hyperbolic_Designs/teensy-40-ultimate-breakout-board/) -- sold out since October 2019
 - [Loglow thread for his forthcoming Teensy 4.0 shield](https://forum.pjrc.com/threads/57122-Teensy-4-0-Breakout-Kit?p=211992&viewfull=1)
-- [HighCee Aerial Robotics](https://www.tindie.com/products/arbutus/teensy-4-carrier-and-breakout/)
 
 ### Trainer4edu/FRDM Teensy 4.0 boards:
 - [Trainer4edu/FRDM Information](https://www.trainer4edu.com/edubase_teensy/frdm_4236.html)
