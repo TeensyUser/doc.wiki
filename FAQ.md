@@ -75,7 +75,8 @@ Usually you can detect this error condition in the device manager where it marks
 ***********************************************
 ### How do I upload firmware over the air (OTA)?
 
-TBD
+https://forum.pjrc.com/threads/29607-Over-the-air-updates
+
 ***********************************************
 ### <a name='UPL_3'>Can I upload firmware from within my PC application?</a>
 
