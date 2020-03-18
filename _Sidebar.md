@@ -96,6 +96,7 @@
 <details>
 <summary>Tips'n Tricks</summary>
   <ul>
+    <li>[[Chip-Temperature]]</li>
     <li>[[GCC]]</li>
     <li>[[Using the STL]]</li>   
     <li>[[Better Callbacks]]</li>
