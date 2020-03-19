@@ -37,3 +37,21 @@ Make your own cables of custom sizes and lengths:
  * [Crimping tool #1](https://www.pololu.com/product/1929)
  * [Crimping tool #2](https://www.pololu.com/product/1928)
  * [Video explaining about the wires and crimped connectors](https://www.youtube.com/watch?v=iiSwtFufOME&feature=youtu.be)
+
+### <a name="Prototype boards">Prototype boards</a>
+Here are some of the prototype boards for mounting your project via soldering:
+ * [DrAzzy: Various sizes of prototype boards](https://www.tindie.com/products/drazzy/mini-protoboard-pieces-28-pcs-set-only-6/)
+ * [DrAzzy: 2" x 4" prototyping boards](https://www.tindie.com/products/drazzy/2-x-4-prototypingproject-boards/)
+ * [DrAzzy: 1" x 2" prototyping boards](https://www.tindie.com/products/drazzy/1x2-prototyping-board/) (perfect for Teensy 3.2/4.0)
+ * [DrAzzy: Altoids mint-tin prototyping board](https://www.tindie.com/products/drazzy/mint-tin-size-prototyping-board/)
+ * [DrAzzy: Prototype boards with breakaway mounting holes](https://www.tindie.com/products/drazzy/prototyping-board-with-breakaway-mounting-tabs/)
+ * [DrAzzy: 4" x 4" premium prototyping board](https://www.tindie.com/products/drazzy/4x4-premium-prototyping-board/)
+ * [Adafruit Altoids mint-tin perma-proto board](https://www.adafruit.com/product/723)
+ * [Adafruit 1/2 sized perma-proto board](https://www.adafruit.com/product/1609)
+ * [Adafruit 1/4 sized perma-proto board](https://www.adafruit.com/product/1608)
+ * [Adafruit full sized perma-proto board](https://www.adafruit.com/product/1606)
+ * [Adafruit small mint-tin perma-proto board](https://www.adafruit.com/product/1214) (just right for Teensy 3.2/4.0)
+ * [Adafruit combination perma-proto pack](https://www.adafruit.com/product/591)
+ * [ElectroCookie combination prototype boards](https://smile.amazon.com/dp/B07ZYPCXZ3/?coliid=I3HQNVQZ0MIUVM&colid=20A7VJ0WYPU1H&psc=1&ref_=lv_ov_lig_dp_it)
+ * [ElectroCookie double column prototype board](https://smile.amazon.com/Prototype-Solderable-Breadboard-Electronics-Gold-Plated/dp/B07YSCKBD4/ref=sr_1_4?dchild=1&keywords=ElectroCookie&qid=1584601910&sr=8-4)
+ * [ElectroCookie large prototype board](https://smile.amazon.com/ElectroCookie-Solderable-Breadboard-Electronics-Gold-Plated/dp/B07YBYZCTN/ref=sr_1_7?dchild=1&keywords=ElectroCookie&qid=1584601949&sr=8-7)
