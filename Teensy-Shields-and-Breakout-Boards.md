@@ -5,23 +5,23 @@
 - [Teensy audio adapter](https://www.pjrc.com/store/teensy3_audio.html)
 - [Adafruit Teensy -> Feather Adapter](https://www.adafruit.com/product/3200)
 - [Sparkfun Teensy -> Arduino shield](https://www.sparkfun.com/products/15716)
-- [STBC08 High-Current LiPo Battery Charger](https://www.tindie.com/products/onehorse/stbc08-high-current-lipo-battery-charger/)
-- [LiPo battery charger add-on](https://www.tindie.com/products/onehorse/lipo-battery-charger-add-on-for-teensy-31/)
-- [Nano-sized LiPo Charger for Teensy](https://www.tindie.com/products/hyperbolic_designs/nano-sized-lipo-charger-for-teensy/)
+- [Onehorse: STBC08 High-Current LiPo Battery Charger](https://www.tindie.com/products/onehorse/stbc08-high-current-lipo-battery-charger/)
+- [Onehorse: LiPo battery charger add-on](https://www.tindie.com/products/onehorse/lipo-battery-charger-add-on-for-teensy-31/)
+- [Hyperbolic Labs: Nano-sized LiPo Charger for Teensy](https://www.tindie.com/products/hyperbolic_designs/nano-sized-lipo-charger-for-teensy/)
 - [Burgess World: Arduino shield for Teensy 4.0, ESP8266 wifi, bluetooth](https://www.tindie.com/products/cburgess129/arduino-teensy4-teensy-40-expansion-board/?pt=ac_prod_search)
 - [Burgess World: Arduino shield for Teensy 3.2, ESP8266 wifi, bluetooth](https://www.tindie.com/products/cburgess129/arduino-teensy-v44-with-wifibluetoothnrf24l01/)
 - [HighCee Aerial Robotics: JST GH-1.25-4P connectors for I2C0, I2C1, CAN0, CAN1, SER2 and SER5](https://www.tindie.com/products/arbutus/teensy-4-carrier-and-breakout/)
-- [Break out Teensy 3.2/4.0 to use screw terminals](https://www.tindie.com/products/raster/teensy-breakout-board-v14/)
-- [Phin6 MIDI Controller (powered by Teensy)](https://www.tindie.com/products/KnickKnackSound/phin6-midi-controller-powered-by-teensy/)
-- [Teensy 3/LC Proto board, Arduino Shield, nRF24L01+](https://www.tindie.com/products/pico/teensy-3lc-proto-board-arduino-shield-nrf24l01/)
-- [Arduino Teensy Guitar Audio Shield](https://www.tindie.com/products/Blackaddr/arduino-teensy-guitar-audio-shield/)
-- [Adapt Teensy 4.0 to Teensy Guitar Audio Shield](https://www.tindie.com/products/Blackaddr/tga-pro-teensy-40-adapter/)
-- [Teensy 3.2 CAN bus module](https://www.tindie.com/products/tobbera/teensy-32-can-bus-module/)
-- [Teensy 3.5 Motor Control](https://www.tindie.com/products/robottech/teensy-35-motor-control/)
-- [TeeNaps :: EEG Hat (For Teensy 3.2)](https://www.tindie.com/products/blino/teenaps-eeg-hat-for-teensy-32/)
-- [Dual CAN-Bus adapter for Teensy 3.5, 3.6](https://www.tindie.com/products/fusion/dual-can-bus-adapter-for-teensy-35-36/)
-- [Teensy Adapter for RetroShield](https://www.tindie.com/products/8bitforce/teensy-adapter-for-retroshield/)
-- [Lightsaber Prop Shield for Teensy 3.2](https://www.tindie.com/products/FirebrandForge/lightsaber-prop-shield-for-teensy-32/)
+- [Raster: Break out Teensy 3.2/4.0 to use screw terminals](https://www.tindie.com/products/raster/teensy-breakout-board-v14/)
+- [Knick Knack Sound: Phin6 MIDI Controller (powered by Teensy)](https://www.tindie.com/products/KnickKnackSound/phin6-midi-controller-powered-by-teensy/)
+- [Pico: Teensy 3/LC Proto board, Arduino Shield, nRF24L01+](https://www.tindie.com/products/pico/teensy-3lc-proto-board-arduino-shield-nrf24l01/)
+- [Blackaddr: Arduino Teensy Guitar Audio Shield](https://www.tindie.com/products/Blackaddr/arduino-teensy-guitar-audio-shield/)
+- [Blackaddr: Adapt Teensy 4.0 to Teensy Guitar Audio Shield](https://www.tindie.com/products/Blackaddr/tga-pro-teensy-40-adapter/)
+- [Tobbera: Teensy 3.2 CAN bus module](https://www.tindie.com/products/tobbera/teensy-32-can-bus-module/)
+- [Robot Tech: Teensy 3.5 Motor Control](https://www.tindie.com/products/robottech/teensy-35-motor-control/)
+- [Blino: TeeNaps :: EEG Hat (For Teensy 3.2)](https://www.tindie.com/products/blino/teenaps-eeg-hat-for-teensy-32/)
+- [Fusion: Dual CAN-Bus adapter for Teensy 3.5, 3.6](https://www.tindie.com/products/fusion/dual-can-bus-adapter-for-teensy-35-36/)
+- [8bitforce: Teensy Adapter for RetroShield](https://www.tindie.com/products/8bitforce/teensy-adapter-for-retroshield/)
+- [Fire Brand Forge: Lightsaber Prop Shield for Teensy 3.2](https://www.tindie.com/products/FirebrandForge/lightsaber-prop-shield-for-teensy-32/)
 - [Fredick Hübinette's Teensy Saber Electronics V3](https://fredrik.hubbe.net/lightsaber/v3/)
 - [Teensy Beats Shield Bare PCB](https://www.tindie.com/products/1b5e5667/teensy-beats-shield-bare-pcb/)
 
@@ -33,7 +33,7 @@
 
 ## Teensy 4.0 to access the bottom solder pads
 - [PJRC has this list: breakout-board-for-teensy-4-0](https://www.pjrc.com/breakout-board-for-teensy-4-0/)
-- [Hyperbolic Labs tindie.com store for Teensy 4.0 Ultimate Breakout Board](https://www.tindie.com/products/Hyperbolic_Designs/teensy-40-ultimate-breakout-board/) -- sold out since October 2019
+- [Hyperbolic Labs: Teensy 4.0 Ultimate Breakout Board](https://www.tindie.com/products/Hyperbolic_Designs/teensy-40-ultimate-breakout-board/) -- sold out since October 2019
 - [Loglow thread for his forthcoming Teensy 4.0 shield](https://forum.pjrc.com/threads/57122-Teensy-4-0-Breakout-Kit?p=211992&viewfull=1)
 - [SD-Connector for Teensy 4](https://github.com/TeensyUser/doc/wiki/Useful-Parts#sd-connector-for-teensy-4)
 
@@ -45,5 +45,5 @@
 
 ### Blackketter Teensy 4.0 boards:
 - [PJRC thread about the Blackketter board](https://forum.pjrc.com/threads/57672-Another-Teensy-4-0-Breakout-Board)
-- [Blackketter information](https://github.com/blackketter/teensy4_header_breakout)
+- [Blackketter breakout board information](https://github.com/blackketter/teensy4_header_breakout)
 - [OSH park PCB for Blackketter board](https://oshpark.com/shared_projects/9TplvPXu)
