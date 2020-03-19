@@ -61,7 +61,7 @@ TBD
 WIP: Shortly explain  Registers
 
 
-For accessing the GPIO registers directly it is necessary to know the mapping of GPIO registers and bits to the digital pins. The following sketch prints out a table with these relations. The first column shows how the pins are mapped to the registers, the second column shows how the registers are mapped to the pins. The full code can be found [here](https://github.com/TeensyUser/doc/tree/master/examples/GPIO/pinList)
+For accessing the GPIO registers directly it is necessary to know the mapping from GPIO registers and bits to the digital pins and vice versa. The following sketch prints out a table with these relations. The first column shows how the pins are mapped to the registers, the second column shows how the registers are mapped to the pins. The full code can be downloaded [here](https://github.com/TeensyUser/doc/tree/master/examples/GPIO/pinList)
 
 ```c++
 #include "Arduino.h"
