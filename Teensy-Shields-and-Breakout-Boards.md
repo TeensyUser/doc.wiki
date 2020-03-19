@@ -1,10 +1,10 @@
 # Teensy Shields and Breakout Boards
 ## Teensy Shields
-- [Teensy prop shield with motion sensor](https://www.pjrc.com/store/prop_shield.html)
-- [Teensy low cost prop shield, no motion sensor](https://www.pjrc.com/store/prop_shield_lowcost.html)
-- [Teensy audio adapter](https://www.pjrc.com/store/teensy3_audio.html)
-- [Adafruit Teensy -> Feather Adapter](https://www.adafruit.com/product/3200)
-- [Sparkfun Teensy -> Arduino shield](https://www.sparkfun.com/products/15716)
+- [PJRC: Teensy prop shield with motion sensor](https://www.pjrc.com/store/prop_shield.html)
+- [PJRC: Teensy low cost prop shield, no motion sensor](https://www.pjrc.com/store/prop_shield_lowcost.html)
+- [PJRC: Teensy audio adapter](https://www.pjrc.com/store/teensy3_audio.html)
+- [Adafruit: Teensy -> Feather Adapter](https://www.adafruit.com/product/3200)
+- [Sparkfun: Teensy -> Arduino shield](https://www.sparkfun.com/products/15716)
 - [Onehorse: STBC08 High-Current LiPo Battery Charger](https://www.tindie.com/products/onehorse/stbc08-high-current-lipo-battery-charger/)
 - [Onehorse: LiPo battery charger add-on](https://www.tindie.com/products/onehorse/lipo-battery-charger-add-on-for-teensy-31/)
 - [Hyperbolic Labs: Nano-sized LiPo Charger for Teensy](https://www.tindie.com/products/hyperbolic_designs/nano-sized-lipo-charger-for-teensy/)
