@@ -61,124 +61,75 @@ TBD
 WIP: Shortly explain  Registers
 
 
-The following sketch prints out the relationship between the pin number, the port and the bit number in the corresponding port. It uses the [pins library](https://github.com/luni64/pins) to extract the required information. Data is stored in a standard [c++ vector](http://www.cplusplus.com/reference/vector/vector/) to store and [sort](http://www.cplusplus.com/reference/algorithm/sort/?kw=sort) the values. 
-
-The full code can be found [here](https://github.com/TeensyUser/doc/tree/master/examples/GPIO)
+For accessing the GPIO registers directly it is necessary to know the mapping of GPIO registers and bits to the digital pins. The following sketch prints out a table with these relations. The first column shows how the pins are mapped to the registers, the second column shows how the registers are mapped to the pins. The full code can be found [here](https://github.com/TeensyUser/doc/tree/master/examples/GPIO/pinList)
 
 ```c++
+#include "Arduino.h"
 #include <algorithm>
-#include <vector>
-#include "pins.h"
-using namespace pins;
-
-struct info_t
-{
-    unsigned pin;
-    char port;
-    unsigned bit;
-};
+#include "pin.h"
 
 void setup()
 {
-    while (!Serial && millis() < 1000) {}
+    while (!Serial && millis() < 1000){}
 
-    Serial.println("-----------------------------------------------------");
-    Serial.println("Teensy LC");
-    Serial.println("-----------------------------------------------------");
-    display(T_LC);
+    Pin *pins1[CORE_NUM_DIGITAL];
+    Pin *pins2[CORE_NUM_DIGITAL];
 
-    Serial.println("\n-----------------------------------------------------");
-    Serial.println("Teensy 3.0, 3.1, 3.2");
-    Serial.println("-----------------------------------------------------");
-    display(T3_0_1_2);
-
-    Serial.println("\n-----------------------------------------------------");
-    Serial.println("Teensy 3.5, 3.6");
-    Serial.println("-----------------------------------------------------");
-    display(T3_5_6);
-
-    return;
-}
-
-void loop()
-{
-    digitalWriteFast(LED_BUILTIN, !digitalReadFast(LED_BUILTIN)); // toggle pin
-    delay(150);
-}
-
-// Helpers ----------------------------------------------------------
-
-char PortName(portList port)
-{
-    if (port == portList::na) return 'X';
-    return 'A' + port;
-}
-
-void display(boards board)
-{
-    constexpr unsigned pinCnt = sizeof(pinMap) / sizeof(pinMap[0]);
-    std::vector<info_t> infosA, infosB;
-
-    info_t info;
-    for (unsigned i = 0; i < pinCnt; i++)
+    for (unsigned pinNr = 0; pinNr < CORE_NUM_DIGITAL; pinNr++)
     {
-        info.pin = i;
-        info.port = PortName(pinMap[i][board].port);
-        info.bit = pinMap[i][board].pin;
-        if (info.port == 'X') break;
-
-        infosA.push_back(info);
-        infosB.push_back(info);
+        Pin *p = new Pin(pinNr);
+        pins1[pinNr] = p;
+        pins2[pinNr] = p;
     }
-    
-    // sort infosA by pin number
-    std::sort(infosA.begin(), infosA.end(), [](info_t a, info_t b){return a.pin < b.pin;});
 
-    // sort infosB by port and bit 
-    std::sort(infosB.begin(), infosB.end(), [](info_t a, info_t b) {
-        if (a.port < b.port) return true;
-        if (a.port > b.port) return false;
-        if (a.bit < b.bit) return true;
+    std::sort(pins1, pins1 + CORE_NUM_DIGITAL, [](Pin *a, Pin *b) { return a->getPinNr() < b->getPinNr(); }); // Sort pins1 by pin
+    std::sort(pins2, pins2 + CORE_NUM_DIGITAL, [](Pin *a, Pin *b)                                             // Sort pins2 by GPIO and Bit
+    {
+        if (a->getGpioNr() < b->getGpioNr()) return true;
+        if (a->getGpioNr() > b->getGpioNr()) return false;
+        if (a->getBitNr() < b->getBitNr())   return true;
         return false;
     });
 
-    Serial.println("Sorted by pin number:     |   Sorted by Port and Bit");
-    for (unsigned i = 0; i < infosA.size(); i++)
+    // Print results in two columns--------------------------
+
+    Serial.println("PIN   GPIOn-BITm  |  GPIOn-BITm    PIN");
+    Serial.println("------------------|-------------------");
+    for (unsigned i = 0; i < CORE_NUM_DIGITAL; i++)
     {
-        unsigned pinA = infosA[i].pin;
-        unsigned bitA = infosA[i].bit;
-        char portA = infosA[i].port;
+        unsigned pin1 = pins1[i]->getPinNr();
+        unsigned pin2 = pins2[i]->getPinNr();
+        unsigned gpio1 = pins1[i]->getGpioNr();
+        unsigned gpio2 = pins2[i]->getGpioNr();
+        unsigned bit1 = pins1[i]->getBitNr();
+        unsigned bit2 = pins2[i]->getBitNr();
+        Serial.printf("%02d  -> GPIO%u-%02u   |   GIPO%u-%02u  ->  %02d\n", pin1, gpio1, bit1, gpio2, bit2, pin2);
+    }    
+}
 
-        unsigned pinB = infosB[i].pin;
-        unsigned bitB = infosB[i].bit;
-        char portB = infosB[i].port;
-
-        Serial.printf("Pin %2d  PORT_%c  Bit: %2d   |   PORT_%c  Bit %2d  Pin: %2d  \n", pinA, portA, bitA, portB, bitB, pinB);
-    }
+void loop()
+{   
 }
 ```
 
-And here a part of the printout
+And here a part of the printout for a T-LC
 ```
------------------------------------------------------
-Teensy 3.0, 3.1, 3.2
------------------------------------------------------
-Sorted by pin number:     |   Sorted by Port and Bit
-Pin  0  PORT_B  Bit: 16   |   PORT_A  Bit  4  Pin: 33  
-Pin  1  PORT_B  Bit: 17   |   PORT_A  Bit  5  Pin: 24  
-Pin  2  PORT_D  Bit:  0   |   PORT_A  Bit 12  Pin:  3  
-Pin  3  PORT_A  Bit: 12   |   PORT_A  Bit 13  Pin:  4  
-Pin  4  PORT_A  Bit: 13   |   PORT_B  Bit  0  Pin: 16  
-Pin  5  PORT_D  Bit:  7   |   PORT_B  Bit  1  Pin: 17  
-Pin  6  PORT_D  Bit:  4   |   PORT_B  Bit  2  Pin: 19  
-Pin  7  PORT_D  Bit:  2   |   PORT_B  Bit  3  Pin: 18  
-Pin  8  PORT_D  Bit:  3   |   PORT_B  Bit 16  Pin:  0  
-Pin  9  PORT_C  Bit:  3   |   PORT_B  Bit 17  Pin:  1  
-Pin 10  PORT_C  Bit:  4   |   PORT_B  Bit 18  Pin: 32  
-Pin 11  PORT_C  Bit:  6   |   PORT_B  Bit 19  Pin: 25  
-Pin 12  PORT_C  Bit:  7   |   PORT_C  Bit  0  Pin: 15  
-Pin 13  PORT_C  Bit:  5   |   PORT_C  Bit  1  Pin: 22  
-Pin 14  PORT_D  Bit:  1   |   PORT_C  Bit  2  Pin: 23  
+PIN   GPIOn-BITm  |  GPIOn-BITm    PIN
+------------------|-------------------
+00  -> GPIO1-16   |   GIPO0-01  ->  03
+01  -> GPIO1-17   |   GIPO0-02  ->  04
+02  -> GPIO3-00   |   GIPO1-00  ->  16
+03  -> GPIO0-01   |   GIPO1-01  ->  17
+04  -> GPIO0-02   |   GIPO1-02  ->  19
+05  -> GPIO3-07   |   GIPO1-03  ->  18
+06  -> GPIO3-04   |   GIPO1-16  ->  00
+07  -> GPIO3-02   |   GIPO1-17  ->  01
+08  -> GPIO3-03   |   GIPO2-00  ->  15
+09  -> GPIO2-03   |   GIPO2-01  ->  22
+10  -> GPIO2-04   |   GIPO2-02  ->  23
+11  -> GPIO2-06   |   GIPO2-03  ->  09
+12  -> GPIO2-07   |   GIPO2-04  ->  10
+13  -> GPIO2-05   |   GIPO2-05  ->  13
 ...
 
 ```
