@@ -2,8 +2,8 @@
 ## Teensy Shields
 - [PJRC: Teensy prop shield with motion sensor](https://www.pjrc.com/store/prop_shield.html)
 - [PJRC: Teensy low cost prop shield, no motion sensor](https://www.pjrc.com/store/prop_shield_lowcost.html)
-- [PJRC: Teensy audio adapter](https://www.pjrc.com/store/teensy3_audio.html)
-- [Adafruit: Teensy -> Feather Adapter](https://www.adafruit.com/product/3200)
+- [PJRC: Teensy audio adapter](https://www.pjrc.com/store/teensy3_audio.html) (Revision C board is for Teensy 3.2, 3.5, or 3.6; Revision D board is for Teensy 4.0)
+- [Adafruit: Teensy -> Feather Adapter](https://www.adafruit.com/product/3200) (includes LIPO charger)
 - [Sparkfun: Teensy -> Arduino shield](https://www.sparkfun.com/products/15716)
 - [Onehorse: STBC08 High-Current LiPo Battery Charger](https://www.tindie.com/products/onehorse/stbc08-high-current-lipo-battery-charger/)
 - [Onehorse: LiPo battery charger add-on](https://www.tindie.com/products/onehorse/lipo-battery-charger-add-on-for-teensy-31/)
