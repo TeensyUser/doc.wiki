@@ -62,3 +62,5 @@ Here are some of the prototype boards for mounting your project via soldering:
  * [ElectroCookie combination prototype boards](https://smile.amazon.com/dp/B07ZYPCXZ3/?coliid=I3HQNVQZ0MIUVM&colid=20A7VJ0WYPU1H&psc=1&ref_=lv_ov_lig_dp_it)
  * [ElectroCookie double column prototype board](https://smile.amazon.com/Prototype-Solderable-Breadboard-Electronics-Gold-Plated/dp/B07YSCKBD4/ref=sr_1_4?dchild=1&keywords=ElectroCookie&qid=1584601910&sr=8-4)
  * [ElectroCookie large prototype board](https://smile.amazon.com/ElectroCookie-Solderable-Breadboard-Electronics-Gold-Plated/dp/B07YBYZCTN/ref=sr_1_7?dchild=1&keywords=ElectroCookie&qid=1584601949&sr=8-7)
+ * [ElectroCookie snapable prototype board](https://smile.amazon.com/ElectroCookie-Snappable-Arduino-Electronics-Gold-Plated/dp/B08151V9TS/ref=sr_1_1?dchild=1&keywords=ElectroCookie&qid=1584666125&sr=8-1&th=1)
+ * [ElectroCookie Mini PCB prototype boards](https://smile.amazon.com/Solderable-Breadboard-Electronics-Gold-Plated-Multicolor/dp/B081MSKJJX/ref=sr_1_3?dchild=1&keywords=ElectroCookie&qid=1584666410&sr=8-3)
