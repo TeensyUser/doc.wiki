@@ -24,8 +24,10 @@ These are used as Serial1 or Serial2 [ ... ] denoted on the Teensy Card as TX1/R
 ## Details
 * Teensy LC: 3 serial ports, no serial ports have FIFOs
 * Teensy 3.1 & 3.2: 3 serial ports, Serial1 & Serial2 have 8 byte FIFOs
-* Teensy 3.5 & 3.6: 6 serial ports, Serial1 & Serial2 have 8 byte FIFOs |
+* Teensy 3.5 & 3.6: 6 serial ports, Serial1 & Serial2 have 8 byte FIFOs
 * Teensy 4.0: 7 serial ports, all serial ports have 4 byte FIFOs
+* Teensy LC, 3.1, 3.2, 3.5, and 3.6 have the first 3 serial ports on the same pins (Serial1 = 0/1, Serial2 = 9/10, Serial3 = 7/8).
+* Teensy 4.0 only has one serial port (Serial1) in the same location as the other Teensys.  Teensy 4.0 Serial2 (pins 7/8) is in the same location as the other Teensys Serial3.  The other serial ports are on different pins.  
 
 ## Sample Teensy sketch
 Sample Teensy sketch to feed UART Serial1 or Serial2 out USB Serial for use like an FTDI converter:
