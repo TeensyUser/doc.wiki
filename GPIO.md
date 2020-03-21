@@ -64,7 +64,6 @@ WIP: Shortly explain  Registers
 For accessing the GPIO registers directly it is necessary to know the mapping from GPIO registers and bits to the digital pins and vice versa. The following sketch prints out a table with these relations. The first column shows how the pins are mapped to the registers, the second column shows how the registers are mapped to the pins. The full code can be downloaded [here](https://github.com/TeensyUser/doc/tree/master/examples/GPIO/pinList)
 
 ```c++
-#include "Arduino.h"
 #include <algorithm>
 #include "pin.h"
 
@@ -82,8 +81,12 @@ void setup()
         pins2[pinNr] = p;
     }
 
-    std::sort(pins1, pins1 + CORE_NUM_DIGITAL, [](Pin *a, Pin *b) { return a->getPinNr() < b->getPinNr(); }); // Sort pins1 by pin
-    std::sort(pins2, pins2 + CORE_NUM_DIGITAL, [](Pin *a, Pin *b)                                             // Sort pins2 by GPIO and Bit
+    std::sort(pins1, pins1 + CORE_NUM_DIGITAL, [](Pin *a, Pin *b)  // Sort by pin number
+    {
+        return a->getPinNr() < b->getPinNr(); 
+    }); 
+
+    std::sort(pins2, pins2 + CORE_NUM_DIGITAL, [](Pin *a, Pin *b)   // Sort by GPIO and Bit
     {
         if (a->getGpioNr() < b->getGpioNr()) return true;
         if (a->getGpioNr() > b->getGpioNr()) return false;
