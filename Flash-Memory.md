@@ -12,6 +12,6 @@ Flash memory chips that are known to work include:
 
 Here is a post containing timing information on accessing [flash memory vs. SD cards](https://forum.pjrc.com/threads/57498-Can-I-play-multiple-mp3s-at-once-with-a-teensy-3-6-and-serialflash?p=225359#post225359).
 
-You can use Frank Boesing's Teensy Transfer to inspect, write to, read from flash memory:
+You can use Frank Boesing's Teensy Transfer to inspect, write to, and read from flash memory on a Teensy LC, 3.1, 3.2, 3.5, or 3.6 (right now it does not work on a Teensy 4.0):
 * [Github page with the code](https://github.com/FrankBoesing/TeensyTransfer)
 * [PJRC thread about TeensyTransfer](https://forum.pjrc.com/threads/33859-TeensyTransfer?p=101306)
