@@ -1,10 +1,10 @@
 <details>
 <summary>SD Cards</summary>
   <ul>
-    <li><a href='#SD1'>SD Shields</a></li>
-    <li><a href='#SD2'>Teensy 3.5, 3.6: BUILTIN_SDCARD</a></li>
-    <li><a href='#SD3'>Teensy 4.0: BUILTIN_SDCARD</a></li>
-    <li><a href='#SD4'>SD Card does not work as expected</a></li>
+    <li>[[SD Shields]]</li>
+    <li>[[Built in SD card-T3_5 and T3_6]]</li>
+    <li>[[Built in SD card-T4.0]]</li>
+    <li>[[SD Card does not work as expected]]</li>
   </ul>
 </details>
 
