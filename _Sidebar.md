@@ -50,6 +50,7 @@
      <li><a href="https://github.com/TeensyUser/doc/wiki/FAQ#sd-card">FAQ: SD Card</a></li>
      <li>[[USB Audio]]</li>
      <li>[[Audio WAV Files]]</li>
+     <li>[[Flash Memory]]</li>
   </ul>
 </details>
 
