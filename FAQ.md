@@ -34,3 +34,5 @@
   </ul>
 </details>
 
+*****
+[[How to add content to the FAQ]]
