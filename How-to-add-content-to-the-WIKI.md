@@ -13,11 +13,11 @@ A WIKI is only as good as its structure. It will only be used if one easily and 
 - **Basics:** This contains stuff which should give new users a quick head start. 
 - Information about the built in interfaces like SPI, UART..., how to access it, related libraries etc go into 
   **Connectivity:**.
-- **PC Communication:** Should contain information and tutorials on how to communicate to connected PCs. Especially for 
-  beginners it might be difficult to go beyond displaying text on the serial monitor. So, examples showing how to 
-  communicate with PCs running various operating systems would be very valuable. 
-- **Displays, Audio and Video, Libraries** is obvious
+- **PC Communication:** Contains information and tutorials on how to communicate to connected PCs. Especially for 
+  beginners it might be difficult to go beyond displaying some text on the serial monitor. So, examples showing the PC 
+  side of the communication might be valuable (various operating systems, various programming languages).
+- **Displays, Audio, Video and Libraries** is obvious
 - Information about the Arduino IDE and alternative build systems should go into **Compiling and Uploading**
-- Parts, Vendors, ECAD libraries, Soldering tutorials etc go into **Electronics**
+- Parts, Vendors, MCAD files and ECAD libraries, soldering tutorials etc can be found into **Electronics**
 - **Fun Stuff** is, well, fun stuff
 - **Tipps & Tricks** contains tutorials and other information which might be useful for others. 
