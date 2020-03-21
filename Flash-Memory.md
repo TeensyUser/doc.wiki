@@ -7,3 +7,5 @@ You would use the [Serial Flash](https://github.com/PaulStoffregen/SerialFlash) 
 
 Flash memory chips that are known to work include:
 * [W25Q128JVSIQ-ND](https://www.digikey.com/product-detail/en/winbond-electronics/W25Q128JVSIQ/W25Q128JVSIQ-ND/5803943), 128 megabit/16 megabyte storage.
+
+Here is a post containing timing information on accessing [flash memory vs. SD cards](https://forum.pjrc.com/threads/57498-Can-I-play-multiple-mp3s-at-once-with-a-teensy-3-6-and-serialflash?p=225359#post225359)
