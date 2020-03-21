@@ -17,7 +17,7 @@ These are used as Serial1 or Serial2 [ ... ] denoted on the Teensy Card as TX1/R
 
 * TBD: There are differences across the Teensy's with regard to FIFO support. T_4.x has FIFO on all ports, T_3.x on #1 and #2.  These FIFO's allow effective speeds of 2 or 3 M baud
 
-* Teensy 3.1, 3.2, 3.5, and 3.6 have hardware flow control using *CTS* and *RTS* on some serial ports.  The *RTS* pin can be any pin, the *CTS* pin is fixed based on the serial port.
+* Teensy 3.1, 3.2, 3.5, and 3.6 have hardware flow control using *CTS* and *RTS* on some serial ports.  The *RTS* pin can be any pin, the *CTS* pin is fixed based on the serial port.  The Teensy LC and 4.0 do not have hardware support for *CTS*.
 
 * Features and functions are supported according to the [Arduino Serial](https://www.arduino.cc/reference/en/language/functions/communication/serial/) and [Teensy Serial](https://github.com/TeensyUser/doc/wiki/UART-:-Universal-asynchronous-receiver-transmitter) links.
 
