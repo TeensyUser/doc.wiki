@@ -12,9 +12,9 @@
 <summary>USB Serial Communication</summary>
   <ul>
     [[My-Teensy-won't-communicate-via-USB-Serial]]
-    <li><a href="#SERIAL_2">My Teensy doesn't Show Up as Serial Device</a></li> 
-    <li><a href="#SERIAL_3">Printing floats with printf doesn't work on my TeensyLC</a></li>  
-    <li><a href="#SERIAL_4">Windows screwed up my ports, how do I recover?</a></li>
+    [[My-Teensy-doesn't-show-up-as-serial-device]]
+    [Printing-floats-with-printf-doesn't-work-on-my-TeensyLC]]
+    [[Windows-screwed-up-my-ports]]
   </ul>
 </details>  
 <details>
