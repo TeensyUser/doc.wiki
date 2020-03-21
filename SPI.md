@@ -8,7 +8,7 @@ Each SPI bus has 3 dedicated pins shared with all devices on the SPI bus:
 * Each device has at least one additional pin per device (*CS*) that says the device is active;
 * Some SPI devices have a *D/C* pin that says whether the data being sent is data or command;
 * Some SPI devices have other pins, such as a reset pin.
-* The Teensy 3.2 pinout card uses the name *DOUT* instead of *MOSI* and *DIN* instead of *MISO*.
+* The Teensy 3.2 pinout card uses the name *DOUT* instead of *MOSI*, *DIN* instead of *MISO*, and *SCK* instead of *SCLK*.
 
 ## SPI documentation and tutorials
 * [TI documentation](http://www.ti.com/lit/ug/sprugp2a/sprugp2a.pdf)
