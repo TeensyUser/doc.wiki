@@ -21,7 +21,7 @@
 <summary>Uploading Firmware</summary>
   <ul>
     <li>[[Is there a command line uploader?]]</li> 
-    <li><a href="#UPL_2">How do I upload firmware over the air (OTA)?</a></li> 
+    <li>[[How do I upload firmware over the air?]]</li> 
     <li><a href="#UPL_3">Can I upload firmware from within my PC application?</a></li> 
     <li><a href="#UPL_4">Can I read the firmware back from a Teensy</a></li> 
     <li><a href="#UPL_5">Why do I need to press the program button to upload</a></li>
@@ -34,13 +34,6 @@
   </ul>
 </details>
 
-
-***********************************************
-### <a name='UPL_1'></a>Is there a command line uploader?
-* Yes, [here](https://www.pjrc.com/teensy/loader_cli.html) you find some information about the usage and installation of the PJRC CLI. Sources can be found [here](https://github.com/PaulStoffregen/teensy_loader_cli).   
-**Note:** Looks like the CLI can only program Teensies in usb serial mode without pressing the program button. For other USB modes you need to first start the bootloader by pressing the programming button. (*Please remove this remark if it is fixed already*)
-
-* [TyTools](https://github.com/Koromix/tytools) also contain a CLI version. 
 
 ***********************************************
 ### <a name='UPL_2'></a> How do I upload firmware over the air (OTA)?
