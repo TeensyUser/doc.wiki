@@ -11,10 +11,10 @@
 <details>
 <summary>USB Serial Communication</summary>
   <ul>
-    [[My-Teensy-won't-communicate-via-USB-Serial]]
-    [[My-Teensy-doesn't-show-up-as-serial-device]]
-    [Printing-floats-with-printf-doesn't-work-on-my-TeensyLC]]
-    [[Windows-screwed-up-my-ports]]
+    <li>[[My-Teensy-won't-communicate-via-USB-Serial]]</li>
+    <li>[[My-Teensy-doesn't-show-up-as-serial-device]]</li>
+    <li>[[Printing-floats-with-printf-doesn't-work-on-my-TeensyLC]]</li>
+    <li>[[Windows-screwed-up-my-ports]]</li>
   </ul>
 </details>  
 <details>
