@@ -11,16 +11,16 @@
 <details>
 <summary>USB Serial Communication</summary>
   <ul>
-    <li>[[My-Teensy-won't-communicate-via-USB-Serial]]</li>
-    <li>[[My-Teensy-doesn't-show-up-as-serial-device]]</li>
-    <li>[[Printing-floats-with-printf-doesn't-work-on-my-TeensyLC]]</li>
-    <li>[[Windows-screwed-up-my-ports]]</li>
+    <li>[[My Teensy won't communicate via USB-Serial]]</li>
+    <li>[[My Teensy doesn't show up as serial device]]</li>
+    <li>[[Printing floats with printf doesn't work on my TeensyLC]]</li>
+    <li>[[Windows screwed up my ports]]</li>
   </ul>
 </details>  
 <details>
 <summary>Uploading Firmware</summary>
   <ul>
-    <li><a href="#UPL_1">Is there a command line uploader?</a></li> 
+    <li>[[Is there a command line uploader?]]</li> 
     <li><a href="#UPL_2">How do I upload firmware over the air (OTA)?</a></li> 
     <li><a href="#UPL_3">Can I upload firmware from within my PC application?</a></li> 
     <li><a href="#UPL_4">Can I read the firmware back from a Teensy</a></li> 
