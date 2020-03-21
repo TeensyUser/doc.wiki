@@ -35,36 +35,6 @@
 </details>
 
 
-***
-[//]:#(======================================================================================================)
-### <a name='SERIAL_1'></a> My Teensy won't communicate via USB Serial
-- Cables
-  - Did you check your cable? There are a lot of charge only cables out there which have no communication lines. 
-    **NOTE:** good cables can go bad.
-  - Teensy 4.x uses 480 Mbps USB unlike prior Teensys that work at 12 Mbps. So, cheap/bad cables which worked fine with a T3.x might fail with a T4.x.
-- Sketch
-  - Did you wait for an established USB connection before sending data (see [here](../Serial) for details)?
- 
-***********************************************
-### <a name='SERIAL_2'></a> My Teensy doesn't Show Up as Serial Device
-TBD
-
-***********************************************
-### <a name='SERIAL_3'></a>Printing floats with printf doesn't work when using size optimizing
-The code required for the printf type of functions gets very large when you use floating point numbers. If you set the Optimize option to 'Smallest Code', the linker uses a reduced sets of standard libraries which do not implement printf for floats.   
-**Note:** TeensyLC uses 'Smallest Code' as default.  
-https://forum.pjrc.com/threads/59851-Problem-with-compiler-optimisatioon-and-sprintf?p=231902#post231902
-
-***********************************************
-
-### <a name='SERIAL_4'>Windows screwed up my ports, how do I recover?
-Windows stores some information like the port number it assigned to which combination of VID/PID/MI/SN of the device. This allows devices like Teensies to automatically get the same port number after rebooting or changing the hub port you connected it to. Sometimes (seldom) Windows screws up this information and gets confused. 
-
-- It might assign the same port number to more than one device
-- It might not detect your device correctly. 
-
-Usually you can detect this error condition in the device manager where it marks those ports with a yellow warning sign. In those cases try to uninstall the device. Use the key combination WIN & BREAK to open control panel, look for the device in the device manager, right click and uninstall. After that remove the device from your usb hub and reconnect. 
-
 ***********************************************
 ### <a name='UPL_1'></a>Is there a command line uploader?
 * Yes, [here](https://www.pjrc.com/teensy/loader_cli.html) you find some information about the usage and installation of the PJRC CLI. Sources can be found [here](https://github.com/PaulStoffregen/teensy_loader_cli).   
