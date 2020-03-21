@@ -1,4 +1,11 @@
 <details>
+<summary>Audio</summary>
+  <ul>
+   <li>[[Audio WAV Files]]</li>
+  </ul>
+</details>
+
+<details>
 <summary>SD Cards</summary>
   <ul>
     <li>[[SD Shields]]</li>
