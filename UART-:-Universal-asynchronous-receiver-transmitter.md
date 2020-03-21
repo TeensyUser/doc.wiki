@@ -17,7 +17,7 @@ These are used as Serial1 or Serial2 [ ... ] denoted on the Teensy Card as TX1/R
 
 * TBD: There are differences across the Teensy's with regard to FIFO support. T_4.x has FIFO on all ports, T_3.x on #1 and #2.  These FIFO's allow effective speeds of 2 or 3 M baud
 
-* Features and functions are supported according to the [Arduino Serial](https://www.arduino.cc/reference/en/language/functions/communication/serial/) link.
+* Features and functions are supported according to the [Arduino Serial](https://www.arduino.cc/reference/en/language/functions/communication/serial/) and [Teensy Serial](https://github.com/TeensyUser/doc/wiki/UART-:-Universal-asynchronous-receiver-transmitter) links.
 
 * On Teensy Serial is USB Serial - using native USB hardware and does not share any pins with Serial1 like some Arduino devices.
 
