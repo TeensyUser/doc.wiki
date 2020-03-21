@@ -9,3 +9,7 @@ Flash memory chips that are known to work include:
 * [W25Q128JVSIQ-ND](https://www.digikey.com/product-detail/en/winbond-electronics/W25Q128JVSIQ/W25Q128JVSIQ-ND/5803943), 128 megabit/16 megabyte storage.
 
 Here is a post containing timing information on accessing [flash memory vs. SD cards](https://forum.pjrc.com/threads/57498-Can-I-play-multiple-mp3s-at-once-with-a-teensy-3-6-and-serialflash?p=225359#post225359).
+
+You can use Frank Boesing's Teensy Transfer to inspect, write to, read from flash memory:
+* [Githut page with the code](https://github.com/FrankBoesing/TeensyTransfer)
+* [PJRC thread about TeensyTransfer](https://forum.pjrc.com/threads/33859-TeensyTransfer?p=101306)
