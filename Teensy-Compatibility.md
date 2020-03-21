@@ -3,6 +3,7 @@ While there are differences between the various ARM Teensys there is also a lot 
 
 The areas where ARM Teensys are compatible are:
 * The first 28 pins are laid out in a 2x14 grid, with the Teensy being 0.7" wide;
+* All ARM Teensys use a micro-USB connector;
 * The main ground, VIN, and 3.3v pins are in the same location;
 * The analog ground pin in the Teensy 3.1, 3.2, 3.5, and 3.6 is in the same location as the secondary ground pin in the Teensy LC and 4.0.  Thus you should use this ground pin for the analog pins;
 * The inner pin VUSB that gives the USB voltage is in the same spot in all Teensys;
