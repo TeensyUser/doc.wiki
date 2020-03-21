@@ -1,8 +1,12 @@
+# UART : Universal asynchronous receiver transmitter
+
+## Links
 * [UART](https://en.wikipedia.org/wiki/Universal_asynchronous_receiver-transmitter): Universal asynchronous receiver transmitter
 * [Arduino Serial](https://www.arduino.cc/reference/en/language/functions/communication/serial/)
 * [Teensy Serial](https://github.com/TeensyUser/doc/wiki/UART-:-Universal-asynchronous-receiver-transmitter)
 
-### On ARM Teensy the UARTs are 3.3V 
+## Information
+* **On ARM Teensy the UARTs are 3.3V** 
 
 * Physical connection requires RX and Tx and GND between two similar devices - and Tx on each end connects to Rx on the other end.
 
@@ -13,11 +17,18 @@ These are used as Serial1 or Serial2 [ ... ] denoted on the Teensy Card as TX1/R
 
 * TBD: There are differences across the Teensy's with regard to FIFO support. T_4.x has FIFO on all ports, T_3.x on #1 and #2.  These FIFO's allow effective speeds of 2 or 3 M baud
 
-Features and functions are supported according to the [Arduino Serial](https://www.arduino.cc/reference/en/language/functions/communication/serial/) link.
+* Features and functions are supported according to the [Arduino Serial](https://www.arduino.cc/reference/en/language/functions/communication/serial/) link.
 
-On Teensy Serial is USB Serial - using native USB hardware and does not share any pins with Serial1 like some Arduino devices.
+* On Teensy Serial is USB Serial - using native USB hardware and does not share any pins with Serial1 like some Arduino devices.
 
-### Sample Teensy sketch to feed UART Serial1 or Serial2 out USB Serial for use like an FTDI converter:
+## Details
+* Teensy LC: 3 serial ports, no serial ports have FIFOs
+* Teensy 3.1 & 3.2: 3 serial ports, Serial1 & Serial2 have 8 byte FIFOs
+* Teensy 3.5 & 3.6: 6 serial ports, Serial1 & Serial2 have 8 byte FIFOs |
+* Teensy 4.0: 7 serial ports, all serial ports have 4 byte FIFOs
+
+## Sample Teensy sketch
+Sample Teensy sketch to feed UART Serial1 or Serial2 out USB Serial for use like an FTDI converter:
 ```cpp
 #define LOOP_BAUD   115200
 
