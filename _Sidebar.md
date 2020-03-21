@@ -16,7 +16,7 @@
 <details>
   <summary>Connectivity</summary>
   <ul>   
-    <li> [[UART]] </li>
+    <li> [[UART|UART-Universal-asynchronous-receiver-transmitter]] </li>
     <li> [[I2C]]</li>
     <li> [[SPI]] </li>
     <li> [[CAN]] </li>
