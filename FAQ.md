@@ -20,17 +20,17 @@
 <details>
 <summary>Uploading Firmware</summary>
   <ul>
-    <li>[[Is there a command line uploader?]]</li> 
-    <li>[[How do I upload firmware over the air?]]</li> 
-    <li>[[Can I upload firmware from within my PC application?]]</li> 
-    <li>Can I read the firmware back from a Teensy? -> No!</li> 
-    <li>[[Why do I need to press the program button to upload?]]</li>
+    <li>[[Is there a command line uploader]]</li> 
+    <li>[[How do I upload firmware over the air]]</li> 
+    <li>[[Can I upload firmware from within my PC application]]</li> 
+    <li>Can I read the firmware back from a Teensy -> No!</li> 
+    <li>[[Why do I need to press the program button to upload]]</li>
   </ul>
 </details>
 <details>
 <summary>Miscellaneous</summary>
   <ul>
-    <li>[[How can I read the serial number from code?]]</li>   
+    <li>[[How can I read the serial number from code]]</li>   
   </ul>
 </details>
 
