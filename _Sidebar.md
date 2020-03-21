@@ -106,5 +106,5 @@
     <li>[[C-Gibberish]]
   </ul>
 </details>  
-[[FAQ]]
+**[[FAQ]]**
 
