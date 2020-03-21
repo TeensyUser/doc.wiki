@@ -1,5 +1,6 @@
 * [UART](https://en.wikipedia.org/wiki/Universal_asynchronous_receiver-transmitter): Universal asynchronous receiver transmitter
 * [Arduino Serial](https://www.arduino.cc/reference/en/language/functions/communication/serial/)
+* [Teensy Serial](https://github.com/TeensyUser/doc/wiki/UART-:-Universal-asynchronous-receiver-transmitter)
 
 ### On ARM Teensy the UARTs are 3.3V 
 
