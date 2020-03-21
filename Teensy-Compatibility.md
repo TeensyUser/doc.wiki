@@ -7,7 +7,7 @@ The areas where ARM Teensys are compatible are:
 * The main ground, VIN, and 3.3v pins are in the same location;
 * The analog ground pin in the Teensy 3.1, 3.2, 3.5, and 3.6 is in the same location as the secondary ground pin in the Teensy LC and 4.0.  Thus you should use this ground pin for the analog pins;
 * The inner pin VUSB that gives the USB voltage is in the same spot in all Teensys;
-* All Teensys have a solder joint that normally connects VIN and VUSB to power the Teensy, but you can cut the solder connection if you want to separate the USB from the normal power pin;
+* All Teensys have a solder pad that normally connects VIN and VUSB to power the Teensy, but you can cut the solder pad if you want to separate the USB from the normal power pin;
 * Pins 0/1 are connected to the first serial port;
 * Pins 7/8 are also connected to a serial port, though it is Serial2 in the Teensy 4.0 and Serial3 in the Teensy 3.x and LC boards;
 * Pins 11/12/13 are the first SPI port (MOSI, MISO, and SCLK).  Pin 10 is commonly used for the CS pin;
