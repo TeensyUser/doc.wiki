@@ -1,0 +1,9 @@
+# Flash Memory
+The [Teensy audio shield](https://www.pjrc.com/store/teensy3_audio.html) contains 8 pads that you can solder a SOIC 8-pin flash memory chip to the shield.
+
+You can also use a SOIC-8 pin to through hole pin header to bring out the flash memory, such as the [Sparkfun BOB-13655](https://www.digikey.com/product-detail/en/sparkfun-electronics/BOB-13655/1568-1123-ND/5528943).
+
+You would use the [Serial Flash](https://github.com/PaulStoffregen/SerialFlash) library to access this memory.
+
+Flash memory chips that are known to work include:
+* [W25Q128JVSIQ-ND](https://www.digikey.com/product-detail/en/winbond-electronics/W25Q128JVSIQ/W25Q128JVSIQ-ND/5803943), 128 megabit/16 megabyte storage.
