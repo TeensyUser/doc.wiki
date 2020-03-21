@@ -5,8 +5,8 @@
 * Pressing the Button puts the Teensy into a HID mode to present a link to program the Teensy
 * Reference cards can be found here https://www.pjrc.com/teensy/pinout.html
 
-### Current Teensy boards use 32 bit ARM-Cortex microcontrollers
-Includes Teensy :: 
+### Current Teensy boards use 32 bit ARM-Cortex-M microcontrollers
+Includes Teensy:
 * LC (Cortex-M0+)
 * 3.2 (Cortex-M4)
 * 3.5, 3.6 (Cortex-M4, floating point unit with single precision (32Bit)) 
