@@ -22,15 +22,15 @@
   <ul>
     <li>[[Is there a command line uploader?]]</li> 
     <li>[[How do I upload firmware over the air?]]</li> 
-    <li><a href="#UPL_3">Can I upload firmware from within my PC application?</a></li> 
-    <li><a href="#UPL_4">Can I read the firmware back from a Teensy</a></li> 
-    <li><a href="#UPL_5">Why do I need to press the program button to upload</a></li>
+    <li>[[Can I upload firmware from within my PC application?]]</li> 
+    <li>[[Can I read the firmware back from a Teensy?]]</li> 
+    <li>[[Why do I need to press the program button to upload?]]</li>
   </ul>
 </details>
 <details>
 <summary>Miscellaneous</summary>
   <ul>
-    <li><a href="#MISC_1">How can I read the serial number from code</a></li>   
+    <li>[[How can I read the serial number from code?]]</li>   
   </ul>
 </details>
 
