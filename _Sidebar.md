@@ -6,6 +6,7 @@
     <li>[[First Things]]</li>
     <li>[[Forum Search]]</li>
     <li>[[Datasheets]]</li>
+    <li>[[Teensy Compatibility]]</li>
     <li>[[Pins]]</li>
     <li>[[Teensy Vendors|Vendors]]</li>
     <li>[[Teensy Shields and Breakout Boards]]</li>
