@@ -12,4 +12,63 @@ These are used as Serial1 or Serial2 [ ... ] denoted on the Teensy Card as TX1/R
 
 Features and functions are supported according to the [Arduino Serial](https://www.arduino.cc/reference/en/language/functions/communication/serial/) link.
 
+### Sample Teensy sketch to feed UART Serial1 or Serial2 out USB Serial for use like an FTDI converter:
+'''cpp
+#define LOOP_BAUD   115200
+
+void setup() {
+	Serial.begin(115200);
+	while (!Serial && millis() < 4000 );
+	pinMode( LED_BUILTIN, OUTPUT );
+	digitalWrite(LED_BUILTIN, 1);
+	Serial.println("\n" __FILE__ " " __DATE__ " " __TIME__);
+	Serial1.begin( LOOP_BAUD );
+	Serial2.begin( LOOP_BAUD );
+	Serial.print("\n Serial 1 or 2 USE BAUD::");
+	Serial.println(LOOP_BAUD);
+}
+
+char rdBuff[1025];
+void loop() {
+	if ( Serial.available() ) {
+		int ii;
+		someBlink();
+		while ( (ii = Serial.available()) ) {
+			if ( ii > 1024 )ii = 1024;
+			Serial.readBytes( rdBuff, ii);
+			rdBuff[ii] = 0;
+			Serial.write( rdBuff, ii );
+		}
+	}
+	if ( Serial1.available() ) {
+		int ii;
+		someBlink();
+		while ( (ii = Serial1.available()) ) {
+			if ( ii > 1024 )ii = 1024;
+			Serial1.readBytes( rdBuff, ii);
+			rdBuff[ii] = 0;
+			Serial.write( rdBuff, ii );
+		}
+	}
+	if ( Serial2.available() ) {
+		int ii;
+		someBlink();
+		while ( (ii = Serial2.available()) ) {
+			if ( ii > 1024 )ii = 1024;
+			Serial2.readBytes( rdBuff, ii);
+			rdBuff[ii] = 0;
+			Serial.write( rdBuff, ii );
+		}
+	}
+
+}
+
+uint32_t LastB = 0;
+void someBlink() {
+	if ( millis() - LastB > 100) {
+		LastB = millis();
+		digitalWrite(LED_BUILTIN, !digitalRead(LED_BUILTIN));
+	}
+}
+'''
 On Teensy Serial is USB Serial - using native USB hardware and does not share any pins with Serial1 like some Arduino devices.
