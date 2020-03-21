@@ -8,7 +8,7 @@ Most of the information about Teensies can be found in the [PJRC forum](forum.pj
   - AND is working correspondingly but is the default anyway. 
   - If you need all posts containing say, intervaltimer but newer then February 2020 you can search for [```site:forum.pjrc.com intervaltimer after:2020-01-31```](https://www.google.com/search?q=site:forum.pjrc.com+intervaltimer+after:2020-01-31). 'before:' works accordingly and can be combined with 'after:'   
 
-## **Bing:**    
+### **Bing:**    
 Any information anyone?
 
 ## Search Engines in Chrome
