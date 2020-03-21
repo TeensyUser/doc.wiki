@@ -6,7 +6,7 @@
 * [Teensy Serial](https://www.pjrc.com/teensy/td_serial.html) :: PJRC Teensy notes
 
 ## Information
-* **On ARM Teensy the UARTs are 3.3V** 
+* **On ARM Teensy the UARTs are 3.3V**.  Note, Teensy LC, 3.6, and 4.0 can be damaged if they are attached to a 5v system via a UART.
 
 * Physical connection requires RX and Tx and GND between two similar devices - and Tx on each end connects to Rx on the other end.
 
