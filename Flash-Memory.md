@@ -3,6 +3,8 @@ The [Teensy audio shield](https://www.pjrc.com/store/teensy3_audio.html) contain
 
 You can also use a SOIC-8 pin to through hole pin header to bring out the flash memory, such as the [Sparkfun BOB-13655](https://www.digikey.com/product-detail/en/sparkfun-electronics/BOB-13655/1568-1123-ND/5528943).
 
+Paul Stoffregen has said that the forthcoming Teensy 4.1 will have pads to solder 8 pin QSPI flash memory chips directly on the Teensy.
+
 You would use the [Serial Flash](https://github.com/PaulStoffregen/SerialFlash) library to access this memory.
 
 Flash memory chips that are known to work include:
