@@ -1,5 +1,3 @@
-# UART : Universal asynchronous receiver transmitter
-
 ## Links
 * [UART](https://en.wikipedia.org/wiki/Universal_asynchronous_receiver-transmitter): Universal asynchronous receiver transmitter
 * [Arduino Serial](https://www.arduino.cc/reference/en/language/functions/communication/serial/)
