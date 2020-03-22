@@ -38,6 +38,8 @@ Make your own cables of custom sizes and lengths:
  * [Crimping tool #2](https://www.pololu.com/product/1928)
  * [Video explaining about the wires and crimped connectors](https://www.youtube.com/watch?v=iiSwtFufOME&feature=youtu.be)
 
+One thing to watch out for is the pin being pushed out of the crimp pin headers, particularly when using breadboards that need some force to insert the male pins.  You might consider adding a dab of glue when putting the crimped pin into housing so that the pin doesn't come out.
+
 ### <a name="Prototype boards">Prototype boards</a>
 Here are some of the prototype boards for mounting your project via soldering:
  * [DrAzzy: Various sizes of prototype boards](https://www.tindie.com/products/drazzy/mini-protoboard-pieces-28-pcs-set-only-6/)
