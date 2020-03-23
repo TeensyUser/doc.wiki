@@ -57,12 +57,13 @@
 <details>
   <summary>Libraries</summary>
   <ul>  
-     <li> <a href="https://www.pjrc.com/teensy/td_libs.html">PJRC library documentation</a></li>
+     <li> <a href="https://www.pjrc.com/teensy/td_libs.html">PJRC library documentation</a> -- note, as of March 23rd, 2020, it did not always contain Teensy 4.0 documentation.
      <li> [[Peripherals]]    
      <li> [[Moving Motors]]
      <li> [[Rotary Encoders]]      
      <li> [[Audio / MIDI]]
      <li> [[USB Connectivity]]
+     <li> [[Touch Sensing]]
   </ul>
 </details>
 
