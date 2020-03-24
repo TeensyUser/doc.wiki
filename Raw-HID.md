@@ -1,11 +1,16 @@
 **Tutorial**
+* [General](#General HID information)
 * [Sending data from the Teensy](#SendingdatafromtheTeensy)
 * [Receiving data on the PC](#ReceivingdataonthePC)
 * [Sending reports to the Teensy](#SendingreportstotheTeensy)
 
-HID devices usually don't need a device driver which makes them very attractive for the user. Just plug it in and it works. All HID devices exchange data organized in so called reports. To find out how the data in these reports is organized the host (PC) requests a report descriptor when it detects a new device. For Teensy rawHID the report is a simple 64 byte data-chunk which makes data exchange very easy for both, the host and the device application.
+### General HID information
 
-HID devices can not actively send data to the PC. Instead, they prepare a report and inform the host about it. As soon as it finds time it will collect the report from the device.
+HID devices usually do not require a device driver, which makes them very attractive. A user can plug in a HID compatible device at any time and it works without any additional software installation.
+
+To exchange data with the host, all HID devices use so-called HID reports. Device developers are basically free to design the content of these reports as they wish. To enable the Host to find out how the data for a special device is structured, a HID device must provide a report descriptor which the Host can query if necessary. The HID report of a Teensy RAWHID device is a simple 64-byte data block, making data exchange extremely easy for both the host and the device application. 
+
+HID devices can not actively send data to the PC. Instead, they prepare a report and inform the host about it. As soon as the host finds time it will collect the report from a buffer in the device.
 
 ### <a name='SendingdatafromtheTeensy'></a>Sending data from the Teensy
 Using the Teensy RawHID usb mode is very easy. If, for example, you want to send data to the PC you simply fill a 64 byte buffer with your data and provide it for collecting by `usb_rawhid_send(void* buffer, int timeout)`. The first parameter is the address of the 64 byte buffer, the second parameter is a timeout in ms. If the host didn't collect the report after the timeout the teensy will abort the operation.
@@ -34,7 +39,7 @@ You can distinguish them by having a look at their usagepage and usages:
 - RAWHID: usage = 0xFFAB, usage page: 0x0200
 - SEREMU: usage = 0xFFC9, usage page: 0x0004
 
-The following Win10 (dotNet, c#) example shows how to read in those packages. It uses [Mike ò Brians hidlibrary](https://www.nuget.org/packages/hidlibrary/3.3.24) to talk to the HID devices. The application looks for a device with the correct VID/PID and the RAWHID usage. If it finds one it waits for HID Reports from the Teensy and prints the first byte of the report on the console.
+The following Win10 (dotNet, c#) example shows how to read in those packages. It uses [Mike ò Brians hidlibrary](https://www.nuget.org/packages/hidlibrary/3.3.24) to talk to the HID devices. The application looks for devices with the correct VID/PID and identifies the correct one by checking its usage identifier. If it finds the correct device it waits for HID Reports from the Teensy and prints out the first byte of the received report on the console.
 
 ```c#
 using HidLibrary;
@@ -120,13 +125,14 @@ void loop()
 And here some output, written by the Teensy (note that we limited the text to 64byte in this simple example)
 
 ![image](https://user-images.githubusercontent.com/12611497/77443269-40cadc00-6deb-11ea-9bbc-1af0ceca361d.png)
-
-
-
 Both, firmware and software can be downloaded from here: https://github.com/TeensyUser/doc/tree/master/examples/HID
 
-Forum posts:
-* https://forum.pjrc.com/threads/56963-Teensy-HID-C-project?p=210528&viewfull=1#post210528
+### Additional Resources: 
+- PJRC Raw HID page: https://www.pjrc.com/teensy/rawhid.html
+- Forum posts:
+  - [Teensy HID C project](https://forum.pjrc.com/threads/56963-Teensy-HID-C-project?)
+  - [Which of the two hidraw devices is my RawHID](https://forum.pjrc.com/threads/46214-Which-of-the-two-quot-hidraw-quot-devices-is-my-RawHID)
+  - [A way to know when the host polls an USB endpoint](https://forum.pjrc.com/threads/45429-A-way-to-know-when-the-host-polls-an-USB-endpoint)
 ***
 
 # Additional Information from FrankB
