@@ -1,7 +1,7 @@
 List of libraries for using the USB ports in host and device mode
 
 ### MTP
-MTP Responder for Teensy 4.0 and T3.x
+MTP Responder for Teensy 4.0 and T3.6.  While the Teensy 3.5 uses the same PCB as the Teensy 3.6, it does not provide for USB host support like the Teensy 4.0 and 3.6 do.
 
 <details>
 <summary>Details</summary>
