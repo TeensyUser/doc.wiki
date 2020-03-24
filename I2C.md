@@ -47,10 +47,24 @@
 ## I2C cabling
 There are 3 main ways I2C provide cabling:
  - **Through hole pins**: Many I2C devices provide 4 holes to solder in male/female pin headers or solder wires directly.  Some devices provide two sets of holes to allow daisy chaining to connect multiple devices.  There is no commonality in terms of order of the 4 pins (power, ground, *SCL*, and *SDA*).  If you are bringing out custom cables, most devices group the power/ground pins together and the *SCL*/*SDA* pins together, so you can bring out 2 sets of 2 pin cables to be able to connect to most devices.
+
  - **JST PH** connections (2mm pitch): Adafruit uses 4 pin *JST PH* connections for many of its I2C devices, and calls it **STEMMA**.  The Grove and Gravity systems also use 4 pin *JST PH* connectors for various 3/4 pin devices, and the I2C cables use the same order.
+
  - **JST SH** connections (1mm pitch): Adafruit uses the 4 pin *JST SH* connections for the smaller boards, and calls the cabling **STEMMA QT**.  Sparkfun uses the same connector, and calls it **QWIIC**.
- - **Differences**: Adafruit has a page that explains the differences between the various cabling system: [What is Stemma](https://learn.adafruit.com/introducing-adafruit-stemma-qt/what-is-stemma).  There are various cables out there to convert from one system to another.
- - **Interrupts**: Some devices, such as the *MCP23017* and *MCP23008* I2C port expanders, provide a fifth pin that allows you to connect the pin to a pin on the Teensy, and it goes high when new data is available.  You can attach an interrupt to that pin to be notified when new data is available.  This can be used to reduce the amount of busy waiting that the Teensy does.  The *JST PH* and *JST SH* cabling systems do not provide an interrupt pin.
+
+ - **Differences between STEMMA and QWIIC**: Adafruit has a page that explains the differences between the various cabling system: [What is Stemma](https://learn.adafruit.com/introducing-adafruit-stemma-qt/what-is-stemma).
+
+ - **Interrupts**: Some devices, such as the **MCP23017** and **MCP23008** I2C port expanders, provide a fifth pin that allows you to connect the pin to a pin on the Teensy, and it goes high when new data is available.  You can attach an interrupt to that pin to be notified when new data is available.  This can be used to reduce the amount of busy waiting that the Teensy does.  The **STEMMA/JST PH** and **QWIIC/JST SH** cabling systems do not provide an interrupt pin.
+
+ - **Converter cables**: Adafruit sells the following converter cables:
+   - [[STEMMA/JST PH male to 4 pin female jumper wire socket]](https://www.adafruit.com/product/3950)
+   - [[STEMMA/JST PH male to 4 pin male jumper wire socket]](https://www.adafruit.com/product/3955)
+   - [[STEMMA/JST PH male to 4 pin cable with alligator clips]](https://www.adafruit.com/product/4029)
+   - [[STEMMA/JST PH male to 4 pin cable, no connector]](https://www.adafruit.com/product/4045)
+   - [[STEMMA/JST PH male to QWIIC/JST SH male]](https://www.adafruit.com/product/4424)
+   - [[QWIIC/JST SH male to 4 pin female jumper wire socket]](https://www.adafruit.com/product/4397)
+   - [[QWIIC/JST SH male to 4 pin male jumper wire socket]](https://www.adafruit.com/product/4209)
+   - [[QWIIC/JST SH male to 4 pin cable with alligator clips]](https://www.adafruit.com/product/4398)
 
 ## Open Source Drivers
 Some companies such as [[Adafruit]](https://www.adafruit.com/) and [[Sparkfun]](https://www.sparkfun.com/) write various Open Source drivers for the boards that they sell.  A lot of times, you can find cheaper clones of the boards out on the internet.  Obviously if you buy the branded board, you are helping to fund the creation of the open source drivers, whereas the cheaper board is cheaper.  In addition, the companies can replace the board if it has a manufacturing defect, while with a no-name clone, you might not have any after sale support.  You can also go onto the vendor forums and ask questions about how the board works, and perhaps suggest changes to the driver that the driver author might consider.  It is a trade-off you need to decide to do when buying these boards.
