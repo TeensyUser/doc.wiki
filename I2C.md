@@ -58,22 +58,27 @@ There are 3 main ways I2C provide cabling:
  - **Interrupts**: Some devices, such as the **MCP23017** and **MCP23008** I2C port expanders, provide a fifth pin that allows you to connect the pin to a pin on the Teensy, and it goes high when new data is available.  You can attach an interrupt to that pin to be notified when new data is available.  This can be used to reduce the amount of busy waiting that the Teensy does.  The **STEMMA/JST PH** and **QWIIC/JST SH** cabling systems do not provide an interrupt pin.
 
  - **Converter cables**: Adafruit sells the following converter cables:
-   - [[STEMMA/JST PH male to 4 pin female jumper wire socket]](https://www.adafruit.com/product/3950)
-   - [[STEMMA/JST PH male to 4 pin male jumper wire socket]](https://www.adafruit.com/product/3955)
-   - [[STEMMA/JST PH male to 4 pin cable with alligator clips]](https://www.adafruit.com/product/4029)
-   - [[STEMMA/JST PH male to 4 pin cable, no connector]](https://www.adafruit.com/product/4045)
-   - [[STEMMA/JST PH male to QWIIC/JST SH male]](https://www.adafruit.com/product/4424)
-   - [[QWIIC/JST SH male to 4 pin female jumper wire socket]](https://www.adafruit.com/product/4397)
-   - [[QWIIC/JST SH male to 4 pin male jumper wire socket]](https://www.adafruit.com/product/4209)
-   - [[QWIIC/JST SH male to 4 pin cable with alligator clips]](https://www.adafruit.com/product/4398)
+   - [STEMMA/JST PH male to 4 pin female jumper wire socket](https://www.adafruit.com/product/3950)
+   - [STEMMA/JST PH male to 4 pin male jumper wire socket](https://www.adafruit.com/product/3955)
+   - [STEMMA/JST PH male to 4 pin cable with alligator clips](https://www.adafruit.com/product/4029)
+   - [STEMMA/JST PH male to 4 pin cable, no connector](https://www.adafruit.com/product/4045)
+   - [STEMMA/JST PH male to QWIIC/JST SH male](https://www.adafruit.com/product/4424)
+   - [QWIIC/JST SH male to 4 pin female jumper wire socket](https://www.adafruit.com/product/4397)
+   - [QWIIC/JST SH male to 4 pin male jumper wire socket](https://www.adafruit.com/product/4209)
+   - [QWIIC/JST SH male to 4 pin cable with alligator clips](https://www.adafruit.com/product/4398)
 
 ## Open Source Drivers
-Some companies such as [[Adafruit]](https://www.adafruit.com/) and [[Sparkfun]](https://www.sparkfun.com/) write various Open Source drivers for the boards that they sell.  A lot of times, you can find cheaper clones of the boards out on the internet.  Obviously if you buy the branded board, you are helping to fund the creation of the open source drivers, whereas the cheaper board is cheaper.  In addition, the companies can replace the board if it has a manufacturing defect, while with a no-name clone, you might not have any after sale support.  You can also go onto the vendor forums and ask questions about how the board works, and perhaps suggest changes to the driver that the driver author might consider.  It is a trade-off you need to decide to do when buying these boards.
+Some companies such as [Adafruit](https://www.adafruit.com/) and [Sparkfun](https://www.sparkfun.com/) write various Open Source drivers for the boards that they sell.  A lot of times, you can find cheaper clones of the boards out on the internet.  Obviously if you buy the branded board, you are helping to fund the creation of the open source drivers, whereas the cheaper board is cheaper.  In addition, the companies can replace the board if it has a manufacturing defect, while with a no-name clone, you might not have any after sale support.  You can also go onto the vendor forums and ask questions about how the board works, and perhaps suggest changes to the driver that the driver author might consider.  It is a trade-off you need to decide to do when buying these boards.
 
 ## I2C boards
 Some notable I2C boards that exist include:
-- [[MCP23017]](https://www.adafruit.com/product/732): Add up to 16 digital inputs or outputs per board.  There are 3 address pins, so you can have up to 8 separate _MCP23017_ boards on the I2C bus, or 128 digital input/output pins.  You can get generic versions of the MCP23017 chipset from other vendors.  One driver for the _MCP23017_ is **Adafruit-MCP23017-Arduino-Library**.
-- [[ADS1015]](https://www.adafruit.com/product/1083): Add up to 4 analog inputs per board (12-bit resolution).  You can have up to 4 ADS1015 boards on the I2C bus.  The inputs can either be 4 separate inputs, or two differential channels, and you can adjust the gain..  The driver for both the _ADS1015_ and _ADS1115_ boards is **Adafruit_ADS1X15**.  The ADS1015 has a higher sample rate than the ADA1115.
-- [[ADS1115]](https://www.adafruit.com/product/1085): Add up to 4 analog inputs per board (16-bit resolution).  You can have up to 4 ADS1115 boards on the I2C bus.  The inputs can either be 4 separate inputs, or two differential channels, and you can adjust the gain..  The driver for both the _ADS1015_ and _ADS1115_ boards is **Adafruit_ADS1X15**.  The ADS1115 has a higher resolution than the ADS1015.  Note in general, when you get to higher resolutions, you need to be more careful in designing the circuit.
-- [[OLED 128x64 mono display]](https://www.adafruit.com/product/938): If you need a simple monochrome display, the 128x64 OLED displays might fit the bill.  The Adafruit board can be either I2C or SPI, depending on whether the solder jumpers are connected or not.  The new version of the display now has STEMMA (JST PH) connectors in addition to through hole pins.  The Adafruit driver is **Adafruit_SSD1306**.  In addition to the Adafruit branded display, you can find a lot of generic versions of the display out on sites like ebay.
-- [[OLED 128x32 mono display]](https://www.adafruit.com/product/4440): This display uses the same driver (**Adafruit_SSD1306**) as the previous display.  Like the previous display, you can buy the Adafruit branded display, or you can buy cheaper clones on the internet.
+
+- [MCP23017](https://www.adafruit.com/product/732): Add up to 16 digital inputs or outputs per board.  There are 3 address pins, so you can have up to 8 separate _MCP23017_ boards on the I2C bus, or 128 digital input/output pins.  You can get generic versions of the MCP23017 chipset from other vendors.  One driver for the _MCP23017_ is **Adafruit-MCP23017-Arduino-Library**.
+
+- [ADS1015](https://www.adafruit.com/product/1083): Add up to 4 analog inputs per board (12-bit resolution).  You can have up to 4 ADS1015 boards on the I2C bus.  The inputs can either be 4 separate inputs, or two differential channels, and you can adjust the gain..  The driver for both the _ADS1015_ and _ADS1115_ boards is **Adafruit_ADS1X15**.  The ADS1015 has a higher sample rate than the ADA1115.
+
+- [ADS1115](https://www.adafruit.com/product/1085): Add up to 4 analog inputs per board (16-bit resolution).  You can have up to 4 ADS1115 boards on the I2C bus.  The inputs can either be 4 separate inputs, or two differential channels, and you can adjust the gain..  The driver for both the _ADS1015_ and _ADS1115_ boards is **Adafruit_ADS1X15**.  The ADS1115 has a higher resolution than the ADS1015.  Note in general, when you get to higher resolutions, you need to be more careful in designing the circuit.
+
+- [OLED 128x64 mono display](https://www.adafruit.com/product/938): If you need a simple monochrome display, the 128x64 OLED displays might fit the bill.  The Adafruit board can be either I2C or SPI, depending on whether the solder jumpers are connected or not.  The new version of the display now has STEMMA (JST PH) connectors in addition to through hole pins.  The Adafruit driver is **Adafruit_SSD1306**.  In addition to the Adafruit branded display, you can find a lot of generic versions of the display out on sites like ebay.
+
+- [OLED 128x32 mono display](https://www.adafruit.com/product/4440): This display uses the same driver (**Adafruit_SSD1306**) as the previous display.  Like the previous display, you can buy the Adafruit branded display, or you can buy cheaper clones on the internet.
