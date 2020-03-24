@@ -1,7 +1,7 @@
 <details>
 <summary>Arduino IDE</summary>
   <ul>
-   <li>[[Where are my *.hex files]]</li>
+   <li>[[Where are my hex files]]</li>
   </ul>
 </details>
 
