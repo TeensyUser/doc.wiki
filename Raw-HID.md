@@ -68,7 +68,7 @@ namespace receiver
 
 ### <a name='SendingreportstotheTeensy'></a>Sending reports to the Teensy
 
-The following example demonstrates sending RAWHID reports from a PC to a Teensy. Instead of a boring incrementing number, this time we read a random advice slip from adviceslip.com and send it to the Teensy.
+The following example demonstrates sending RAWHID reports from a PC to a Teensy. Instead of sending a boring incrementing number, this time we send a random advice slip from adviceslip.com to the Teensy.
 
 ```c#
 using HidLibrary;
@@ -83,7 +83,10 @@ namespace hid
     {
         static void Main(string[] args)
         {
-            var teensy = HidDevices.Enumerate(0x16C0, 0x0486).Where(d => d.Capabilities.Usage == 512).FirstOrDefault();
+            var teensy = HidDevices.Enumerate(0x16C0, 0x0486)    // 0x486 -> usb type raw hid
+                        .Where(d => d.Capabilities.Usage==0x200) // usage 0x200 -> RawHID usage
+                        .FirstOrDefault();                       // take the first one we find on the USB bus
+
             if (teensy == null || !teensy.IsConnected) return;
 
             for(int loops = 0; loops< 10; loops++)               // don't read too much data from the web page...
@@ -107,9 +110,7 @@ namespace hid
 The receiving code on the Teensy is as simple as this:
 
 ```c++
-void setup()
-{
-}
+void setup(){}
 
 void loop()
 {
@@ -117,15 +118,16 @@ void loop()
 
     if(usb_rawhid_recv(buf, 10) > 0)  // Wait for a received raw hid report
     {
-      Serial.println(buf);            // and print it on Serial
+      Serial.println(buf);            // and print it on Serial (actually a SEREMU interface in this case)
     }
 }
 ```
 
-And here some output, written by the Teensy (note that we limited the text to 64byte in this simple example)
+And here the output which was written by the Teensy to the serial monitor (note that we limited the text length to 64 byte in this simple example)
 
 ![image](https://user-images.githubusercontent.com/12611497/77443269-40cadc00-6deb-11ea-9bbc-1af0ceca361d.png)
-Both, firmware and software can be downloaded from here: https://github.com/TeensyUser/doc/tree/master/examples/HID
+
+Both, firmware and software can be downloaded from [here](https://github.com/TeensyUser/doc/tree/master/examples/HID).
 
 ### Additional Resources: 
 - PJRC Raw HID page: https://www.pjrc.com/teensy/rawhid.html
@@ -135,10 +137,10 @@ Both, firmware and software can be downloaded from here: https://github.com/Teen
   - [A way to know when the host polls an USB endpoint](https://forum.pjrc.com/threads/45429-A-way-to-know-when-the-host-polls-an-USB-endpoint)
 ***
 
+
+
+
 # Additional Information from FrankB
-
-
-
 ### <a name='Teensyhidlisten'></a>Teensy hidlisten
 Teensy 2 only: https://www.pjrc.com/teensy/hid_listen.html
 
