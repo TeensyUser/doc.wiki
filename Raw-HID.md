@@ -1,16 +1,9 @@
-<!-- vscode-markdown-toc -->
-	* [Sending data from the Teensy](#SendingdatafromtheTeensy)
-	* [Receiving data on the PC](#ReceivingdataonthePC)
-	* [Sending reports to the Teensy](#SendingreportstotheTeensy)
-	* [Teensy hidlisten](#Teensyhidlisten)
-	* [Teensy gateway](#Teensygateway)
-	* [winhidlisten](#winhidlisten)
-
-<!-- vscode-markdown-toc-config
-	numbering=false
-	autoSave=true
-	/vscode-markdown-toc-config -->
-<!-- /vscode-markdown-toc -->
+* [Sending data from the Teensy](#SendingdatafromtheTeensy)
+* [Receiving data on the PC](#ReceivingdataonthePC)
+* [Sending reports to the Teensy](#SendingreportstotheTeensy)
+* [Teensy hidlisten](#Teensyhidlisten)
+* [Teensy gateway](#Teensygateway)
+* [winhidlisten](#winhidlisten)
 
 HID devices usually don't need a device driver which makes them very attractive for the user. Just plug it in and it works. All HID devices exchange data organized in so called reports. To find out how the data in these reports is organized the host (PC) requests a report descriptor when it detects a new device. For Teensy rawHID the report is a simple 64 byte data-chunk which makes data exchange very easy for both, the host and the device application.
 
