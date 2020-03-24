@@ -13,3 +13,9 @@
 
 ## USA
 - **OSH Park** (https://oshpark.com/)
+
+## EUROPE
+- **Beta Layout** (https://beta-layout.com/)
+  - Good quality, fast, but expensive
+  - Provide stencils and front panels
+  - [3D-MID](https://uk.beta-layout.com/3d-mid/)
