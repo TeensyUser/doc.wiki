@@ -1,4 +1,11 @@
 <details>
+<summary>Arduino IDE</summary>
+  <ul>
+   <li>[[Where are my *.hex files]]</li>
+  </ul>
+</details>
+
+<details>
 <summary>Audio</summary>
   <ul>
    <li>[[Audio WAV Files]]</li>
