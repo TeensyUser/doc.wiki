@@ -1,10 +1,10 @@
 **Tutorial**
-* [General](#General HID information)
+* [General HID Information](#General)
 * [Sending data from the Teensy](#SendingdatafromtheTeensy)
 * [Receiving data on the PC](#ReceivingdataonthePC)
 * [Sending reports to the Teensy](#SendingreportstotheTeensy)
 
-### General HID information
+### <a name='General'></a> General HID information
 
 HID devices usually do not require a device driver, which makes them very attractive. A user can plug in a HID compatible device at any time and it works without any additional software installation.
 
