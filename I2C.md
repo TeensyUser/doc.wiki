@@ -3,7 +3,8 @@
 - Devices can either be the I2C master or slave.
 - Teensys might have multiple I2C buses, but a lot of the libraries out there assume there is only one I2C bus, because the early AVR 328p based Arduino systems only had one I2C bus.
 - To access the main I2C bus, use the **Wire** external class.  On systems with a second I2C bus, use **Wire1** instead of **Wire** to access the second I2C, and **Wire2** to access the third I2C bus.
-- Each I2C slave has an address it listens to.  On some devices there are solder pads or pins that allow you to configure which I2C address is used.  Other devices have an I2C command that allows you to change the I2C address.  Other I2C devices just have a single I2C address.
+- Each I2C slave has a 7-bit address it listens to.  On some devices there are solder pads or pins that allow you to configure which I2C address is used.  Other devices have an I2C command that allows you to change the I2C address.  Other I2C devices just have a single I2C address.
+- The **Wire -> Scanner.ino** example program lists many of the common I2C addresses used.
 - There are I2C multiplexers out there that allow you to connect multiple I2C devices that have the same address.  One such multiplexer is the Adafruit TCA9548A board (https://www.adafruit.com/product/2717) that allows you to split an I2C bus into 8 separate I2C buses. 
 - An older Arduino I2C tutorial is at: (http://www.gammon.com.au/i2c).
 - I2C has 4 pins: Power, ground, **SDA**, and **SCL**.
