@@ -7,6 +7,8 @@ In order to use the USB host support for the Teensy 4.0, you have to bring out t
 
 The inner 5 pins of the Teensy 3.6 that provides the HOST USB support are laid out to be able to use common USB adapter cables made to go from a PC motherboard to USB.  The PJRC company sells one of these [cables](https://www.pjrc.com/store/cable_usb_host_t36.html) in their store.
 
+The Teensy 3.6 has solder pads underneath the Teensy that allows you to pass 5 volts from the Teensy to the USB devices, or whether the USB device must provide its own power (for example being connected to a USB powered hub).
+
 <details>
 <summary>Details</summary>
 <ul>
