@@ -31,6 +31,7 @@
     <li> [[USB Serial|Serial]] </li>     
     <li> [[HID|Raw-HID]] </li>
     <li> [[SEREMU]]</li>   
+    <li> [[RS422]] </li>
   </ul>  
 </details>
 
