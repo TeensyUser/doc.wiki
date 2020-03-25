@@ -1,6 +1,7 @@
 ## Compiler explorer
 Godbolt is a useful tools which shows you the Assembler-code of short code snippets. You can compare different compiler versions, too.
-
+* https://godbolt.org/z/i4dL_i (GCC 5.4, AVR - Teensy 2.x)
+* https://godbolt.org/z/y4oh33 (GCC 5.4.1, Arm-Cortex M0+ - Teensy LC)
 * https://godbolt.org/z/uVo6fG (GCC 5.4.1, Arm-Cortex M4 - Teensy 3.x)
 * https://godbolt.org/z/Qc5dNE (GCC 5.4.1, Arm-Cortex M7 - Teensy 4)
 
