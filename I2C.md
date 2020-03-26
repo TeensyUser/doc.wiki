@@ -9,6 +9,8 @@
 - An older Arduino I2C tutorial is at: (http://www.gammon.com.au/i2c).
 - I2C has 4 pins: Power, ground, **SDA**, and **SCL**.
 
+![](https://user-images.githubusercontent.com/2457514/77649593-62060680-6f6a-11ea-9829-ad14f3319d6c.png)
+
 ## I2C debugging
 - There are various I2C drivers and oscilloscopes out there to allow debugging I2C connections
 - Excamera Labs provides: https://i2cdriver.com/ and https://i2cdriver.com/mini.html
@@ -36,7 +38,7 @@
 
 - A lower resistance will charge/discharge the cable's capacitance faster, which results in steeper edges. With the wider pulses of lower frequencies a less steep edge won't influence the pulse's shape as much.
 Therefore the I2C specification gives maximum values for the pull-up resistors as a function of bus capacitance for three speed classes: 
- ![The minimum values are defined in function of the bus voltage, and should limit the current through the drivers.](https://i.stack.imgur.com/FoxON.png)
+ ![The minimum values are defined in function of the bus voltage, and should limit the current through the drivers.](https://user-images.githubusercontent.com/2457514/77649626-734f1300-6f6a-11ea-8f27-ca5e7f6b9edb.png)
 - The Adafruit Teensy -> feather adapter does **not** provide pull-up resistors.
 - [NXP I2C Specification](https://www.nxp.com/docs/en/user-guide/UM10204.pdf)
 
