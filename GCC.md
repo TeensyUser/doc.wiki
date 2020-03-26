@@ -1,3 +1,4 @@
+![](https://e2e.ti.com/cfs-file/__key/communityserver-blogs-components-weblogfiles/00-00-00-07-62/2311.gcc.jpg)
 ## Compiler explorer
 Godbolt is a useful tools which shows you the Assembler-code of short code snippets. You can compare different compiler versions, too.
 * https://godbolt.org/z/i4dL_i (GCC 5.4, AVR - Teensy 2.x)
