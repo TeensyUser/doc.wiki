@@ -15,13 +15,14 @@
 
 <details>
   <summary>Connectivity</summary>
-  <ul>   
-    <li> [[UART|UART-Universal-asynchronous-receiver-transmitter]] </li>
-    <li> [[I2C]]</li>
+  <ul>  
+    <li> [[CAN]] </li> 
+    <li> [[GPIO]] </li>
+    <li> [[I2C]] </li>
+    <li> [[RS422]] </li>
     <li> [[SPI]] </li>
-    <li> [[CAN]] </li>
-    <li> [[SD-Card]]</li>
-    <li> [[GPIO]]</li>
+    <li> [[SD-Card]] </li>
+    <li> [[UART|UART-Universal-asynchronous-receiver-transmitter]] </li>
   </ul>  
 </details>
 
@@ -30,8 +31,7 @@
   <ul>
     <li> [[USB Serial|Serial]] </li>     
     <li> [[HID|Raw-HID]] </li>
-    <li> [[SEREMU]]</li>   
-    <li> [[RS422]] </li>
+    <li> [[SEREMU]]</li>
   </ul>  
 </details>
 
