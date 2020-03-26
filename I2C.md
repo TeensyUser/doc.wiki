@@ -33,6 +33,10 @@
 - Most newer Adafruit and Sparkfun I2C devices provide their own pull-up resistors.
 - For the main I2C bus, there is an example program (**Wire** -> **Scanner**) that probes the main I2C bus to see what devices are present.  If this example hangs, you need to add pull-up resistors.
 - The Teensy Audio shields and the Teensy Prop shields, each provide 2.2K pull-up resistors on the main I2C bus.
+
+- A lower resistance will charge/discharge the cable's capacitance faster, which results in steeper edges. With the wider pulses of lower frequencies a less steep edge won't influence the pulse's shape as much.
+Therefore the I2C specification gives maximum values for the pull-up resistors as a function of bus capacitance for three speed classes: 
+ ![The minimum values are defined in function of the bus voltage, and should limit the current through the drivers.](https://i.stack.imgur.com/FoxON.png)
 - The Adafruit Teensy -> feather adapter does **not** provide pull-up resistors.
 
 ## Multiple I2C ports
