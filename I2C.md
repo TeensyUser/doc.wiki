@@ -38,6 +38,7 @@
 Therefore the I2C specification gives maximum values for the pull-up resistors as a function of bus capacitance for three speed classes: 
  ![The minimum values are defined in function of the bus voltage, and should limit the current through the drivers.](https://i.stack.imgur.com/FoxON.png)
 - The Adafruit Teensy -> feather adapter does **not** provide pull-up resistors.
+- [NXP I2C Specification](https://www.nxp.com/docs/en/user-guide/UM10204.pdf)
 
 ## Multiple I2C ports
 - Most Teensys have more than one I2C bus.
