@@ -13,11 +13,11 @@
 - - [Sparkfun: Teensy -> Arduino shield](https://www.sparkfun.com/products/15716)
 - - [Sparkfun: TeensyView, 128x32 mono OLED diplay](https://www.sparkfun.com/products/14048)
 
-- Onehorse shields:
+- Onehorse Shields:
 - - [Onehorse: STBC08 High-Current LiPo Battery Charger](https://www.tindie.com/products/onehorse/stbc08-high-current-lipo-battery-charger/)
 - - [Onehorse: LiPo battery charger add-on](https://www.tindie.com/products/onehorse/lipo-battery-charger-add-on-for-teensy-31/)
 
-- Burgess World shields:
+- Burgess World Shields:
 - - [Burgess World: Arduino shield for Teensy 4.0, ESP8266 wifi, bluetooth](https://www.tindie.com/products/cburgess129/arduino-teensy4-teensy-40-expansion-board/?pt=ac_prod_search)
 - - [Burgess World: Arduino shield for Teensy 3.2, ESP8266 wifi, bluetooth](https://www.tindie.com/products/cburgess129/arduino-teensy-v44-with-wifibluetoothnrf24l01/)
 
@@ -29,7 +29,7 @@
 - - [Blackaddr: Arduino Teensy Guitar Audio Shield](https://www.tindie.com/products/Blackaddr/arduino-teensy-guitar-audio-shield/)
 - - [Blackaddr: Adapt Teensy 4.0 to Teensy Guitar Audio Shield](https://www.tindie.com/products/Blackaddr/tga-pro-teensy-40-adapter/)
 
-- Other shields:
+- Other Shields:
 - - [HighCee Aerial Robotics: JST GH-1.25-4P connectors for I2C0, I2C1, CAN0, CAN1, SER2 and SER5](https://www.tindie.com/products/arbutus/teensy-4-carrier-and-breakout/)
 - - [Knick Knack Sound: Phin6 MIDI Controller (powered by Teensy)](https://www.tindie.com/products/KnickKnackSound/phin6-midi-controller-powered-by-teensy/)
 - - [Pico: Teensy 3/LC Proto board, Arduino Shield, nRF24L01+](https://www.tindie.com/products/pico/teensy-3lc-proto-board-arduino-shield-nrf24l01/)
