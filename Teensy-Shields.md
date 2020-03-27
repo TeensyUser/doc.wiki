@@ -1,15 +1,22 @@
 # Teensy Shields
-- [PJRC: Teensy prop shield with motion sensor](https://www.pjrc.com/store/prop_shield.html)
-- [PJRC: Teensy low cost prop shield, no motion sensor](https://www.pjrc.com/store/prop_shield_lowcost.html)
-- [PJRC: Teensy audio adapter](https://www.pjrc.com/store/teensy3_audio.html)
-- - Revision C board is for Teensy 3.1, 3.2, 3.5, or 3.6;
-- - Revision D board is for Teensy 4.0.
+- PJRC shields:
+- - [PJRC: Teensy prop shield with motion sensor](https://www.pjrc.com/store/prop_shield.html)
+- - [PJRC: Teensy low cost prop shield, no motion sensor](https://www.pjrc.com/store/prop_shield_lowcost.html)
+- - [PJRC: Teensy audio adapter](https://www.pjrc.com/store/teensy3_audio.html)
+- - - Revision C board is for Teensy 3.1, 3.2, 3.5, or 3.6;
+- - - Revision D board is for Teensy 4.0.
 
-- [Adafruit: Teensy -> Feather Adapter](https://www.adafruit.com/product/3200) (includes LIPO charger)
-- [Sparkfun: Teensy -> Arduino shield](https://www.sparkfun.com/products/15716)
-- [Sparkfun: TeensyView, 128x32 mono OLED diplay](https://www.sparkfun.com/products/14048)
-- [Onehorse: STBC08 High-Current LiPo Battery Charger](https://www.tindie.com/products/onehorse/stbc08-high-current-lipo-battery-charger/)
-- [Onehorse: LiPo battery charger add-on](https://www.tindie.com/products/onehorse/lipo-battery-charger-add-on-for-teensy-31/)
+- Adafruit Shields
+- - [Adafruit: Teensy -> Feather Adapter](https://www.adafruit.com/product/3200) (includes LIPO charger)
+
+- Sparkfun Shields
+- - [Sparkfun: Teensy -> Arduino shield](https://www.sparkfun.com/products/15716)
+- - [Sparkfun: TeensyView, 128x32 mono OLED diplay](https://www.sparkfun.com/products/14048)
+
+- Onehorse shields:
+- - [Onehorse: STBC08 High-Current LiPo Battery Charger](https://www.tindie.com/products/onehorse/stbc08-high-current-lipo-battery-charger/)
+- - [Onehorse: LiPo battery charger add-on](https://www.tindie.com/products/onehorse/lipo-battery-charger-add-on-for-teensy-31/)
+
 - [Hyperbolic Labs: Nano-sized LiPo Charger for Teensy](https://www.tindie.com/products/hyperbolic_designs/nano-sized-lipo-charger-for-teensy/) (Out of stock since October 2019)
 - [Burgess World: Arduino shield for Teensy 4.0, ESP8266 wifi, bluetooth](https://www.tindie.com/products/cburgess129/arduino-teensy4-teensy-40-expansion-board/?pt=ac_prod_search)
 - [Burgess World: Arduino shield for Teensy 3.2, ESP8266 wifi, bluetooth](https://www.tindie.com/products/cburgess129/arduino-teensy-v44-with-wifibluetoothnrf24l01/)
