@@ -26,6 +26,35 @@
 - [Fredick Hübinette's Teensy Saber Electronics V3](https://fredrik.hubbe.net/lightsaber/v3/)
 - [Teensy Beats Shield Bare PCB](https://www.tindie.com/products/1b5e5667/teensy-beats-shield-bare-pcb/)
 
+## Feather boards available that should work with the Teensy -> Feather adapter
+- [Adafruit: Teensy -> Feather Adapter](https://www.adafruit.com/product/3200) (includes LIPO charger)
+- Adafruit: Power relays
+- - [Adafruit: Feather power relay](https://www.adafruit.com/product/3191)
+- - [Adafruit: Latching mini power relay](https://www.adafruit.com/product/2923)
+- - [Adafruit: Non-latching mini power relay](https://www.adafruit.com/product/2895)
+- Adafruit Prototype boards
+- - [Adafruit: Single prototype board](https://www.adafruit.com/product/2884)
+- - [Adafruit: Double prototype board](https://www.adafruit.com/product/2890)
+- - [Adafruit: Triple prototype board](https://www.adafruit.com/product/3417)
+- - [Adafruit: Terminal block](https://www.adafruit.com/product/2926)
+- Adafruit: Displays
+- - [Adafruit: TFT 2.4" display + touchscreen](https://www.adafruit.com/product/3315)
+- - [Adafruit: 15x7 CharliePlex display](https://www.adafruit.com/product/3134) (this is Red, other colors are available)
+- - [Adafruit: 4x8 Neopixel](https://www.adafruit.com/product/2945)
+- Adafruit: Motors
+- - [Adafruit: DC motor + stepper](https://www.adafruit.com/product/2927)
+- - [Adafruit: 8-channel PWM or Servo](https://www.adafruit.com/product/2928)
+- Adafruit: Communication
+- - [Adafruit: Feather ethernet](https://www.adafruit.com/product/3201)
+- - [Adafruit: LoRa Radio FeatherWing - RFM95W 900 MHz - RadioFruit](https://www.adafruit.com/product/3231)
+- - [Adafruit: Arilift wifi via ESP32](https://www.adafruit.com/product/4264)
+- Adafruit: Miscellaneous
+- - [Adafruit: GPS](https://www.adafruit.com/product/3133)
+- - [Adafruit: Power monitoring](https://www.adafruit.com/product/3650)
+- - [Adafruit: Music maker](https://www.adafruit.com/product/3357)
+- [Adafruit: 0.56" 4-digit 7-segment display](https://www.adafruit.com/product/3108) (this is Red, other colors are available)
+- [Sparkfun: Feather to Qwiic I2C](https://www.adafruit.com/product/4515)
+
 ## Teensy 3.X to access the bottom solder pads
 - [Loglows Teensy Tindie page](https://www.tindie.com/browse/teensy/)
 - [OSH park PCB to access Teensy 3.2 bottom pads from FrankB](https://oshpark.com/shared_projects/cYQjHdCu)
