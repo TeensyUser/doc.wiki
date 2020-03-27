@@ -1,3 +1,4 @@
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/SPI_three_slaves.svg/300px-SPI_three_slaves.svg.png)
 # SPI (Serial Peripheral Interface)
 All ARM Teenys have at least 1 SPI bus, some have more than one.
 
