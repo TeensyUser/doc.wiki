@@ -16,6 +16,7 @@
 <details>
   <summary>Connectivity</summary>
   <ul>  
+    <li> [[FLEXIO]] </li> 
     <li> [[CAN]] </li> 
     <li> [[GPIO]] </li>
     <li> [[I2C]] </li>
