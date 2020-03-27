@@ -53,6 +53,13 @@ Therefore the I2C specification gives maximum values for the pull-up resistors a
 - Teensy LC has 1 additional I2C bus (23/22 are SDA1/SCL1).
 - Unfortunately a lot of Arduino I2C device libraries were written on devices that only bring out one I2C bus, so the library doesn't have options to specify a different I2C bus.  If you want to use a second or third I2C bus, you might have to clone and rename the device library so that it either has an option to specify the I2C bus or just always uses a specific I2C bus.  
 
+## I2C speed grades
+The I2C buses can run at various [speed grades](https://www.i2c-bus.org/speed/)
+ - standard mode: 100 kbit/s;
+ - full speed: 400 kbit/s;
+ - fast mode: 1 mbit/s; (and)
+ - high speed: 3,2 Mbit/s
+
 ## I2C cabling
 There are 3 main ways I2C provide cabling:
  - **Through hole pins**: Many I2C devices provide 4 holes to solder in male/female pin headers or solder wires directly.  Some devices provide two sets of holes to allow daisy chaining to connect multiple devices.  There is no commonality in terms of order of the 4 pins (power, ground, *SCL*, and *SDA*).  If you are bringing out custom cables, most devices group the power/ground pins together and the *SCL*/*SDA* pins together, so you can bring out 2 sets of 2 pin cables to be able to connect to most devices.
