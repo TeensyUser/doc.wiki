@@ -1,12 +1,7 @@
 # Teensy Shields and Breakout Boards
 - [[Teensy Shields]]
 - [[Feather Wings]]
-
-## Teensy 3.X to access the bottom solder pads
-- [Loglows Teensy Tindie page](https://www.tindie.com/browse/teensy/)
-- [OSH park PCB to access Teensy 3.2 bottom pads from FrankB](https://oshpark.com/shared_projects/cYQjHdCu)
-- [OSH park PCB to access Teensy 3.5/3.6 bottom pads from W7PUA](https://oshpark.com/shared_projects/H0aJfAiW)
-- [pcbs.io PCB to convert Teensy 3.5/3.6 pinout to Teensy 3.2 from FrankB](https://pcbs.io/share/8gXO3)
+- [[Teensy 3.x breakout boards]]
 
 ## Teensy 4.0 to access the bottom solder pads
 - [PJRC has this list: breakout-board-for-teensy-4-0](https://www.pjrc.com/breakout-board-for-teensy-4-0/)
