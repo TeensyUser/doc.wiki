@@ -5,6 +5,7 @@
 - [PJRC: Teensy audio adapter](https://www.pjrc.com/store/teensy3_audio.html) (Revision C board is for Teensy 3.2, 3.5, or 3.6; Revision D board is for Teensy 4.0)
 - [Adafruit: Teensy -> Feather Adapter](https://www.adafruit.com/product/3200) (includes LIPO charger)
 - [Sparkfun: Teensy -> Arduino shield](https://www.sparkfun.com/products/15716)
+- [Sparkfun: TeensyView, 128x32 mono OLED diplay](https://www.sparkfun.com/products/14048)
 - [Onehorse: STBC08 High-Current LiPo Battery Charger](https://www.tindie.com/products/onehorse/stbc08-high-current-lipo-battery-charger/)
 - [Onehorse: LiPo battery charger add-on](https://www.tindie.com/products/onehorse/lipo-battery-charger-add-on-for-teensy-31/)
 - [Hyperbolic Labs: Nano-sized LiPo Charger for Teensy](https://www.tindie.com/products/hyperbolic_designs/nano-sized-lipo-charger-for-teensy/) (Out of stock since October 2019)
@@ -26,7 +27,7 @@
 - [Fredick Hübinette's Teensy Saber Electronics V3](https://fredrik.hubbe.net/lightsaber/v3/)
 - [Teensy Beats Shield Bare PCB](https://www.tindie.com/products/1b5e5667/teensy-beats-shield-bare-pcb/)
 
-## Feather boards available that should work with the Teensy -> Feather adapter
+## Feather wings that should work with the Teensy -> Feather adapter
 - [Adafruit: Teensy -> Feather Adapter](https://www.adafruit.com/product/3200) (includes LIPO charger)
 
 - Adafruit: Power relays
