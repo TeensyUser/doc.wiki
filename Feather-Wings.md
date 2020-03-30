@@ -1,54 +1,70 @@
 # Feather Wings
 These feather wings should work with the Teensy -> Feather adapter
-
 - [Adafruit: Teensy -> Feather Adapter](https://www.adafruit.com/product/3200) (includes LIPO charger)
 
-- Adafruit: Power relays
-- - [Adafruit: Feather power relay](https://www.adafruit.com/product/3191)
-- - [Adafruit: Latching mini power relay](https://www.adafruit.com/product/2923)
-- - [Adafruit: Non-latching mini power relay](https://www.adafruit.com/product/2895)
+## Teensy/Feather compatibility
+- The Feather adapter was designed around the Teensy 3.1/3.2 boards;
+- The Teensy 3.5 and 3.6 are longer than the 3.1/3.2 boards, and the interior 5 pins (*Reset*, *Program*, *3.3*, *ground*, and *Vbat* are in a different location).
+- - This means you need to mount the Teensy either under the feather adapter or up taller so the board is over the LIPO charger at the back of the feather.
+- - You will need to use a wire to connect A21 (the first DAC) to the pin where the A14 is on the feather adapter (between the *Program* pin and pin 13).
+- - You will also need a wire to connect the *Program* pin and where it is on the Teensy 3.2.
+- - Instead of the *Program* pin, you could connect the *Reset* pin instead.
+- - The *Vbat* and rear *3.3v* and *ground* pins do not need to be connected.
+- The Teensy 4.0 is the same shape as the Teensy 3.2, but there are a few differences.
+- - The Teensy 4.0 only has the *VUSB* pin as an interior pin.  It doesn't have *AREF*, *A10*, and *A11*.
+- - The feather adapter does not bring out *A10* and *A11*, so you don't need to connect them.
+- - The feather adapter does bring out *AREF*.  The Teensy 4.0 does not have an adjustable analog reference voltage, so you should connect *3.3v* to the *AREF* pin in the feather adapter.
+- - The Teensy 4.0 does not have a DAC (digital to analog converter) that can be used to play mono sounds.  This means you cannot use mono sound produced by feather wings like the *prop maker*.
+- - The *on/off* pin on the Teensy 4.0 is where the DAC pin (A14) is located on the Teensy 3.1/3.2.  You will need to verify that any feather wings you use do not use this pin.  Or you could just not attach the pin to the feather adapter.
 
-- Adafruit Prototype boards
-- - [Adafruit: Single prototype board](https://www.adafruit.com/product/2884)
-- - [Adafruit: Double prototype board](https://www.adafruit.com/product/2890)
-- - [Adafruit: Triple prototype board](https://www.adafruit.com/product/3417)
-- - [Adafruit: Quad 2x2 prototype board](https://www.adafruit.com/product/4253)
-- - [Adafruit: Quad side-by-side prototype board](https://www.adafruit.com/product/4254)
-- - [Adafruit: Terminal block](https://www.adafruit.com/product/2926)
+## Power relays
+- [Adafruit: Feather power relay](https://www.adafruit.com/product/3191)
+- [Adafruit: Latching mini power relay](https://www.adafruit.com/product/2923)
+- [Adafruit: Non-latching mini power relay](https://www.adafruit.com/product/2895)
 
-- Adafruit: Displays
-- - [Adafruit: TFT 2.4" 320x240 display + touchscreen](https://www.adafruit.com/product/3315)
-- - [Adafruit: TFT 3.5" 480x320 display + touchscreen](https://www.adafruit.com/product/3651)
-- - [Adafruit: 15x7 CharliePlex display](https://www.adafruit.com/product/2965)
-- - [Adafruit: Tri-color 2.13" 212x104 e-ink display](https://www.adafruit.com/product/4128)
-- - [Adafruit: Mono 2.13" 250x122 e-ink display](https://www.adafruit.com/product/4195)
-- - [Adafruit: OLED 128x32](https://www.adafruit.com/product/2900)
-- - [Adafruit: 4x8 Neopixel, i.e. WS2812B LEDs](https://www.adafruit.com/product/2945)
-- - [Adafruit: 6x12 Dotstar, i.e. Apa102 LEDs](https://www.adafruit.com/product/3449)
-- - [Adafruit: 0.54" quad alphanumeric 14-segment display](https://www.adafruit.com/product/3127)
-- - [Adafruit: 0.56" 4 digit 7-segment display](https://www.adafruit.com/product/3106)
-- - [Adafruit: Mini TFT color display with joystick](https://www.adafruit.com/product/3321)
-- - [Adafruit: AMG8833 IR Thermal Camera](https://www.adafruit.com/product/3622)
-- - [Adafruit: 8x16 LED matrix display](https://www.adafruit.com/product/3149)
+## Prototype boards
+- [Adafruit: Single prototype board](https://www.adafruit.com/product/2884)
+- [Adafruit: Double prototype board](https://www.adafruit.com/product/2890)
+- [Adafruit: Triple prototype board](https://www.adafruit.com/product/3417)
+- [Adafruit: Quad 2x2 prototype board](https://www.adafruit.com/product/4253)
+- [Adafruit: Quad side-by-side prototype board](https://www.adafruit.com/product/4254)
+- [Adafruit: Terminal block](https://www.adafruit.com/product/2926)
 
-- Adafruit: Motors
-- - [Adafruit: DC motor + stepper](https://www.adafruit.com/product/2927)
-- - [Adafruit: 8-channel PWM or Servo](https://www.adafruit.com/product/2928)
+## Displays
+- [Adafruit: TFT 2.4" 320x240 display + touchscreen](https://www.adafruit.com/product/3315)
+- [Adafruit: TFT 3.5" 480x320 display + touchscreen](https://www.adafruit.com/product/3651)
+- [Adafruit: 15x7 CharliePlex display](https://www.adafruit.com/product/2965)
+- [Adafruit: Tri-color 2.13" 212x104 e-ink display](https://www.adafruit.com/product/4128)
+- [Adafruit: Mono 2.13" 250x122 e-ink display](https://www.adafruit.com/product/4195)
+- [Adafruit: OLED 128x32](https://www.adafruit.com/product/2900)
+- [Adafruit: 4x8 Neopixel, i.e. WS2812B LEDs](https://www.adafruit.com/product/2945)
+- [Adafruit: 6x12 Dotstar, i.e. Apa102 LEDs](https://www.adafruit.com/product/3449)
+- [Adafruit: 0.54" quad alphanumeric 14-segment display](https://www.adafruit.com/product/3127)
+- [Adafruit: 0.56" 4 digit 7-segment display](https://www.adafruit.com/product/3106)
+- [Adafruit: Mini TFT color display with joystick](https://www.adafruit.com/product/3321)
+- [Adafruit: AMG8833 IR Thermal Camera](https://www.adafruit.com/product/3622)
+- [Adafruit: 8x16 LED matrix display](https://www.adafruit.com/product/3149)
 
-- Adafruit: Communication
-- - [Adafruit: Feather ethernet](https://www.adafruit.com/product/3201)
-- - [Adafruit: RFM95W 900 MHz](https://www.adafruit.com/product/3231)
-- - [Adafruit: RFM95W 433 MHz](https://www.adafruit.com/product/3232)
-- - [Adafruit: RFM69HCW 900MHz](https://www.adafruit.com/product/3229)
-- - [Adafruit: RFM69HCW 433Mhz](https://www.adafruit.com/product/3230)
-- - [Adafruit: Arilift wifi via ESP32](https://www.adafruit.com/product/4264)
+## Motors
+- [Adafruit: DC motor + stepper](https://www.adafruit.com/product/2927)
+- [Adafruit: 8-channel PWM or Servo](https://www.adafruit.com/product/2928)
 
-- Adafruit: Miscellaneous
-- - [Adafruit: GPS](https://www.adafruit.com/product/3133)
-- - [Adafruit: Power monitoring](https://www.adafruit.com/product/3650)
-- - [Adafruit: Music maker](https://www.adafruit.com/product/3357)
-- - [Adafruit: Music maker with amp](https://www.adafruit.com/product/3436)
-- - [Adafruit: ADXL343 + ADT7410 Sensor](https://www.adafruit.com/product/4147)
-- - [Adafruit: Joystick + 5 buttons](https://www.adafruit.com/product/3632)
+## Communication
+- [Adafruit: Feather ethernet](https://www.adafruit.com/product/3201)
+- [Adafruit: RFM95W 900 MHz](https://www.adafruit.com/product/3231)
+- [Adafruit: RFM95W 433 MHz](https://www.adafruit.com/product/3232)
+- [Adafruit: RFM69HCW 900MHz](https://www.adafruit.com/product/3229)
+- [Adafruit: RFM69HCW 433Mhz](https://www.adafruit.com/product/3230)
+- [Adafruit: Arilift wifi via ESP32](https://www.adafruit.com/product/4264)
 
-- [Sparkfun: Feather to Qwiic I2C](https://www.adafruit.com/product/4515)
+## Miscellaneous
+- [Adafruit: GPS](https://www.adafruit.com/product/3133)
+- [Adafruit: Power monitoring](https://www.adafruit.com/product/3650)
+- [Adafruit: Music maker](https://www.adafruit.com/product/3357)
+- [Adafruit: Music maker with amp](https://www.adafruit.com/product/3436)
+- [Adafruit: ADXL343 + ADT7410 Sensor](https://www.adafruit.com/product/4147)
+- [Adafruit: Joystick + 5 buttons](https://www.adafruit.com/product/3632)
+- [Adafruit: Prop maker](https://www.adafruit.com/product/3988)
+
+## Sparkfun
+- [Sparkfun: Feather to Qwiic I2C](https://www.sparkfun.com/products/16138)
