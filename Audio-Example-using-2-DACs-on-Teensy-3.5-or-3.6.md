@@ -1,4 +1,4 @@
-# Audio Example using 2 DACs on Teensy 3.5 or 3.6
+# Example using 2 DACs on Teensy 3.5 or 3.6
 This example shows how to use the Tonesweep example on the Teensy 3.5 or 3.6 with two *DAC*s (digital to analog converter).
 The Teensy 3.5 and 3.6 *DAC*s are not amplified.
 
