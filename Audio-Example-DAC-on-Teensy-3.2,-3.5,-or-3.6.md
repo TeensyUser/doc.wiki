@@ -7,6 +7,8 @@ The *DAC* pin needs to be amplified.
 This code assumes that the Teensy 3.2 has the normal or LC prop-shields mounted, which provide amplification for the DAC pin.
 The code does not assume the use of either prop shield for Teensy 3.5 or 3.6.
 
+While the Teensy LC does have a *DAC* on pin A12, a lot of the Audio library support will not run on the Teensy LC.
+
 ```
 /*
   Demo of the audio sweep function.
