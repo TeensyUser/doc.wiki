@@ -1,5 +1,5 @@
 # Audio Example DAC on Teensy 3.2, 3.5, or 3.6
-The Teensy 3.2 has a single DAC (digital to analog) converter on pin *A14*.
+The Teensy 3.1 and 3.2 has a single *DAC* (digital to analog converter) on pin *A14* that can be used to play sounds.
 The Teensy 3.5 and 3.6 have two DAC converters on pins *A22* and *A21*.
 This example uses the first DAC on *A21*.
 
@@ -8,6 +8,8 @@ This code assumes that the Teensy 3.2 has the normal or LC prop-shields mounted,
 The code does not assume the use of either prop shield for Teensy 3.5 or 3.6.
 
 While the Teensy LC does have a *DAC* on pin A12, a lot of the Audio library support will not run on the Teensy LC.
+
+Neither the Teensy 3.0 or nor the Teensy 4.0 have a *DAC*.
 
 ```
 /*
