@@ -53,6 +53,7 @@
      <li>[[USB Audio]]</li>
      <li>[[Audio WAV Files]]</li>
      <li>[[Flash Memory]]</li>
+     <li>[[Audio Examples]]</li>
   </ul>
 </details>
 
