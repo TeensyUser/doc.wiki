@@ -1,4 +1,4 @@
-# Audio Example DAC on Teensy 3.2, 3.5, or 3.6
+# Example DAC on Teensy 3.2, 3.5, or 3.6
 The Teensy 3.1 and 3.2 has a single *DAC* (digital to analog converter) on pin *A14* that can be used to play sounds.
 The Teensy 3.5 and 3.6 have two DAC converters on pins *A22* and *A21*.
 This example uses the first DAC on *A21*.
