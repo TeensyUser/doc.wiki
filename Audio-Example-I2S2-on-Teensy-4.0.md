@@ -2,6 +2,12 @@
 The Teensy 4.0 has a second I2S bus.
 When this example was written, the audio tool did not have native support for I2S2, but it is fairly simple to edit the code to use I2S2.
 
+Some external I2S devices include:
+- [Adafruit I2S 3W Class D Amplifier Breakout - Mono with amplifier](https://www.adafruit.com/product/3006)
+- [MakerHawk MAX98357 I2S Audio - Mono with amplifier](https://smile.amazon.com/MakerHawk-Amplifier-Amplifiers-Filterless-Raspberry/dp/B07PS653CD/)
+- [Adafruit I2S Stereo Decoder - no amplifier](https://www.adafruit.com/product/3678)
+- [HiLetgo PCM5102 I2S - no amplifier](https://smile.amazon.com/HiLetgo-Lossless-Digital-Converter-Raspberry/dp/B07Q9K5MT8)
+
 ```
 /*
   Demo of the audio sweep function.
