@@ -20,6 +20,8 @@ Each **SPI** bus has 3 dedicated pins shared with all devices on the **SPI** bus
 
 ## Debugging SPI systems
 * [SPIdriver -- hardware to help debug SPI](https://spidriver.com/)
+* Try adjusting the SPI clock speed down for a given device if you are having random failures and glitches.
+* Add pull-up resistors for the *CS* pin as mentioned in the better SPI bus design paper above. 
 
 ## First SPI bus
 * On ARM Teensies, the first **SPI** bus uses Pin 11 (*MOSI0*), Pin 12 (*MISO0*), and Pin 13 (*SCLK0*) as the standard pins.  This is compatible with many of the older Arduino systems.
