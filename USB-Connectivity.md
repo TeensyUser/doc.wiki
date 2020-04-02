@@ -8,7 +8,7 @@ The inner 5 pins of the Teensy 3.6 that provides the HOST USB support are laid o
 
 The Teensy 3.6 has solder pads underneath the Teensy that allows you to pass 5 volts from the Teensy to the USB devices, or whether the USB device must provide its own power (for example being connected to a USB powered hub).
 
-In order to use the USB host support for the Teensy 4.0, you have to bring out the USB pads from underneath the Teensy.  Some of the [Teensy 4.0 breakout boards](https://github.com/TeensyUser/doc/wiki/Teensy-Shields-and-Breakout-Boards) can help bring out these pins.
+In order to use the USB host support for the Teensy 4.0, you have to bring out the USB pads from underneath the Teensy.  Some of the [Teensy 4.0 breakout boards](https://github.com/TeensyUser/doc/wiki/Teensy-4.0-breakout-boards) can help bring out these pins.
 
 It is anticipated that the future Teensy 4.1 will have pins to bring out the USB HOST support similar to the Teensy 3.6.
 
