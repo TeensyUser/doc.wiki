@@ -24,7 +24,7 @@ Each **SPI** bus has 3 dedicated pins shared with all devices on the **SPI** bus
 ## First SPI bus
 * On ARM Teensies, the first **SPI** bus uses Pin 11 (*MOSI0*), Pin 12 (*MISO0*), and Pin 13 (*SCLK0*) as the standard pins.  This is compatible with many of the older Arduino systems.
 * See the pinout cards for your Teensy for the Alternate pins (Teensy 4.0 does not have alternate SPI pins).
-* If you use the revision A-C Audio shield on the Teensy 3.2, 3.5, or 3.6 processors, you will need to use the alternate pin for *MOSI0* (pin 7) and *SCLK0* (pin 14), since the I2S bus used by the audio shield uses pins 11 and 13.
+* If you use the revision A-C Audio shield on the Teensy 3.1, 3.2, 3.5, or 3.6 processors, you will need to use the alternate pin for *MOSI0* (pin 7) and *SCLK0* (pin 14), since the I2S bus used by the audio shield uses pins 11 and 13.
 
 ## Special SPI pins for the Teensy 3.1, 3.2, 3.5, and 3.6
 Some **SPI** displays on the Teensy 3.1, 3.2, 3.5, and 3.6 systems have special optimizations if you use one of the special pins for both the *CS* and the *D/C* pins on the first **SPI** bus.  Several of the pins are exclusive, in that if you use one of the pins for a **SPI** function, you cannot use the other for a **SPI** function.  You can use the pin for some other non-**SPI** use.  The pins are:
