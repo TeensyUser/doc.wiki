@@ -9,4 +9,5 @@ In depth information about the GPIO system can be found here:
 - [[Setting Pin Modes|Pin Modes]]
 - [[Pin Interrupts]]
 - [[Low Level Access|GPIO Low Level Access]]
+- [[Mapping Pins to Ports]]
 - [[Alternate Functions | Alternate Pin Functions]]
