@@ -10,7 +10,5 @@
 
 * The Teensy 3.1, 3.2, 3.5, and 3.6 pinout cards did not list the pins used by the digital I2S bus.  The PJRC.COM link for the Teensy audio shield documents these pins.  Pin 9 is **BCLK**, pin 11 is **MCLK**, pin 13 is **DOUT**, pin 22 is **DIN**, and pin 23 is **LRCLK**.  Note **BCLK** (pin 11) and **MCLK** (pin 13) overlap with the normal SPI0 pins, so you will need to use the alternate pins (pin 7 is the alternate **MOSI**, and pin 14 is the alternate **SCLK**).
 
-### How to use the alternative pin functions
-TBD...
 
-More Info: See [[GPIO]]
+For in depth info about digital pins see the **[[GPIO pages|GPIO]].**
