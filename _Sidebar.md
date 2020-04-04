@@ -18,7 +18,7 @@
   <ul>  
     <li> [[FLEXIO]] </li> 
     <li> [[CAN]] </li> 
-    <li> [[GPIO]] </li>
+    <li> [[GPIO (pins)|GPIO]] </li>
     <li> [[I2C]] </li>
     <li> [[RS422]] </li>
     <li> [[SPI]] </li>
