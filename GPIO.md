@@ -4,8 +4,9 @@ On the  [pinout cards](https://www.pjrc.com/teensy/pinout.html) the digital pins
 
 Internally, digital input or output is handled by the GPIO (general purpose input / output) module which is not identical but very similar between the various boards.  
 
+In depth information about the GPIO system can be found here:
+
 - [[Setting Pin Modes|Pin Modes]]
-- [[Alternate Functions | Alternate Pin Functions]]
 - [[Pin Interrupts]]
 - [[Low Level Access|GPIO Low Level Access]]
-
+- [[Alternate Functions | Alternate Pin Functions]]
