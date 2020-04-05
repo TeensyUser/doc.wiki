@@ -2,7 +2,6 @@
 
 Node Blue is a [flow-based programming tool](https://en.wikipedia.org/wiki/Flow-based_programming) which allows you to create applications for Arduino compatible boards, including Teensys, without writing a line of code. Node Blue service is provided by [electroseed.fr](https://www.electroseed.fr/shop/gui/). Node Blue is a major evolution of the [Audio System Design tool](https://www.pjrc.com/teensy/gui/) which itself was inspired by the [Node-RED project](https://nodered.org/).
 
-Special thanks also to Paul Stoffregen from PJRC. His work on the Audio System Design tool has inspired me to work on this evolution.
 
 Node Blue makes it easy to design digital or analog signal processing systems, HID devices, radio links, home automation systems, applications for robotics and much more.
 
