@@ -1,3 +1,6 @@
+## France:
+* [ElectroSeed](https://www.electroseed.fr/shop/index.php?cPath=31_5&sort=3a&filter_id=9)
+
 ## Germany:
 * [Antratek](https://www.antratek.de/teensy-4-0)
 * [Conrad](https://www.conrad.de/de/marken/pjrc.html)
