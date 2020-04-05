@@ -78,6 +78,7 @@
      <li> [[VisualTeensy]] </li>
      <li> [[TSet]] </li>
      <li> [[Uploaders]]</li>
+     <li> [[NodeBlue]]</li>
   </ul>
 </details>
 
