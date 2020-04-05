@@ -16,4 +16,4 @@ This tool does not work offline, it uses electroseed's server for compilation.
 
 ## installation
 
-For the Blue installation node on your computer, follow this [tutorial](http://translate.google.com/translate?sl=fr&tl=en&u=http%3A%2F%2Fwww.nodeblue.org%2Fwiki_fr%2Findex.php%2FInstallation)
+To install Node Blue on your computer, follow this [tutorial](http://translate.google.com/translate?sl=fr&tl=en&u=http%3A%2F%2Fwww.nodeblue.org%2Fwiki_fr%2Findex.php%2FInstallation)
