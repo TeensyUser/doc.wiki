@@ -31,7 +31,7 @@ Newer Toolchains are not always better. The one Teensyduino uses is quite old - 
 If you want to try a newer one, that's easyly doable:
 
 1. There is a directory "arm" under Arduino/hardware/tools - copy the whole directory and name it i.e. "arm9" - in result, you should have two directories now, "arm" and "arm9"
-2. Download a newer toolchain from https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/gnu-rm/downloads
+2. Download (the zip-file) a newer toolchain from https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/gnu-rm/downloads
 3. Extract it to the new directory - choose overwrite to overwrite the old version (additionnal files from the original version will stay)
 4. Edit bords.txt. There is a line 
 `teensy40.build.toolchain=arm/bin/` - change that to `teensy40.build.toolchain=arm9/bin/`
