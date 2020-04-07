@@ -12,13 +12,11 @@
   - [PlatformIO](#PlatformIO)
 
 ## Current toolchain
-Teensyduino uses the [gcc-arm-none-eabi](https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/gnu-rm) toolchain to compile and build firmware for the ARM Teensies. Current binaries of the toolchain are hosted by ARM and be downloaded [here](https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/gnu-rm/downloads). Versions below 6.0 can be downloaded from [Launchpad](https://launchpad.net/gcc-arm-embedded/+download). 
+Teensyduino uses the [gcc-arm-none-eabi](https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/gnu-rm) toolchain to compile and build firmware for the ARM based Teensies. Current binaries of the toolchain are hosted by ARM and can be downloaded [here](https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/gnu-rm/downloads). Versions below 6.0 can still be downloaded from [Launchpad](https://launchpad.net/gcc-arm-embedded/+download). 
 
 Currently Teensyduino uses the version **gcc-arm-none-eabi-5_4** for all ARM based Teensy boards (T3.x and T4.x).
 
-
 ## Analyzing compiler output
-
 ### Compiler explorer
 Godbolt is a useful tools which shows you the Assembler-code of short code snippets. You can compare different compiler versions, too.
 * https://godbolt.org/z/i4dL_i (GCC 5.4, AVR - Teensy 2.x)
@@ -100,7 +98,6 @@ If you want to try a newer one, that's easily doable:
 5. done :)
 
 ### VisualTeensy
-
 If you are using [VisualTeensy](https://github.com/luni64/VisualTeensy) as build system, switching between toolchains is pretty simple:
 
 1. Download any toolchain you want to use to a convenient folder (see above for links to the download pages).
@@ -134,4 +131,4 @@ To switch between toolchains or Teensyduino versions all you need to do is selec
 **Note:** These are project scope settings. Thus, you can easily set up projects using different toolchain versions without influencing other projects. 
 
 ### PlatformIO
-?
+Any info anybody?
