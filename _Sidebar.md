@@ -77,8 +77,8 @@
      <li> [[PlatformIO]] </li>
      <li> [[VisualTeensy]] </li>
      <li> [[TSet]] </li>
-     <li> [[Uploaders]]</li>
      <li> [[NodeBlue]]</li>
+     <li> [[Uploaders]]</li>
   </ul>
 </details>
 
