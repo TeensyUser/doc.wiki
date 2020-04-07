@@ -29,21 +29,35 @@ These feather wings should work with the Teensy -> Feather adapter
 - [Adafruit: Quad 2x2 prototype board](https://www.adafruit.com/product/4253)
 - [Adafruit: Quad side-by-side prototype board](https://www.adafruit.com/product/4254)
 - [Adafruit: Terminal block](https://www.adafruit.com/product/2926)
+- [Particle: Triple prototype board](https://store.particle.io/products/particle-featherwing-tripler)
+
+## Header kits
+- [Adafruit: Normal female feather header kit](https://www.adafruit.com/product/2886)
+- [Adafruit: Short female feather header kit](https://www.adafruit.com/product/2940)
+- [Adafruit: Short male feather header kit](https://www.adafruit.com/product/3002)
+- [Adafruit: Stacking feather headers](https://www.adafruit.com/product/2830)
+- [Sparkfun: Stacking feather headers](https://www.sparkfun.com/products/15187)
 
 ## Displays
-- [Adafruit: TFT 2.4" 320x240 display + touchscreen](https://www.adafruit.com/product/3315)
-- [Adafruit: TFT 3.5" 480x320 display + touchscreen](https://www.adafruit.com/product/3651)
-- [Adafruit: 15x7 CharliePlex display](https://www.adafruit.com/product/2965)
-- [Adafruit: Tri-color 2.13" 212x104 e-ink display](https://www.adafruit.com/product/4128)
-- [Adafruit: Mono 2.13" 250x122 e-ink display](https://www.adafruit.com/product/4195)
-- [Adafruit: OLED 128x32](https://www.adafruit.com/product/2900)
-- [Adafruit: 4x8 Neopixel, i.e. WS2812B LEDs](https://www.adafruit.com/product/2945)
-- [Adafruit: 6x12 Dotstar, i.e. Apa102 LEDs](https://www.adafruit.com/product/3449)
-- [Adafruit: 0.54" quad alphanumeric 14-segment display](https://www.adafruit.com/product/3127)
-- [Adafruit: 0.56" 4 digit 7-segment display](https://www.adafruit.com/product/3106)
-- [Adafruit: Mini TFT color display with joystick](https://www.adafruit.com/product/3321)
-- [Adafruit: AMG8833 IR Thermal Camera](https://www.adafruit.com/product/3622)
-- [Adafruit: 8x16 LED matrix display](https://www.adafruit.com/product/3149)
+- Adafruit TFT color displays
+- - [Adafruit: TFT 2.4" 320x240 display + touchscreen](https://www.adafruit.com/product/3315)
+- - [Adafruit: TFT 3.5" 480x320 display + touchscreen](https://www.adafruit.com/product/3651)
+- - [Adafruit: Mini TFT color display with joystick](https://www.adafruit.com/product/3321)
+- Adafruit OLED mono displays
+- - [Adafruit: OLED 128x32](https://www.adafruit.com/product/2900)
+- Adafruit e-ink displays
+- - [Adafruit: Tri-color 2.13" 212x104 e-ink display](https://www.adafruit.com/product/4128)
+- - [Adafruit: Mono 2.13" 250x122 e-ink display](https://www.adafruit.com/product/4195)
+- Adafruit LED matrix displays
+- - [Adafruit: 15x7 CharliePlex display](https://www.adafruit.com/product/2965)
+- - [Adafruit: 4x8 Neopixel, i.e. WS2812B LEDs](https://www.adafruit.com/product/2945)
+- - [Adafruit: 6x12 Dotstar, i.e. Apa102 LEDs](https://www.adafruit.com/product/3449)
+- - [Adafruit: 8x16 LED matrix display](https://www.adafruit.com/product/3149)
+- Adafruit character segment displays
+- - [Adafruit: 0.54" quad alphanumeric 14-segment display](https://www.adafruit.com/product/3127)
+- - [Adafruit: 0.56" 4 digit 7-segment display](https://www.adafruit.com/product/3106)
+- Adafruit specialized displays
+- - [Adafruit: AMG8833 IR Thermal Camera](https://www.adafruit.com/product/3622)
 
 ## Motors
 - [Adafruit: DC motor + stepper](https://www.adafruit.com/product/2927)
@@ -51,6 +65,7 @@ These feather wings should work with the Teensy -> Feather adapter
 
 ## Communication
 - [Adafruit: Feather ethernet](https://www.adafruit.com/product/3201)
+- [Particle: Feather ethernet](https://store.particle.io/products/particle-ethernet-featherwing), based on the WIZnet W5500 chip
 - [Adafruit: Arilift wifi via ESP32](https://www.adafruit.com/product/4264)
 - Adafruit: RFM95W (LoRa capable radio)
 - - [Adafruit: RFM95W 900 MHz](https://www.adafruit.com/product/3231), 868 or 915 MHz for use in Americas ITU 2 license-free ISM, or for amateur use with restrictions.
