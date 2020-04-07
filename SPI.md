@@ -14,6 +14,11 @@ Each **SPI** bus has 3 dedicated pins shared with all devices on the **SPI** bus
 * Some **SPI** displays have another pin that you can attach to a Teensy *PWM* pin so that you can control the brightness of the display (this uses persistance of vision, where the display is rapidly turned on and off, and your eyes register it as lowering the brightness).
 * The Teensy 3.1 and 3.2 pinout cards uses the name *DOUT* instead of *MOSI*, *DIN* instead of *MISO*, and *SCK* instead of *SCLK*.
 
+## SPI transactions
+Newer versions of Arduino’s SPI library support transactions.  Transactions give you 2 benefits:
+* Each device uses their own **SPI** settings (**SPI** bus speed, bit ordering, type); (and)
+* Each device gains exclusive use of the SPI bus.  Other devices will not get the **SPI** bus until it is released.
+
 ## SPI documentation and tutorials
 * [TI documentation](http://www.ti.com/lit/ug/sprugp2a/sprugp2a.pdf)
 * [Sparkfun tutorial](https://learn.sparkfun.com/tutorials/serial-peripheral-interface-spi/all)
