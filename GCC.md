@@ -84,7 +84,6 @@ void loop()
 ```
 See https://forum.pjrc.com/threads/58814-Code-generated-for-Teensy40?p=224844&viewfull=1#post224844
 
-
 ## Switching between different toolchains
 Newer Toolchains are not always better. The one Teensyduino uses (5.4) is quite old - but good.
 If you want to try a newer one, that's easily doable:
@@ -104,7 +103,7 @@ If you are using [VisualTeensy](https://github.com/luni64/VisualTeensy) as build
 2. Copy all math libraries `libarm_cortexM*.a` from the Arduino folder `Arduino/hardware/tools/arm/arm-none-eabi/lib` to the corresponding folder in your downloaded toolchain.
 3. done :)
 
-**Remark:** It is always a good idea to collect all build system relevant files in a dedicated folder. I for example use the structure below which contains various compilers, all Teensyduino versions I used in older projects, a clone of the  currently worked on Teensyduino core for tests, some known good versions of TyTools etc...
+**Remark:** It is always a good idea to collect all build system relevant files in a dedicated folder. I for example use the structure below which contains various compilers, all Teensyduino versions I used in older projects, a clone of the  currently worked on Teensyduino core for tests, some known good versions of [[TyTools|uploaders#tytools]] etc...
 ```
 toolchain
 ├── gcc
