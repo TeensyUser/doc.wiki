@@ -51,12 +51,12 @@ Here are some of the prototype boards for mounting your project via soldering:
 
 *****
 
- * [Adafruit mint-tin perma-proto board](https://www.adafruit.com/product/723)
+ * [Adafruit mint-tin perma-proto board, 30x2 rows of pins, outside power rails](https://www.adafruit.com/product/723)
  * [Adafruit plain mint-tin container](https://www.adafruit.com/product/97)
- * [Adafruit 1/2 sized perma-proto board](https://www.adafruit.com/product/1609)
- * [Adafruit 1/4 sized perma-proto board](https://www.adafruit.com/product/1608)
- * [Adafruit full sized perma-proto board](https://www.adafruit.com/product/1606)
- * [Adafruit small mint-tin perma-proto board](https://www.adafruit.com/product/1214) (just right for Teensy 3.2/4.0)
+ * [Adafruit 1/2 sized perma-proto board, 30x2 rows of pins, outside power rails](https://www.adafruit.com/product/1609)
+ * [Adafruit 1/4 sized perma-proto board, 15x2 rows of pins, outside power rails](https://www.adafruit.com/product/1608)
+ * [Adafruit full sized perma-proto board, 60x2 rows of pins, outside power rails](https://www.adafruit.com/product/1606)
+ * [Adafruit small mint-tin perma-proto board, inside power rails](https://www.adafruit.com/product/1214) (just right for Teensy 3.2/4.0)
  * [Adafruit combination perma-proto pack](https://www.adafruit.com/product/591)
 
 *****
@@ -66,6 +66,18 @@ Here are some of the prototype boards for mounting your project via soldering:
  * [ElectroCookie large prototype board](https://smile.amazon.com/ElectroCookie-Solderable-Breadboard-Electronics-Gold-Plated/dp/B07YBYZCTN/ref=sr_1_7?dchild=1&keywords=ElectroCookie&qid=1584601949&sr=8-7)
  * [ElectroCookie snapable prototype board](https://smile.amazon.com/ElectroCookie-Snappable-Arduino-Electronics-Gold-Plated/dp/B08151V9TS/ref=sr_1_1?dchild=1&keywords=ElectroCookie&qid=1584666125&sr=8-1&th=1)
  * [ElectroCookie Mini PCB prototype boards](https://smile.amazon.com/Solderable-Breadboard-Electronics-Gold-Plated-Multicolor/dp/B081MSKJJX/ref=sr_1_3?dchild=1&keywords=ElectroCookie&qid=1584666410&sr=8-3)
+
+*****
+
+* [Electronics-Salon Solderable Breadboard Proto Board](https://smile.amazon.com/dp/B07BSL6RRZ/?coliid=I1MKUVUODXJRJ9&colid=20A7VJ0WYPU1H&psc=1&ref_=lv_ov_lig_dp_it)
+
+*****
+
+* [Treedix, 63x2 rows of pins](https://smile.amazon.com/dp/B081RPV2SH/?coliid=I37VDW0H0ZWYVM&colid=20A7VJ0WYPU1H&psc=1&ref_=lv_ov_lig_dp_it)
+* [Treedix, 63x2 rows of pins, no power rails](https://smile.amazon.com/dp/B0816NNZD1/?coliid=I37VDW0H0ZWYVM&colid=20A7VJ0WYPU1H&ref_=lv_ov_lig_dp_it&th=1)
+* [Treedix, 30x2 rows of pins](https://smile.amazon.com/dp/B081RR2SKS/?coliid=I37VDW0H0ZWYVM&colid=20A7VJ0WYPU1H&ref_=lv_ov_lig_dp_it&th=1)
+* [Treedix, 17x2 rows of pins, no power rails](https://smile.amazon.com/dp/B081VDSSMM/?coliid=I37VDW0H0ZWYVM&colid=20A7VJ0WYPU1H&ref_=lv_ov_lig_dp_it&th=1)
+* [Treedix, 63x4 rows of pins](https://smile.amazon.com/dp/B086BH6DJB/?coliid=I37VDW0H0ZWYVM&colid=20A7VJ0WYPU1H&ref_=lv_ov_lig_dp_it&th=1)
 
 *****
 
