@@ -35,6 +35,11 @@
 - Most newer Adafruit and Sparkfun I2C devices provide their own pull-up resistors.
 - For the main I2C bus, there is an example program (**Wire** -> **Scanner**) that probes the main I2C bus to see what devices are present.  If this example hangs, you need to add pull-up resistors.
 - The Teensy Audio shields and the Teensy Prop shields, each provide 2.2K pull-up resistors on the main I2C bus.
+- According to [Paul Stoffregen](https://forum.pjrc.com/threads/60114-Teensy-3-5-I2C-tolerance?p=234643&viewfull=1#post234643), you might not need to use a 3.3 volt to 5 volt level converter if:
+- - if you have I2C devices that need 5 volts;
+- - If the pull-up resistors are 4.7K ohms or higher;
+- - You power the I2C bus with 5 volts (*VIN*); and
+- - You have a Teensy that is tolerant of 5 volts on the digital pins (Teensy 3.1, 3.2, or 3.5).  Note, the Teensy LC, 3.0, 3.6, and 4.0 **ARE NOT** tolerant of 5 volts, and you can damage your Teensy if you attach a 5 volt I2C device.
 
 - A lower resistance will charge/discharge the cable's capacitance faster, which results in steeper edges. With the wider pulses of lower frequencies a less steep edge won't influence the pulse's shape as much.
 Therefore the I2C specification gives maximum values for the pull-up resistors as a function of bus capacitance for three speed classes: 
