@@ -9,7 +9,7 @@ Each **SPI** bus has 3 dedicated pins shared with all devices on the **SPI** bus
 * Most devices have at least one additional pin per device (*CS*) that says the device is active.  Having a *CS* pin means in theory the device could share a **SPI** bus with other devices.  There are a few displays that do not have a *CS* pin, and that device can not share the **SPI** bus with other devices;
 * Some **SPI** devices have a *D/C* pin that says whether the data being sent is data or command;
 * Some **SPI** devices have other pins, such as a reset pin.
-* Some **SPI** devices that provide no feedback to the user (such as displays) do not use the *MISO* pin.
+* Some **SPI** displays do not use the *MISO* pin because they send no information back to the Teensy.
 * Some **SPI** displays have another pin that you can attach to a *PWM* pin so that you can control the brightness of the display.
 * The Teensy 3.1 and 3.2 pinout cards uses the name *DOUT* instead of *MOSI*, *DIN* instead of *MISO*, and *SCK* instead of *SCLK*.
 
