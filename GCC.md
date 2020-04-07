@@ -6,7 +6,7 @@
   - [Compiler Explorer](#Compiler-Explorer)
   - [List and symbol files](#List-and-symbol-files)
   - [Fix broken objdump for Teensy 4](#Fix-broken-objdump-for-Teensy-4)
-- [Using different toolchains](#Using-different-toolchains)
+- [Switching between different toolchains](#Switching-between-different-toolchains)
   - [Arduino IDE](#Arduino-IDE)
   - [VisualTeensy](#VisualTeensy)
   - [PlatformIO](#PlatformIO)
@@ -87,7 +87,7 @@ void loop()
 See https://forum.pjrc.com/threads/58814-Code-generated-for-Teensy40?p=224844&viewfull=1#post224844
 
 
-## Using different Toolchains
+## Switching between different toolchains
 Newer Toolchains are not always better. The one Teensyduino uses (5.4) is quite old - but good.
 If you want to try a newer one, that's easily doable:
 
