@@ -51,11 +51,13 @@ These feather wings should work with the Teensy -> Feather adapter
 
 ## Communication
 - [Adafruit: Feather ethernet](https://www.adafruit.com/product/3201)
-- [Adafruit: RFM95W 900 MHz](https://www.adafruit.com/product/3231)
-- [Adafruit: RFM95W 433 MHz](https://www.adafruit.com/product/3232)
-- [Adafruit: RFM69HCW 900MHz](https://www.adafruit.com/product/3229)
-- [Adafruit: RFM69HCW 433Mhz](https://www.adafruit.com/product/3230)
 - [Adafruit: Arilift wifi via ESP32](https://www.adafruit.com/product/4264)
+- Adafruit: RFM95W (LoRa capable radio)
+- - [Adafruit: RFM95W 900 MHz](https://www.adafruit.com/product/3231), 868 or 915 MHz for use in Americas ITU 2 license-free ISM, or for amateur use with restrictions.
+- - [Adafruit: RFM95W 433 MHz](https://www.adafruit.com/product/3232), 433 MHz for use in Europe ITU 1 license-free ISM, or for amateur use with restrictions.
+- Adafruit: RFM69HCW (basic packetized FSK/GFSK/MSK/GMSK/OOK radio)
+- - [Adafruit: RFM69HCW 900MHz](https://www.adafruit.com/product/3229), 868 or 915 MHz for use in Americas ITU 2 license-free ISM, or for amateur use with restrictions.
+- - [Adafruit: RFM69HCW 433Mhz](https://www.adafruit.com/product/3230), 433 MHz for use in Europe ITU 1 license-free ISM, or for amateur use with restrictions.
 
 ## Miscellaneous
 - [Adafruit: GPS](https://www.adafruit.com/product/3133)
