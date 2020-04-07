@@ -5,7 +5,7 @@
 - [Analyzing compiler output](#Analyzing-compiler-output)
   - [Compiler Explorer](#Compiler-Explorer)
   - [List and symbol files](#List-and-symbol-files)
-  - [Fix broken objdump for Teensy 4](Fix-broken-objdump-for-Teensy-4)
+  - [Fix broken objdump for Teensy 4](#Fix-broken-objdump-for-Teensy-4)
 - [Using different toolchains](#Using-different-toolchains)
   - [Arduino IDE](#Arduino-IDE)
   - [VisualTeensy](#VisualTeensy)
