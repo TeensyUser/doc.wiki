@@ -24,7 +24,7 @@ Godbolt is a useful tools which shows you the Assembler-code of short code snipp
 * https://godbolt.org/z/uVo6fG (GCC 5.4.1, Arm-Cortex M4 - Teensy 3.x)
 * https://godbolt.org/z/Qc5dNE (GCC 5.4.1, Arm-Cortex M7 - Teensy 4)
 
-## List and symbol files:
+### List and symbol files:
 
 Teensyduino produces additional files, which are useful if you want to dig more in to the internals or for optimizing.
 
