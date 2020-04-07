@@ -13,6 +13,16 @@
 </details>
 
 <details>
+<summary>Compiling and toolchains</summary>
+  <ul>
+   <li>[[How to change the used compiler|GCC#Switching-between-different-toolchains]]</li>
+   <li>[[Why do the list files for my T4 look so weird|GCC#Fix-broken-objdump-for-Teensy-4]]</li>
+   <li>[[Where do I find older versions of Teensyduino]]</li>
+  </ul>
+</details>
+
+
+<details>
 <summary>SD Cards</summary>
   <ul>
     <li>[[SD Shields]]</li>
