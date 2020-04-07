@@ -100,7 +100,38 @@ If you want to try a newer one, that's easily doable:
 5. done :)
 
 ### VisualTeensy
-TBD
+
+If you are using [VisualTeensy](https://github.com/luni64/VisualTeensy) as build system, switching between toolchains is pretty simple:
+
+1. Download any toolchain you want to use to a convenient folder (see above for links to the download pages).
+2. Copy all math libraries `libarm_cortexM*.a` from the Arduino folder `Arduino/hardware/tools/arm/arm-none-eabi/lib` to the corresponding folder in your downloaded toolchain.
+3. done :)
+
+**Remark:** It is always a good idea to collect all build system relevant files in a dedicated folder. I for example use the structure below which contains various compilers, all Teensyduino versions I used in older projects, a clone of the  currently worked on Teensyduino core for tests, some known good versions of TyTools etc...
+```
+toolchain
+├── gcc
+│   ├── gcc-arm-none-eabi-4_8-2014q3
+│   ├── gcc-arm-none-eabi-5_4-2016q3
+|   └── gcc-arm-none-eabi-9-2019-q4
+├── Teensyduino
+│   ├── current_clone
+│   ├── td_141
+│   ├── td_142
+│   ├── td_146
+│   ├── td_147
+│   └── td_150
+├── TyTools
+│   ├── TyTools-0.8.11-16-gc874426-win64
+│   ├── TyTools-0.9.0-7-g3825182-win64
+│   └── TyTools-0.9.0-win64
+└── VisualTeensy
+```
+To switch between toolchains or Teensyduino versions all you need to do is select the corresponding folders in the expert settings and recompile. 
+
+![image](https://user-images.githubusercontent.com/12611497/78664988-64a31d00-78d5-11ea-8816-f4e0c1896e01.png)
+
+**Note:** These are project scope settings. Thus, you can easily set up projects using different toolchain versions without influencing other projects. 
 
 ### PlatformIO
 ?
