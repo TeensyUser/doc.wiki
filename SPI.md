@@ -10,7 +10,7 @@ Each **SPI** bus has 3 dedicated pins shared with all devices on the **SPI** bus
 * Some **SPI** devices have a *D/C* pin that says whether the data being sent is data or command;
 * Some **SPI** devices have other pins, such as a reset pin.
 * Some **SPI** displays do not use the *MISO* pin because they send no information back to the Teensy.
-* Some **SPI** displays have another pin that you can attach to a *PWM* pin so that you can control the brightness of the display.
+* Some **SPI** displays have another pin that you can attach to a Teensy *PWM* pin so that you can control the brightness of the display (this uses persistance of vision, where the display is rapidly turned on and off, and your eyes register it as lowering the brightness).
 * The Teensy 3.1 and 3.2 pinout cards uses the name *DOUT* instead of *MOSI*, *DIN* instead of *MISO*, and *SCK* instead of *SCLK*.
 
 ## SPI documentation and tutorials
