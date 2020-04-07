@@ -102,3 +102,5 @@ Some notable I2C boards that exist include:
 - [OLED 128x64 mono display](https://www.adafruit.com/product/938): If you need a simple monochrome display, the 128x64 OLED displays might fit the bill.  The Adafruit board can be either I2C or SPI, depending on whether the solder jumpers are connected or not.  The new version of the display now has STEMMA (JST PH) connectors in addition to through hole pins.  The Adafruit driver is **Adafruit_SSD1306**.  In addition to the Adafruit branded display, you can find a lot of generic versions of the display out on sites like ebay.
 
 - [OLED 128x32 mono display](https://www.adafruit.com/product/4440): This display uses the same driver (**Adafruit_SSD1306**) as the previous display.  Like the previous display, you can buy the Adafruit branded display, or you can buy cheaper clones on the internet.
+
+- [PJRC Prop shield with motion sensors](https://www.pjrc.com/store/prop_shield.html): The PJRC prop shield with motion sensors can allow you to sense various motions using the [NXP Motion Sensor Library](https://github.com/PaulStoffregen/NXPMotionSense).
