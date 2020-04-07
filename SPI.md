@@ -7,6 +7,7 @@ Each **SPI** bus has 3 dedicated pins shared with all devices on the **SPI** bus
 * *MISO* -- data from the device to the Teensy; (and)
 * *SCLK* -- clock.
 * Most devices have at least one additional pin per device (*CS*) that says the device is active.  Having a *CS* pin means in theory the device could share a **SPI** bus with other devices.  There are a few displays that do not have a *CS* pin, and that device can not share the **SPI** bus with other devices;
+* Some **SPI** devices do not properly tri-state the *MISO* pin, which means they cannot be used on the same **SPI** bus as other devices without an external buffer chip (see the better **SPI** bus design paper);
 * Some **SPI** devices have a *D/C* pin that says whether the data being sent is data or command;
 * Some **SPI** devices have other pins, such as a reset pin.
 * Some **SPI** displays do not use the *MISO* pin because they send no information back to the Teensy.
