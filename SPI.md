@@ -32,7 +32,7 @@ Each **SPI** bus has 3 dedicated pins shared with all devices on the **SPI** bus
 * If you use the revision A-C Audio shield on the Teensy 3.1, 3.2, 3.5, or 3.6 processors, you will need to use the alternate pin for *MOSI0* (pin 7) and *SCLK0* (pin 14), since the I2S bus used by the audio shield uses pins 11 and 13.
 
 ## Special SPI pins for the Teensy 3.1, 3.2, 3.5, and 3.6
-Some **SPI** displays on the Teensy 3.1, 3.2, 3.5, and 3.6 systems have special optimizations if you use one of the special pins for both the *CS* and the *D/C* pins on the first **SPI** bus.  Several of the pins are exclusive, in that if you use one of the pins for a **SPI** function, you cannot use the other for a **SPI** function.  You can use the pin for some other non-**SPI** use.  The pins are:
+Some **SPI** display libraries that are specialized for the Teensy 3.1, 3.2, 3.5, and 3.6 systems have optimizations if you use one of the special pins for both the *CS* and the *D/C* pins on the first **SPI** bus.  Several of the pins are exclusive, in that if you use one of the pins for a **SPI** function, you cannot use the other for a **SPI** function.  You can use the pin for some other non-**SPI** use.  The pins are:
 * Pin 2 or pin 10;
 * Pin 6 or pin 9;
 * Pin 15/A1;
