@@ -73,11 +73,11 @@ Here are some of the prototype boards for mounting your project via soldering:
 
 *****
 
-* [Treedix, 63x2 rows of pins](https://smile.amazon.com/dp/B081RPV2SH/?coliid=I37VDW0H0ZWYVM&colid=20A7VJ0WYPU1H&psc=1&ref_=lv_ov_lig_dp_it)
+* [Treedix, 63x2 rows of pins, outside power rails](https://smile.amazon.com/dp/B081RPV2SH/?coliid=I37VDW0H0ZWYVM&colid=20A7VJ0WYPU1H&psc=1&ref_=lv_ov_lig_dp_it)
 * [Treedix, 63x2 rows of pins, no power rails](https://smile.amazon.com/dp/B0816NNZD1/?coliid=I37VDW0H0ZWYVM&colid=20A7VJ0WYPU1H&ref_=lv_ov_lig_dp_it&th=1)
-* [Treedix, 30x2 rows of pins](https://smile.amazon.com/dp/B081RR2SKS/?coliid=I37VDW0H0ZWYVM&colid=20A7VJ0WYPU1H&ref_=lv_ov_lig_dp_it&th=1)
+* [Treedix, 30x2 rows of pins, outside power rails](https://smile.amazon.com/dp/B081RR2SKS/?coliid=I37VDW0H0ZWYVM&colid=20A7VJ0WYPU1H&ref_=lv_ov_lig_dp_it&th=1)
 * [Treedix, 17x2 rows of pins, no power rails](https://smile.amazon.com/dp/B081VDSSMM/?coliid=I37VDW0H0ZWYVM&colid=20A7VJ0WYPU1H&ref_=lv_ov_lig_dp_it&th=1)
-* [Treedix, 63x4 rows of pins](https://smile.amazon.com/dp/B086BH6DJB/?coliid=I37VDW0H0ZWYVM&colid=20A7VJ0WYPU1H&ref_=lv_ov_lig_dp_it&th=1)
+* [Treedix, 63x4 rows of pins, outside power rails](https://smile.amazon.com/dp/B086BH6DJB/?coliid=I37VDW0H0ZWYVM&colid=20A7VJ0WYPU1H&ref_=lv_ov_lig_dp_it&th=1)
 
 *****
 
