@@ -25,22 +25,22 @@ Godbolt is a useful tools which shows you the Assembler-code of short code snipp
 * https://godbolt.org/z/Qc5dNE (GCC 5.4.1, Arm-Cortex M7 - Teensy 4)
 
 ### List and symbol files:
+**Arduino IDE**    
+Teensyduino produces additional files, which are useful if you want to dig more in to the internals or for optimizing. In principle this should be possible with any of the build systems.Teensyduino creates an .LST and a .SYM file in the build directory.
 
-Teensyduino produces additional files, which are useful if you want to dig more in to the internals or for optimizing.
-
-In principle this should be possible with any of the build systems.Teensyduino creates an .LST and a .SYM file in the build directory.
-There is nothing that can't be improved - the generated .SYM file is a bit confusing because the tool _nm_ is not used. But we can easily change that:
+But, there is nothing that can't be improved - the generated .SYM file is a bit confusing because the tool _nm_ is not used. We can easily change that:
 
 Example for Teensy 4:
 1. Add a line to boards.txt:   
 `teensy40.build.command.nm=arm-none-eabi-gcc-nm`
-
-2. Add a line to platform.txt:
+2. Add the following line to platform.txt:
 ```
 recipe.hooks.postbuild.4.pattern="{compiler.path}stdout_redirect" "{build.path}/{build.project_name}.symnm" "compiler.path}{build.toolchain}{build.command.nm}" -n -S --defined-only -C "{build.path}/{build.project_name}.elf"
 ```
-
 Now, when we do a new build, an additional .symnm file is created, which is clearer and sorted -- and therefore easier to read.
+
+**VisualTeensy**    
+Since version v0.9.7.4 [VisualTeensy](https://github.com/luni64/VisualTeensy) uses `nm.exe` to generate symbol files per default. The `*.sym` file is placed in the usual build folder `$(project)/.vsteensy/build`.
 
 ### Fix broken objdump for Teensy 4
 The objdump for the current GCC is broken and emits more or less unreadable lst files. Copying an objdump from a newer (GCC 9) toolchain to the GCC folder fixes this. 
