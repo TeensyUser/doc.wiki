@@ -25,11 +25,12 @@ Godbolt is a useful tools which shows you the Assembler-code of short code snipp
 * https://godbolt.org/z/Qc5dNE (GCC 5.4.1, Arm-Cortex M7 - Teensy 4)
 
 ### List and symbol files:
-**Arduino IDE**    
+ 
 Teensyduino produces additional files, which are useful if you want to dig more in to the internals or for optimizing. In principle this should be possible with any of the build systems.Teensyduino creates an .LST and a .SYM file in the build directory.
 
 But, there is nothing that can't be improved - the generated .SYM file is a bit confusing because the tool _nm_ is not used. We can easily change that:
 
+**Arduino IDE**   
 Example for Teensy 4:
 1. Add a line to boards.txt:   
 `teensy40.build.command.nm=arm-none-eabi-gcc-nm`
@@ -103,6 +104,10 @@ If you are using [VisualTeensy](https://github.com/luni64/VisualTeensy) as build
 2. Copy all math libraries `libarm_cortexM*.a` from the Arduino folder `Arduino/hardware/tools/arm/arm-none-eabi/lib` to the corresponding folder in your downloaded toolchain.
 3. done :)
 
+To switch between toolchains or Teensyduino versions all you need to do is select the corresponding folders in the expert settings and recompile. (Since these are project scope settings you can easily set up projects using different toolchain versions)
+
+![image](https://user-images.githubusercontent.com/12611497/78664988-64a31d00-78d5-11ea-8816-f4e0c1896e01.png)
+
 **Remark:** It is always a good idea to collect all build system relevant files in a dedicated folder. I for example use the structure below which contains various compilers, all Teensyduino versions I used in older projects, a clone of the  currently worked on Teensyduino core for tests, some known good versions of [[TyTools|uploaders#tytools]] etc...
 ```
 toolchain
@@ -123,11 +128,6 @@ toolchain
 │   └── TyTools-0.9.0-win64
 └── VisualTeensy
 ```
-To switch between toolchains or Teensyduino versions all you need to do is select the corresponding folders in the expert settings and recompile. 
-
-![image](https://user-images.githubusercontent.com/12611497/78664988-64a31d00-78d5-11ea-8816-f4e0c1896e01.png)
-
-**Note:** These are project scope settings. Thus, you can easily set up projects using different toolchain versions without influencing other projects. 
 
 ### PlatformIO
 Any info anybody?
