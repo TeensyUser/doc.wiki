@@ -1,6 +1,6 @@
 Teensy appears as a USB sound device.
 * Arduino's Tools > USB Type menu must be set to Audio
-* USB input & output does not cause the Teensy Audio Library to update. At least one non-USB input or output object must be present for the entire library to update properly.
+* USB input & output does not cause the Teensy Audio Library to update. **At least one non-USB input or output object must be present for the entire library to update properly**.
 I2S works best.
 
 ![](https://www.pjrc.com/teensy/gui/img/usbtype_audio.png)
