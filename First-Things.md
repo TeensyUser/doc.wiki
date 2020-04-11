@@ -6,10 +6,13 @@
 * Reference cards can be found here https://www.pjrc.com/teensy/pinout.html
 
 ### Current Teensy boards use 32 bit ARM-Cortex-M microcontrollers
-Includes Teensy:
-* LC (Cortex-M0+)
-* 3.2 (Cortex-M4)
-* 3.5, 3.6 (Cortex-M4, floating point unit with single precision (32Bit)) 
-* 4 (Cortex-M7, floating point unit with single(32Bit) + double(64Bit) precision, 32kb instruction cache, 32kb data cache)
 
-### Early Teensy 1 and 2 are of 8 bit AVR type microcontrollers
+|Board     |Controller     |Core           |  RAM   |Flash  |
+|----------|---------------|---------------|-------:|------:|
+|Teensy LC | MKL26Z64VFT4  | ARM Cortex M0+| 8kB    | 62kB  |
+|Teensy 3.2| MK20DX256VLH7 | ARM Cortex M4 | 64kB   | 256kB |
+|Teensy 3.5| MK64FX512VMD12| ARM Cortex M4F| 256kB  | 512kB |
+|Teensy 3.6| MK66FX1M0VMD18| ARM Cortex M4F| 256kB  | 1024kB|
+|Teensy 4.0| IMXRT1062DVL6A| ARM Cortex M7 | 1024kB | 2048kB|
+
+**Early Teensy 1 and 2 are 8bit AVR type microcontrollers**
