@@ -4,8 +4,9 @@
 * The Button on the Teensy is to enter Program mode, it is not a Reset button
 * Pressing the Button puts the Teensy into a HID mode to present a link to program the Teensy
 * Reference cards can be found here https://www.pjrc.com/teensy/pinout.html
+* Datasheets can be found here https://www.pjrc.com/teensy/datasheets.html
 
-### Current Teensy boards use 32 bit ARM-Cortex-M microcontrollers
+**Key Features**
 
 |Board     |Controller     |Core           |  RAM   |Flash  |
 |----------|---------------|---------------|-------:|------:|
