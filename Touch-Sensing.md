@@ -13,3 +13,8 @@ The Teensy LC, 3.0, 3.1, 3.2, and 3.6 have special support for touch sensing usi
 Unfortunately, the Teensy 3.5 and 4.0 do NOT have touch sensitive pins.  The following libraries may help provide touch support for these systems:
 * https://github.com/adrianfreed/FastTouch.git
 * https://github.com/PaulStoffregen/CapacitiveSensor
+
+## External touch support
+There are also I2C or SPI devices that provide touch sensing without the microprocessor board needing to support touch sensing.  There are self contained modules, or displays with touch sensing:
+* https://www.adafruit.com/product/1602
+* https://www.pjrc.com/store/display_ili9341_touch.html
