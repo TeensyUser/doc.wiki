@@ -7,18 +7,18 @@
 ## Information
 * **On ARM Teensy the UARTs are 3.3V**.  Note, Teensy LC, 3.6, and 4.0 can be damaged if they are attached to a 5v system via a UART and the voltage is not converted to 3.3 volts.
 
-* Physical connection requires RX and Tx and GND between two similar devices - and Tx on each end connects to Rx on the other end.
+* Physical connection requires *RX*, *TX*, and *GND* between two similar devices.  The *GND* pins must be connected to each other.  *TX* on one device connects to *RX* on the other.  Similarly, *RX* on one device must connect to the other *TX*.
 
 * Both devices must establish common connection parameters. This includes baud rate, parity setting, # of data bits and number of stop bits.
 
 * On Teensy different models have different number of Serial# ports:
 These are used as Serial1 or Serial2 [ ... ] denoted on the Teensy Card as TX1/RX1 or TX2/RX2 [ ... ]
 
-* TBD: There are differences across the Teensy's with regard to FIFO support. T_4.x has FIFO on all ports, T_3.x on #1 and #2.  These FIFO's allow effective speeds of 2 or 3 M baud
+* There are differences across the Teensy's with regard to FIFO support. T_4.x has FIFO on all ports, T_3.x on #1 and #2.  These FIFO's allow effective speeds of 2 or 3 M baud.
 
 * Teensy 3.1, 3.2, 3.5, 3.6, and 4.0 have hardware flow control using *CTS* and *RTS* on some serial ports.  The Teensy LC does not have hardware support for *CTS*.
 
-* Some Teensys can use alternate pins for RX/TX for certain serial devices.
+* Some Teensys can use alternate pins for *RX* and *TX* for certain serial devices.
 
 * Features and functions are supported according to the [Arduino Serial](https://www.arduino.cc/reference/en/language/functions/communication/serial/) and [Teensy Serial](https://www.pjrc.com/teensy/td_uart.html) links.
 
