@@ -5,7 +5,7 @@
 * [Teensy 4.0 CTS](https://forum.pjrc.com/threads/60448-Teensy-4-0-CTS-pins) - Post on Teensy 4.0 CTS pins
 
 ## Information
-* **On ARM Teensy the UARTs are 3.3V**.  Note, Teensy LC, 3.6, and 4.0 can be damaged if they are attached to a 5v system via a UART.
+* **On ARM Teensy the UARTs are 3.3V**.  Note, Teensy LC, 3.6, and 4.0 can be damaged if they are attached to a 5v system via a UART and the voltage is not converted to 3.3 volts.
 
 * Physical connection requires RX and Tx and GND between two similar devices - and Tx on each end connects to Rx on the other end.
 
