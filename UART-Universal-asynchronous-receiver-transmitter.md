@@ -1,7 +1,7 @@
 ## Links
 * [UART](https://en.wikipedia.org/wiki/Universal_asynchronous_receiver-transmitter): Universal asynchronous receiver transmitter
 * [Arduino Serial](https://www.arduino.cc/reference/en/language/functions/communication/serial/)
-* [Teensy Serial](https://www.pjrc.com/teensy/td_serial.html) - PJRC Teensy notes (unfortunately not updated for Teensy 4.0)
+* [Teensy Serial](https://www.pjrc.com/teensy/td_uart.html) - PJRC Teensy notes (unfortunately not updated for Teensy 4.0)
 
 ## Information
 * **On ARM Teensy the UARTs are 3.3V**.  Note, Teensy LC, 3.6, and 4.0 can be damaged if they are attached to a 5v system via a UART.
@@ -17,7 +17,7 @@ These are used as Serial1 or Serial2 [ ... ] denoted on the Teensy Card as TX1/R
 
 * Teensy 3.1, 3.2, 3.5, and 3.6 have hardware flow control using *CTS* and *RTS* on some serial ports.  The *RTS* pin can be any pin, the *CTS* pin is fixed based on the serial port.  The Teensy LC and 4.0 do not have hardware support for *CTS*.
 
-* Features and functions are supported according to the [Arduino Serial](https://www.arduino.cc/reference/en/language/functions/communication/serial/) and [Teensy Serial](https://github.com/TeensyUser/doc/wiki/UART-:-Universal-asynchronous-receiver-transmitter) links.
+* Features and functions are supported according to the [Arduino Serial](https://www.arduino.cc/reference/en/language/functions/communication/serial/) and [Teensy Serial](https://www.pjrc.com/teensy/td_uart.html) links.
 
 * On Teensy Serial is USB Serial - using native USB hardware and does not share any pins with Serial1 like some Arduino devices.
 
