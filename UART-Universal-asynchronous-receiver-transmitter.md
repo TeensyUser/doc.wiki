@@ -5,7 +5,7 @@
 * [Teensy 4.0 CTS](https://forum.pjrc.com/threads/60448-Teensy-4-0-CTS-pins) - Post on Teensy 4.0 CTS pins
 
 ## Information
-* **On ARM Teensy the UARTs are 3.3V**.  Note, Teensy LC, 3.6, and 4.0 can be damaged if they are attached to a 5v system via a UART and the voltage is not converted to 3.3 volts.
+* **On ARM Teensy the UARTs are 3.3V**.  Note, Teensy LC, 3.0, 3.6, and 4.0 can be damaged if they are attached to a 5v system via a UART and the voltage is not converted to 3.3 volts.
 
 * Physical connection requires *RX*, *TX*, and *GND* between two similar devices.  The *GND* pins must be connected to each other.  *TX* on one device connects to *RX* on the other.  Similarly, *RX* on one device must connect to the other *TX*.
 
@@ -16,7 +16,7 @@ These are used as Serial1 or Serial2 [ ... ] denoted on the Teensy Card as TX1/R
 
 * There are differences across the Teensy's with regard to FIFO support. T_4.x has FIFO on all ports, T_3.x on #1 and #2.  These FIFO's allow effective speeds of 2 or 3 M baud.
 
-* Teensy 3.1, 3.2, 3.5, 3.6, and 4.0 have hardware flow control using *CTS* and *RTS* on some serial ports.  The Teensy LC does not have hardware support for *CTS*.
+* Teensy 3.0, 3.1, 3.2, 3.5, 3.6, and 4.0 have hardware flow control using *CTS* and *RTS* on some serial ports.  The Teensy LC does not have hardware support for *CTS*.
 
 * Some Teensys can use alternate pins for *RX* and *TX* for certain serial devices.
 
@@ -30,7 +30,7 @@ These are used as Serial1 or Serial2 [ ... ] denoted on the Teensy Card as TX1/R
 * * Serial2: TX2 (10), RX2 (9), RTS2 (any), CTS2 (none);
 * * Serial3: TX3 (8, Alt: 20), RX3 (7, Alt: 6), RTS3 (any), CTS3 (none).
 
-* Teensy 3.1 & 3.2: 3 serial ports, Serial1 & Serial2 have 8 byte FIFOs
+* Teensy 3.0, 3.1 & 3.2: 3 serial ports, Serial1 & Serial2 have 8 byte FIFOs
 * * Serial1: TX1 (1, Alt: 5), RX1 (0, Alt: 21), RTS1 (any), CTS1 (18, 20);
 * * Serial2: TX2 (10, Alt: 31), RX2 (9, Alt: 26), RTS2 (any), CTS2 (23);
 * * Serial3: TX3 (8), RX3 (7), RTS3 (any), CTS3 (14).
