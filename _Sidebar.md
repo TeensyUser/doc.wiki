@@ -10,6 +10,7 @@
     <li>[[Pins]]</li>
     <li>[[Teensy Vendors|Vendors]]</li>
     <li>[[Teensy Shields and Breakout Boards]]</li>
+    <li>[[Teensy 4.0 design and usage notes]]</li>
   </ul>
 </details>  
 
