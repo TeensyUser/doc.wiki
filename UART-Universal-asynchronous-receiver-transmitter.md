@@ -1,7 +1,7 @@
 ## Links
 * [UART](https://en.wikipedia.org/wiki/Universal_asynchronous_receiver-transmitter): Universal asynchronous receiver transmitter
 * [Arduino Serial](https://www.arduino.cc/reference/en/language/functions/communication/serial/)
-* [Teensy Serial](https://www.pjrc.com/teensy/td_serial.html) - PJRC Teensy notes
+* [Teensy Serial](https://www.pjrc.com/teensy/td_serial.html) - PJRC Teensy notes (unfortunately not updated for Teensy 4.0)
 
 ## Information
 * **On ARM Teensy the UARTs are 3.3V**.  Note, Teensy LC, 3.6, and 4.0 can be damaged if they are attached to a 5v system via a UART.
