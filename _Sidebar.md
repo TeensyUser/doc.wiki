@@ -24,7 +24,7 @@
     <li> [[RS422]] </li>
     <li> [[SPI]] </li>
     <li> [[SD-Card]] </li>
-    <li> [[UART|UART-Universal-asynchronous-receiver-transmitter]] </li>
+    <li> [[UART (Serial)|UART-Universal-asynchronous-receiver-transmitter]] </li>
   </ul>  
 </details>
 
