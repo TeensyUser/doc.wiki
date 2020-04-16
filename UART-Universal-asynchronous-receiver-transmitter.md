@@ -11,10 +11,10 @@
 
 * Both devices must establish common connection parameters. This includes baud rate, parity setting, # of data bits and number of stop bits.
 
-* On Teensy different models have different number of Serial# ports:
-These are used as Serial1 or Serial2 [ ... ] denoted on the Teensy Card as TX1/RX1 or TX2/RX2 [ ... ]
+* Different Teensy models have different number of Serial# ports:
+These are used as Serial1 or Serial2 [ ... ] denoted on the Teensy Card as TX1/RX1 or TX2/RX2 [ ... ].
 
-* There are differences across the Teensy's with regard to FIFO support. T_4.x has FIFO on all ports, T_3.x on #1 and #2.  These FIFO's allow effective speeds of 2 or 3 M baud.
+* Different Teensy models may have FIFO support on some serial lines.  FIFO stands for first-in, first-out, and it is a hardware buffer that allows collecting the characters for input in hardware, even if the Teensy is blocking interrupts temporarily. Teensy 4.0 has FIFO on all ports, Teensy 3.x have FIFO on just serial lines #1 and #2.  These FIFO's allow effective speeds of 2 or 3 M baud.
 
 * Teensy 3.0, 3.1, 3.2, 3.5, 3.6, and 4.0 have hardware flow control using *CTS* and *RTS* on some serial ports.  The Teensy LC does not have hardware support for *CTS*.
 
@@ -22,7 +22,7 @@ These are used as Serial1 or Serial2 [ ... ] denoted on the Teensy Card as TX1/R
 
 * Features and functions are supported according to the [Arduino Serial](https://www.arduino.cc/reference/en/language/functions/communication/serial/) and [Teensy Serial](https://www.pjrc.com/teensy/td_uart.html) links.
 
-* On Teensy Serial is USB Serial - using native USB hardware and does not share any pins with Serial1 like some Arduino devices.
+* On Teensy *Serial* (without a numeric suffix) is USB Serial. It uses native USB hardware and does not share any pins with *Serial1* like it does on some Arduino devices.
 
 ## Details
 * Teensy LC: 3 serial ports, no serial ports have FIFOs
