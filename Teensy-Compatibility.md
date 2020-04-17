@@ -2,7 +2,7 @@
 While there are differences between the various ARM (_LC_, _3.0_, _3.1_, _3.2_, _3.5_, _3.6_, and _4.0_) Teensys there is also a lot of commonality.  This commonality can allow you to lay out a basic breadboard or prototype board, and move between different Teensys, and basic sketches would continue to work.
 
 The areas where ARM Teensys are compatible are:
-* All ARM Teensys use 3.3 volts as their native voltage;
+* All ARM Teensys use 3.3 volts as their native voltage.  Some Teensys (LC, 3.0, 3.6, and 4.0) can be damaged if they get more than 3.3 volts on any pin, while other Teensys (3.1, 3.2, and 3.5) will tolerate 5 volt input for the digital pins (the analog only pins and the reset, program pins cannot tolerate anything more than 3.3 volts).  To be compatible, no Teensy pin except for VIN and VUSB must ever get more than 3.3 volts;
 * The first 28 pins are laid out in a 2x14 grid, with the Teensy being 0.7" wide;
 * All ARM Teensys use a micro-USB connector;
 * The main **Ground** (next to pin 0), **VIN**, and **3.3v** pins are in the same location;
