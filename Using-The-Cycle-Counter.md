@@ -1,10 +1,8 @@
-The cycle counter is a hardware counter which increments with the CPU frequency (F_BUS) and is available for all ARM Teensy boards except the Teensy LC.
-
-This counter can be utilized for high precision time measurements, sub microsecond delays, performance checks etc.
+The cycle counter is a hardware counter which increments with the CPU frequency (F_CPU) and is available for all ARM Teensy boards except the Teensy LC. The cycle counter can be utilized for high precision time measurements, sub microsecond delays, performance checks etc.
 
 ## Using the cycle counter
 
-The current value of the cycle counter is stored in the register ARM_DWT_CYCCNT. Here how to read its value and convert it to nano seconds.
+The current value of the cycle counter is stored in the 32bit register ARM_DWT_CYCCNT. The following snippet shows how to read its value and convert it to nano seconds.
 
 ```c++
 void setup()
@@ -53,7 +51,6 @@ The table below shows the CPU frequency (standard setting), the counter period a
 If you need longer overflow times you can easily extend the 32bit counter to 64bit as shown in the sketch below. Whenever you call cycles64() it first checks if an overflow happened since the last call. If there was an overflow it increments the upper 32bit of the 64 bit result. It then returns the logical OR of the upper 32bit and the cycle counter in the lower 32bit.
 
 ```c++
-// return a 64 bit extended cycle counter value
 uint64_t cycles64()
 {
     static uint32_t oldCycles = ARM_DWT_CYCCNT;
@@ -78,12 +75,27 @@ void setup()
 void loop()
 {
     uint64_t cnt = cycles64();
-    float     ns = cnt * 1E9f/F_CPU;
-    Serial.printf("CYCCNT: %11" PRIu64" (%0.7g ns)\n",cnt, ns);
-
+    double   sec = cnt * (double)1.0/F_CPU;
+    Serial.printf("CYCCNT:%11" PRIu64" ->%13.9f s\n",cnt, sec);
 
     delay(1000);
 }
 ```
+Here the output which obviously does not overflow anymore. 
+```
+CYCCNT:  779717541 ->  1.299529235 s
+CYCCNT: 1379721136 ->  2.299535227 s
+CYCCNT: 1979725376 ->  3.299542293 s
+CYCCNT: 2579729579 ->  4.299549298 s
+CYCCNT: 3179733732 ->  5.299556220 s
+CYCCNT: 3779737940 ->  6.299563233 s
+CYCCNT: 4379742131 ->  7.299570218 s
+CYCCNT: 4979746380 ->  8.299577300 s
+CYCCNT: 5579750548 ->  9.299584247 s
+CYCCNT: 6179754769 -> 10.299591282 s
+CYCCNT: 6779758955 -> 11.299598258 s
+CYCCNT: 7379763147 -> 12.299605245 s
+```
+
 
 **Please note:** This algorithm only works if you call cycles64() at least once per overflow time (see table above). As long as your sketch doesn't block for several seconds placing a dummy call to cycles64 in loop should be enough.
