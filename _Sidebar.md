@@ -12,35 +12,35 @@
     <li>[[Teensy Shields and Breakout Boards]]</li>
     <li>[[Teensy 4.0 design and usage notes]]</li>
   </ul>
-</details>  
+</details>
 
 <details>
   <summary>Connectivity</summary>
-  <ul>  
-    <li> [[FLEXIO]] </li> 
-    <li> [[CAN]] </li> 
+  <ul>
+    <li> [[FLEXIO]] </li>
+    <li> [[CAN]] </li>
     <li> [[GPIO (pins)|GPIO]] </li>
     <li> [[I2C]] </li>
     <li> [[RS422]] </li>
     <li> [[SPI]] </li>
     <li> [[SD-Card]] </li>
     <li> [[UART (Serial)|UART-Universal-asynchronous-receiver-transmitter]] </li>
-  </ul>  
+  </ul>
 </details>
 
 <details>
   <summary>PC Communication</summary>
   <ul>
-    <li> [[USB Serial|Serial]] </li>     
+    <li> [[USB Serial|Serial]] </li>
     <li> [[HID|Raw-HID]] </li>
     <li> [[SEREMU]]</li>
-  </ul>  
+  </ul>
 </details>
 
 <details>
   <summary>Displays</summary>
   <ul>
-     <li> [[ILI9341]]</li>    
+     <li> [[ILI9341]]</li>
      <li> [[SSD1306 OLEDs|OLED]]</li>
      <li> [[HD44780 Compatibles]]
   </ul>
@@ -60,11 +60,11 @@
 
 <details>
   <summary>Libraries</summary>
-  <ul>  
+  <ul>
      <li> <a href="https://www.pjrc.com/teensy/td_libs.html">PJRC library documentation</a>
-     <li> [[Peripherals]]    
+     <li> [[Peripherals]]
      <li> [[Moving Motors]]
-     <li> [[Rotary Encoders]]      
+     <li> [[Rotary Encoders]]
      <li> [[Audio / MIDI]]
      <li> [[USB Connectivity]]
      <li> [[Touch Sensing]]
@@ -89,9 +89,9 @@
      <li> [[ECAD]]</li>
      <li> [[3d files]]</li>
      <li> [[PCB Fabs]] </li>
-     <li> [[Useful Parts]] </li>     
+     <li> [[Useful Parts]] </li>
      <li> [[Vendors]] </li>
-     <li> [[Teensy 40 SPDIF in and Audioshield]] </li>     
+     <li> [[Teensy 40 SPDIF in and Audioshield]] </li>
   </ul>
 </details>
 
@@ -101,18 +101,19 @@
     <li>[[Light Sabers]]</li>
     <li>[[Uncanny Eyes]]</li>
   </ul>
-</details>  
+</details>
 
 <details>
 <summary>Tips'n Tricks</summary>
   <ul>
-    <li>[[Chip Temperature]]</li>
-    <li>[[GCC]]</li>
-    <li>[[Using the STL]]</li>   
     <li>[[Better Callbacks]]</li>
+    <li>[[Chip Temperature]]</li>
     <li>[[C-Gibberish]]
+    <li>[[GCC]]</li>
+    <li>[[Using the cycle counter]]
+    <li>[[Using the STL]]</li>
   </ul>
-</details>  
+</details>
 
 **[[FAQ]]**
 
