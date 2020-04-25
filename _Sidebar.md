@@ -107,6 +107,7 @@
 <summary>Tips'n Tricks</summary>
   <ul>
     <li>[[Better Callbacks]]</li>
+    <li>[[Custom Serial Number]]/>
     <li>[[Chip Temperature]]</li>
     <li>[[C-Gibberish]]
     <li>[[GCC]]</li>
