@@ -1,6 +1,6 @@
 - [[DIY Cables]]
 - [[Electronics Meta Search Sites]]
-- [[Teensy 4.1 Ethernet]]
+- [[Ethernet T4.1]]
 - [[RAM and Flash chips for Teensy 4.1]]
 - [[SD Stuff]]
 - [[Pin Headers]]
