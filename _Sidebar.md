@@ -111,7 +111,7 @@
     <li>[[Chip Temperature]]</li>
     <li>[[C-Gibberish]]
     <li>[[GCC]]</li>
-    <li>[[Using the cycle counter]]
+    <li>[[Using the cycle counter]]</li>
     <li>[[Using the STL]]</li>
   </ul>
 </details>
