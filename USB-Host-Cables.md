@@ -1,0 +1,3 @@
+- PJRC: https://www.pjrc.com/store/cable_usb_host_t36.html
+- Adafruit: https://www.adafruit.com/product/4449
+- TME: https://www.tme.eu/en/details/usbaj-1/usb-cables-and-adapters/bq-cable/
