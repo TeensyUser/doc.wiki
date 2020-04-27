@@ -1,12 +1,13 @@
-
-This tutorial demonstrates how to use `std::function<>` instead of the usual function pointer approach to implement a callback mechanism. It ended up being a bit long but using modern c++ is so much fun that it might be worth following through anyway :-). Complete and compiling examples can be downloaded from the [GitHub repo](https://github.com/TeensyUser/doc/tree/master/examples/Better-Callbacks)
+This tutorial shows some alternatives to the traditional pattern to implement a callback mechanism by function pointers. 
+It ended up being a bit long but using modern c++ is so much fun that it might be worth following through anyway :-). Complete and compiling examples can be downloaded from the [GitHub repo](https://github.com/TeensyUser/doc/tree/master/examples/Better-Callbacks)
 
 **Contents**
 
 <!-- vscode-markdown-toc -->
 * [Traditional Callbacks](#TraditionalCallbacks)
-	* [Simple Timer Class as Callback Provider](#SimpleTimerClassasCallbackProvider)
-	* [A Frequency Generator using the SimpleTimer Class](#AFrequencyGeneratorusingtheSimpleTimerClass)
+   * [Fun with existing libraries](#FunWithExistingLibraries)    
+   * [Simple Timer Class as Callback Provider](#SimpleTimerClassasCallbackProvider)
+   * [A Frequency Generator using the SimpleTimer Class](#AFrequencyGeneratorusingtheSimpleTimerClass)
 * [Using std::function instead of function pointers](#Usingstd::functioninsteadoffunctionpointers)
 	* [Functors -  Add Context to Callbacks](#Functors-AddContexttoCallbacks)
 	* [Lambda Expressions and Encapsulation](#LambdaExpressionsandEncapsulation)
@@ -19,7 +20,50 @@ This tutorial demonstrates how to use `std::function<>` instead of the usual fun
 <!-- /vscode-markdown-toc -->
 
 ## <a name='TraditionalCallbacks'></a>Traditional Callbacks
-The traditional way to provide a callback mechanism is to store the address of a user supplied callback function in a member variable of the callback provider. The  provider can then invoke the callback by simply calling it using its stored address. While this of course works, it has some nasty drawbacks. E.g., passing context, or using a member function as a callback can only be achieved by some ugly workarounds.
+The traditional way to provide a callback mechanism is to store the address of a user supplied callback function in a member variable of the callback provider. The provider can then invoke the callback by simply calling it using its stored address. 
+```c++
+using callback_t = void (*)(void); // c++11 version of  typedef void(*callback_t)() 
+
+class Provider
+{
+public:
+  Provider(callback_t cb)
+  {
+    callback = cb;  // store the address of the passed in function
+  }
+
+  void doSomething()
+  {
+    // some code which determines if the invocation of the callback is necessary
+    // ...
+    if(needed)
+    {
+      callback();  // invoke the callback through its stored address.
+    }
+  }
+
+protected:
+  callback_t callback;
+  bool needed = false;
+};
+```  
+Using the Provider class requires to pass the address of a valid callback function in the constructor: 
+```c++
+void myCallback()
+{
+  Serial.println("called");
+}
+
+Provider provider(myCallback);
+//....
+```
+
+
+While this of course works, it has some nasty drawbacks. E.g., passing context, or using a member function as a callback can only be achieved by some ugly workarounds.
+
+### <a name='FunWithExistingLibraries'></a>Fun with existing libraries
+
+To be done...
 
 ### <a name='SimpleTimerClassasCallbackProvider'></a>Simple Timer Class as Callback Provider
 
