@@ -1,1 +1,2 @@
-TBD
+- Ethernet Jack: [RB1-125BAG1A](https://octopart.com/search?q=RB1-125BAG1A)
+- Prototype Board: https://oshpark.com/shared_projects/5epewE3O
