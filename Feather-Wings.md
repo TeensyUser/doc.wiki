@@ -4,6 +4,10 @@ These feather wings should work with the Teensy -> Feather adapter
 
 ## Teensy/Feather compatibility
 - The Feather adapter was designed around the Teensy 3.1/3.2 boards;
+- The original feather adapter had an issue in that lipo battery was connected to it.  This could damage the real-time clock on the Teensy which wanted a maximum voltage of 3.0 volts.  This was fixed by the revision B board that was released in August 31 2016.
+- The Teensy LC board is the same size as the Teensy 3.2:
+- - The DAC (digital to analog converter) pin is in the same place as the Teensy 3.2, though on the Teensy LC, it is *A12* instead of *A14*.
+- - The Teensy LC does not have a *Vbat* connection to power a real time clock.  Instead the pin is used to convert the signal of pin 17 (*A3*) from 3.3v to the *VIN* voltage level, and it is useful for using it on *WS2812B* (*neopixel*) lights.  You don't have to connect the pin, but nothing on the feather adapter uses it. 
 - The Teensy 3.5 and 3.6 are longer than the 3.1/3.2 boards, and the interior 5 pins (*Reset*, *Program*, *3.3*, *ground*, and *Vbat* are in a different location).
 - - This means you need to mount the Teensy either under the feather adapter or up taller so the board is over the LIPO charger at the back of the feather.
 - - You will need to use a wire to connect A21 (the first DAC) to the pin where the A14 is on the feather adapter (between the *Program* pin and pin 13).
