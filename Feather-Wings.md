@@ -2,7 +2,7 @@
 These feather wings should work with the Teensy -> Feather adapter
 - [Adafruit: Teensy -> Feather Adapter](https://www.adafruit.com/product/3200) (includes LIPO charger)
 
-## Teensy 3.2 and Feather compatibility
+## Teensy 3.1/3.2 and Feather compatibility
 - The Feather adapter was designed around the Teensy 3.1/3.2 boards;
 - The original feather adapter had an issue in that lipo battery was connected to the real time clock battery (*Vbat*).  This could damage the real-time clock on the Teensy.  This was fixed by the revision B board that was released in August 31 2016.
 
