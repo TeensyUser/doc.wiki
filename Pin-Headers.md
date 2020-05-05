@@ -24,3 +24,18 @@
 |[1x14-pin 0.1" SSQ-114-03-G-S Stacking Female Header](https://www.digikey.com/product-detail/en/samtec-inc/SSQ-114-03-G-S/SAM1198-14-ND/1111547) | samtec.com |
 |[1x24-pin 0.1" SSQ-124-03-G-S  Stacking Female Header](https://www.digikey.com/product-detail/en/samtec-inc/SSQ-124-03-G-S/SAM1198-24-ND/1111537) | samtec.com |
 | [Samtec header part numbers](http://suddendocs.samtec.com/catalog_english/ssq_th.pdf) | samtec.com |
+
+### <a name="diy cables">DIY cables ###
+Polo.com among other places provides crimped cable housings so that you can build custom sized cables.  Unfortunately, they do not provide crimp headers for 14 pins or 24 pins, but it is useful for a prototype board if you bring out connects in say 3 pins (data, ground, power) or 4 pins (scl/sda or rx/tx plus ground/power), and then use a custom cable to connect to your device:
+ * [General link](https://www.pololu.com/category/39/cables-and-wire)
+ * [3 pin crimp header](https://www.pololu.com/product/1902)
+ * [4 pin crimp header](https://www.pololu.com/product/1903)
+ * [male/male pre-crimped jumper wires](https://www.pololu.com/category/74/male-male-wires-with-pre-crimped-terminals)
+ * [female/male pre-crimped jumper wires](https://www.pololu.com/category/73/male-female-wires-with-pre-crimped-terminals)
+ * [female/female pre-crimped jumper wires](https://www.pololu.com/category/72/female-female-wires-with-pre-crimped-terminals)
+ * [male crimping pins](https://www.pololu.com/product/1931)
+ * [female crimping pins](https://www.pololu.com/product/1930)
+ * [Crimping Tool: 0.1-1.0 mm² Capacity, 16-28 AWG](https://www.pololu.com/product/1928)
+ * [Crimping Tool: 0.08-0.5 mm² Capacity, 20-28 AWG](https://www.pololu.com/product/1929)
+
+If you are going to be plugging the cable in and taking it out a lot, put a bit of glue when inserting the crimped cable into the plastic housing.  You won't be able to remove it, but if you need to apply force, the cable won't be pushed out of the housing.
