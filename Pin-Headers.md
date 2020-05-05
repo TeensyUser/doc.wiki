@@ -1,5 +1,7 @@
+# Pin Headers #
+Here are some pin headers that can be used to solder onto your Teensy and shields to connect the pins to the outside world.
 
-### <a name="headers">Short pin headers</a>
+## <a name="headers">Short pin headers</a> ##
 
 | Type | Link  |   
 |--    |--     |
@@ -13,7 +15,7 @@
 |[1x24-pin Male Header for Teensy 3.5/3.6](https://www.pjrc.com/store/header_14x1.html) | pjrc.com |
 |[various 0.1" Female/Male Headers of different sizes](https://www.taydaelectronics.com/connectors-sockets/pin-headers.html) | taydaelectronics.com |
 
-### <a name="stacking_headers">Stacking pin headers</a>
+## <a name="stacking_headers">Stacking pin headers</a> ##
 
 | Type | Link  |   
 |--    |--     |
@@ -25,19 +27,5 @@
 |[1x24-pin 0.1" SSQ-124-03-G-S  Stacking Female Header](https://www.digikey.com/product-detail/en/samtec-inc/SSQ-124-03-G-S/SAM1198-24-ND/1111537) | samtec.com |
 | [Samtec header part numbers](http://suddendocs.samtec.com/catalog_english/ssq_th.pdf) | samtec.com |
 
-### <a name="diy cables">DIY cables ###
-Pololu.com among other places provides crimped cable housings so that you can build custom sized cables.  Unfortunately, they do not provide crimp headers for 14 pins or 24 pins, but it is useful for a prototype board if you bring out connects in say 3 pins (data, ground, power) or 4 pins (scl/sda or rx/tx plus ground/power), and then use a custom cable to connect to your device:
- * [General link](https://www.pololu.com/category/39/cables-and-wire)
- * [3 pin crimp header](https://www.pololu.com/product/1902)
- * [4 pin crimp header](https://www.pololu.com/product/1903)
- * [male/male pre-crimped jumper wires](https://www.pololu.com/category/74/male-male-wires-with-pre-crimped-terminals)
- * [female/male pre-crimped jumper wires](https://www.pololu.com/category/73/male-female-wires-with-pre-crimped-terminals)
- * [female/female pre-crimped jumper wires](https://www.pololu.com/category/72/female-female-wires-with-pre-crimped-terminals)
- * [male crimping pins](https://www.pololu.com/product/1931)
- * [female crimping pins](https://www.pololu.com/product/1930)
- * [Crimping Tool: 0.1-1.0 mm² Capacity, 16-28 AWG](https://www.pololu.com/product/1928)
- * [Crimping Tool: 0.08-0.5 mm² Capacity, 20-28 AWG](https://www.pololu.com/product/1929)
-
-If you are going to be plugging the cable in and taking it out a lot, put a bit of glue when inserting the crimped cable into the plastic housing.  You won't be able to remove it, but if you need to apply force (such as you need with male pins on some breadboards), the cable won't be pushed out of the housing.
-
-For crimping your own wires, stranded wires work better than solid wires.  Usually you want 22AWG or 24AWG wires.
+## <a name="diy cables">DIY cables ##
+See [DIY Cables](https://github.com/TeensyUser/doc/wiki/DIY-Cables) for information about making your own DIY cables.
