@@ -26,7 +26,7 @@
 | [Samtec header part numbers](http://suddendocs.samtec.com/catalog_english/ssq_th.pdf) | samtec.com |
 
 ### <a name="diy cables">DIY cables ###
-Polo.com among other places provides crimped cable housings so that you can build custom sized cables.  Unfortunately, they do not provide crimp headers for 14 pins or 24 pins, but it is useful for a prototype board if you bring out connects in say 3 pins (data, ground, power) or 4 pins (scl/sda or rx/tx plus ground/power), and then use a custom cable to connect to your device:
+Pololu.com among other places provides crimped cable housings so that you can build custom sized cables.  Unfortunately, they do not provide crimp headers for 14 pins or 24 pins, but it is useful for a prototype board if you bring out connects in say 3 pins (data, ground, power) or 4 pins (scl/sda or rx/tx plus ground/power), and then use a custom cable to connect to your device:
  * [General link](https://www.pololu.com/category/39/cables-and-wire)
  * [3 pin crimp header](https://www.pololu.com/product/1902)
  * [4 pin crimp header](https://www.pololu.com/product/1903)
@@ -39,3 +39,5 @@ Polo.com among other places provides crimped cable housings so that you can buil
  * [Crimping Tool: 0.08-0.5 mm² Capacity, 20-28 AWG](https://www.pololu.com/product/1929)
 
 If you are going to be plugging the cable in and taking it out a lot, put a bit of glue when inserting the crimped cable into the plastic housing.  You won't be able to remove it, but if you need to apply force, the cable won't be pushed out of the housing.
+
+For crimping your own wires, stranded wires work better than solid wires.  Usually you want 22AWG or 24AWG wires.
