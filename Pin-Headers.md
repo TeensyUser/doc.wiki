@@ -5,8 +5,12 @@
 |--    |--     |
 |[36-pin 0.1" Short Female Header - Pack of 5](https://www.adafruit.com/product/3008) |<img src="https://cdn-shop.adafruit.com/970x728/3008-01.jpg" width="200"/> |
 |[36-pin 0.1" Short Break-away Male Header - Pack of 10](https://www.adafruit.com/product/3009) |<img src="https://cdn-shop.adafruit.com/970x728/3009-00.jpg" width="200"/> |
-|[2x14-pin + 1x5-pin 0.1" Short Female Header for Teensy 3.2/4.0](https://www.adafruit.com/product/4174) |<img src="https://cdn-shop.adafruit.com/1200x900/4174-00.jpg" width="200"> |
-|[2x14-pin + 1x5-pin 0.1" Short Break-away Male Header for Teensy 3.2/4.0](https://www.adafruit.com/product/4173) |<img src="https://cdn-shop.adafruit.com/1200x900/4173-00.jpg" width="200"> |
+|[2x14-pin + 1x5-pin 0.1" Short Female Header for Teensy LC/3.2/4.0](https://www.adafruit.com/product/4174) |<img src="https://cdn-shop.adafruit.com/1200x900/4174-00.jpg" width="200"> |
+|[2x14-pin + 1x5-pin 0.1" Short Break-away Male Header for Teensy LC/3.2/4.0](https://www.adafruit.com/product/4173) |<img src="https://cdn-shop.adafruit.com/1200x900/4173-00.jpg" width="200"> |
+|[1x14-pin PJRC.COM Female Header for Teensy LC/3.2/4.0](https://www.pjrc.com/store/socket_14x1.html) | |
+|[1x24-pin PJRC.COM Female Header for Teensy 3.5/3.6](https://www.pjrc.com/store/socket_14x1.html) | |
+|[1x14-pin PJRC.COM Male Header for Teensy LC/3.2/4.0](https://www.pjrc.com/store/header_14x1.html) | |
+|[1x24-pin PJRC.COM Male Header for Teensy 3.5/3.6](https://www.pjrc.com/store/header_14x1.html) | |
 
 ### <a name="stacking_headers">Stacking pin headers</a>
 
