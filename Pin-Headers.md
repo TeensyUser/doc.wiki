@@ -21,6 +21,6 @@
 |[40-pin 0.1" Stacking Female Header](http://www.dipmicro.com/store/HDR40X1FL) |<img src="http://www.dipmicro.com/img/1/HDR40X1FL-1.jpg" width="200"> |
 |[16-pin 0.1" Long break-away Male Header - Pack of 10](https://www.adafruit.com/product/400) |<img src="https://cdn-shop.adafruit.com/1200x900/400-03.jpg" width="200"> |
 |[2x14-pin + 1x5-pin 0.1" Stacking Female Header for Teensy 3.2/4.0](https://www.adafruit.com/product/3883) |<img src="https://cdn-shop.adafruit.com/1200x900/3883-00.jpg" width="200"/> |
-|[1x14-pin 0.1" Samtech Stacking Female Header](https://www.digikey.com/product-detail/en/samtec-inc/SSQ-114-03-G-S/SAM1198-14-ND/1111547) | (SSQ-114-03-G-S Samtech header) |
-|[1x24-pin 0.1" Samtech Stacking Female Header](https://www.digikey.com/product-detail/en/samtec-inc/SSQ-124-03-G-S/SAM1198-24-ND/1111537) | (SSQ-124-03-G-S Samtech header) |
-| [Samtech header part numbers](http://suddendocs.samtec.com/catalog_english/ssq_th.pdf) |
+|[1x14-pin 0.1" SSQ-114-03-G-S Stacking Female Header](https://www.digikey.com/product-detail/en/samtec-inc/SSQ-114-03-G-S/SAM1198-14-ND/1111547) | samtec.com |
+|[1x24-pin 0.1" SSQ-124-03-G-S  Stacking Female Header](https://www.digikey.com/product-detail/en/samtec-inc/SSQ-124-03-G-S/SAM1198-24-ND/1111537) | samtec.com |
+| [Samtec header part numbers](http://suddendocs.samtec.com/catalog_english/ssq_th.pdf) | samtec.com |
