@@ -16,7 +16,7 @@ These are used as Serial1 or Serial2 [ ... ] denoted on the Teensy Card as TX1/R
 
 * Different Teensy models may have FIFO support on some serial lines.  FIFO stands for first-in, first-out, and it is a hardware buffer that allows collecting the characters for input in hardware, even if the Teensy is blocking interrupts temporarily. Teensy 4.0 has FIFO on all ports, Teensy 3.x have FIFO on just serial lines #1 and #2.  These FIFO's allow effective speeds of 2 or 3 M baud.
 
-* Teensy 3.0, 3.1, 3.2, 3.5, 3.6, and 4.0 have hardware flow control using *CTS* and *RTS* on some serial ports.  The Teensy LC does not have hardware support for *CTS*.
+* Teensy 3.0, 3.1, 3.2, 3.5, 3.6, 4.0, and 4.1 have hardware flow control using *CTS* and *RTS* on some serial ports.  The Teensy LC does not have hardware support for *CTS*.
 
 * Some Teensys can use alternate pins for *RX* and *TX* for certain serial devices.
 
@@ -52,8 +52,18 @@ These are used as Serial1 or Serial2 [ ... ] denoted on the Teensy Card as TX1/R
 * * Serial6: TX6 (24), RX6 (25), RTS6 (none), CTS6 (none);
 * * Serial7: TX7 (29), RX7 (28), RTS7 (none), CTS7 (none).
 
+* Teensy 4.1: 8 serial ports, all serial ports have 4 byte FIFOs
+* * Serial1: TX1 (1), RX1 (0), RTS1 (none), CTS1 (none);
+* * Serial2: TX2 (8), RX2 (7), RTS2 (none), CTS2 (none);
+* * Serial3: TX3 (14), RX3 (15), RTS3 (any), CTS3 (19);
+* * Serial4: TX4 (17), RX1 (18), RTS4 (none), CTS4 (none);
+* * Serial5: TX5 (20, Alt: 47), RX1 (22, Alt: 46), RTS5 (any), CTS5 (43);
+* * Serial6: TX6 (24), RX6 (25), RTS6 (none), CTS6 (none);
+* * Serial7: TX7 (29), RX7 (28), RTS7 (none), CTS7 (none);
+* * Serial8: TX8 (35), RX7 (34), RTS8 (any), CTS8 (50).
+
 * Teensy LC, 3.1, 3.2, 3.5, and 3.6 have the first 3 serial ports on the same pins (Serial1 = 0/1, Serial2 = 9/10, Serial3 = 7/8).
-* Teensy 4.0 only has one serial port (Serial1) in the same location as the other Teensys.  Teensy 4.0 Serial2 (pins 7/8) is in the same location as the other Teensys Serial3.  The other serial ports are on different pins.  
+* Teensy 4.0 and 4.1 only have one serial port (Serial1) in the same location as the other Teensys.  Teensy 4.0/4.1 Serial2 (pins 7/8) is in the same location as the other Teensys Serial3.  The other serial ports are on different pins.  
 
 ## Sample Teensy sketch
 Sample Teensy sketch to feed UART Serial1 or Serial2 out USB Serial for use like an FTDI converter:
