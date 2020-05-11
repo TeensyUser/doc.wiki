@@ -6,6 +6,7 @@ These boards allow you to access the bottom solder pads on the Teensy 4.0.
 - [Loglow thread for his forthcoming Teensy 4.0 shield](https://forum.pjrc.com/threads/57122-Teensy-4-0-Breakout-Kit?p=211992&viewfull=1)
 - [SD-Connector for Teensy 4](https://github.com/TeensyUser/doc/wiki/Useful-Parts#sd-connector-for-teensy-4)
 
+- [Burgess T4.0 expansion board](https://www.tindie.com/products/cburgess129/arduino-teensy4-teensy-40-expansion-board/)
 - Trainer4edu/FRDM Teensy 4.0 boards:
 - - [Trainer4edu/FRDM Information](https://www.trainer4edu.com/edubase_teensy/frdm_4236.html)
 - - [OSH park PCB without USB host](https://oshpark.com/shared_projects/vzG532jm)
