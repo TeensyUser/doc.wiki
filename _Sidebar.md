@@ -25,6 +25,7 @@
     <li> [[SPI]] </li>
     <li> [[SD-Card]] </li>
     <li> [[UART (Serial)|UART-Universal-asynchronous-receiver-transmitter]] </li>
+    <li> [[Ethernet]] </li>
   </ul>
 </details>
 
