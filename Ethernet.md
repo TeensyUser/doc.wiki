@@ -1,0 +1,11 @@
+Teensy supports both wired and wireless SPI-based Ethernet solutions like [Wiznet W5500](https://www.pjrc.com/store/wiz820_sd_adaptor.html) (wired) and ESP8266 (wifi) using Arduino's [Ethernet API](https://www.arduino.cc/en/reference/ethernet). The Tennsy 3.5/3.6 and Teensy 4.1 support native wired Ethernet.
+
+# T3.5/3.6 native Ethernet
+![T3.5/3.5 shield](https://forum.pjrc.com/attachment.php?attachmentid=7884&d=1471472457)
+
+In 2016, a few Ethernet shields were provided for the T3.5/3.6 beta testing, see [T3.5/3.6 Ethernet tests](https://forum.pjrc.com/threads/34808-K66-Beta-Test?p=109161&viewfull=1#post109161) using lwIP.
+
+# T4.1 native Ethernet
+![T4.1 ethernet](https://forum.pjrc.com/attachment.php?attachmentid=20063&d=1589225052)
+
+In 2020, an Ethernet adapter was provided for the Teensy 4.1, see  [T4.1 Ethernet testing](https://forum.pjrc.com/threads/60532-Teensy-4-1-Beta-Test?p=237096&viewfull=1#post237096).
