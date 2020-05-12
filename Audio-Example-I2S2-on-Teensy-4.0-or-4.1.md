@@ -1,4 +1,4 @@
-# Audio Example I2S2 on Teensy 4.0 and 4.1
+# Audio Example I2S2 on Teensy 4.0 or 4.1
 The Teensy 4.0 and 4.1 have a second I2S bus.
 When this example was written, the audio tool did not have native support for I2S2, but it is fairly simple to edit the code to use I2S2.
 
@@ -16,7 +16,7 @@ Some external I2S devices include:
   and the length of time of the sweep.
 
   Modified to eliminate the audio shield, and use the second I2S output on the
-  Teensy 4.0 and 4.1.
+  Teensy 4.0 or 4.1.
 
   You can use the Max98357A mono I2S chip.
   https://smile.amazon.com/gp/product/B07PS653CD/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1
