@@ -9,3 +9,5 @@ In 2016, a few Ethernet shields were provided for the T3.5/3.6 beta testing, see
 ![T4.1 ethernet](https://forum.pjrc.com/attachment.php?attachmentid=20063&d=1589225052)
 
 In 2020, an Ethernet adapter was provided for the Teensy 4.1, see  [T4.1 Ethernet testing](https://forum.pjrc.com/threads/60532-Teensy-4-1-Beta-Test?p=237096&viewfull=1#post237096).
+
+This [PCB from OSHpark](https://oshpark.com/shared_projects/5epewE3O) allows you to connect the ethernet pins on the Teensy 4.1 to an ethernet cable, via a 2mm pitch breakout cable.
