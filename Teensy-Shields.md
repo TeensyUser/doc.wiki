@@ -4,7 +4,7 @@
 - - [PJRC: Teensy low cost prop shield, no motion sensor](https://www.pjrc.com/store/prop_shield_lowcost.html)
 - - [PJRC: Teensy audio adapter](https://www.pjrc.com/store/teensy3_audio.html)
 - - - Revision C board is for Teensy 3.1, 3.2, 3.5, or 3.6;
-- - - Revision D board is for Teensy 4.0.
+- - - Revision D board is for Teensy 4.0 or 4.1.
 
 - Adafruit Shields
 - - [Adafruit: Teensy -> Feather Adapter](https://www.adafruit.com/product/3200) (includes LIPO charger)
