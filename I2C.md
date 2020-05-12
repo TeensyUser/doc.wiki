@@ -19,11 +19,11 @@
 ## Libraries
 - The main I2C library is in `#include <Wire.h>` (https://www.pjrc.com/teensy/td_libs_Wire.html)
 - An alternative I2C library for Teensy LC & 3.0, 3.1, 3.2, 3.5, and 3.6 is `#include <i2c_t3.h>` (https://github.com/nox771/i2c_t3)
-- Unfortunately, i2c_t3.h has not yet been ported to the Teensy 4.0.
+- Unfortunately, i2c_t3.h has not yet been ported to the Teensy 4.0 or the 4.1.
 - Within a sketch, you can only use either *Wire.h* or *i2c_t3.h*.  If you call any library that uses *Wire.h*, you can't use *i2c_t3.h* without cloning each of the libraries that used *Wire.h*, renaming the library, and changing *Wire.h* to *i2c_t3.h*.
 
 ## Pull-up resistors
-- On ARM based systems (Teensy LC, 3.0, 3.1, 3.2, 3.5, 3.6, and 4.0) you need to have 2 pull-up resistors on each I2C bus.
+- On ARM based systems (Teensy LC, 3.0, 3.1, 3.2, 3.5, 3.6, 4.0, and 4.1) you need to have 2 pull-up resistors on each I2C bus.
 - One resistor goes between the **SDA** pin and 3.3v power in parallel to the data connection(s).
 - One resistor goes between the **SCL** pin and 3.3v power in parallel to the data connection(s).
 - On I2C buses that support 5 volts, a common value for the pull-up resistors is 4.7K ohms.  On I2C buses that are 3.3 volts only, a common value for the pull-up resistors is 2.2K ohms.  However, complex I2C buses can need different values for the resistors.
@@ -39,7 +39,7 @@
 - - if you have I2C devices that need 5 volts;
 - - If the pull-up resistors are 4.7K ohms or higher;
 - - You power the I2C bus with 5 volts (*VIN*); and
-- - You have a Teensy that is tolerant of 5 volts on the digital pins (Teensy 3.1, 3.2, or 3.5).  Note, the Teensy LC, 3.0, 3.6, and 4.0 **ARE NOT** tolerant of 5 volts, and you can damage your Teensy if you attach a 5 volt I2C device.
+- - You have a Teensy that is tolerant of 5 volts on the digital pins (Teensy 3.1, 3.2, or 3.5).  Note, the Teensy LC, 3.0, 3.6, 4.0, and 4.1 **ARE NOT** tolerant of 5 volts, and you can damage your Teensy if you attach a 5 volt I2C device.
 
 - A lower resistance will charge/discharge the cable's capacitance faster, which results in steeper edges. With the wider pulses of lower frequencies a less steep edge won't influence the pulse's shape as much.
 Therefore the I2C specification gives maximum values for the pull-up resistors as a function of bus capacitance for three speed classes: 
@@ -51,7 +51,7 @@ Therefore the I2C specification gives maximum values for the pull-up resistors a
 - Most Teensys have more than one I2C bus.
 - Some Teensys can use alternate pins for some of the I2C pins.  See the *Wire.h* or *i2c_t3.h* documentation for more details.
 - All ARM Teensys have the first I2C bus on pins 18/19 (SDA0/SCL0);
-- Teensy 4.0 has 2 additional I2C buses (17/16 are SDA1/SCL1; 25/24 are SDA2/SCL2);
+- Teensy 4.0 and 4.1 have 2 additional I2C buses (17/16 are SDA1/SCL1; 25/24 are SDA2/SCL2);
 - Teensy 3.6 has 3 additional I2C buses (38/37 are SDA1/SCL1; 4/3 are SDA2/SCL2; 56/57 are SDA3/SCL3);
 - Teensy 3.5 has 2 additional I2C buses (38/37 are SDA1/SCL1; 4/3 are SDA2/SCL2);
 - Teensy 3.1 and 3.2 have 1 additional I2C bus (30/29 are SDA1/SCL1);
