@@ -27,6 +27,11 @@ These feather wings should work with the Teensy -> Feather adapter
 - The Teensy 4.0 does not have a DAC (digital to analog converter) that can be used to play mono sounds.  This means you cannot use mono sound produced by feather wings like the *prop maker*.
 - The *on/off* pin on the Teensy 4.0 is where the DAC pin (A14) is located on the Teensy 3.1/3.2.  You will need to verify that any feather wings you use do not use this pin.  Or you could just not attach the pin to the feather adapter.
 
+### Teensy 4.1 and Feather adapter compatability ###
+- The Teensy 4.1 has the same issues as the Teensy 4.0 (no AREF pin, no DAC, etc.);
+- Because it is longer than the Teensy 4.0/3.2/LC, it has the same issues as the Teensy 3.5/3.6 in that if you want the Program pin connected, you will need to run a wire to connect it from the Teensy 4.1 to the Feather adapter;
+- You will also need to mount the Teensy either under the feather adapter or up taller so the board is over the LIPO charger at the back of the feather adapter. 
+
 ## Power relays
 - [Adafruit: Feather power relay](https://www.adafruit.com/product/3191)
 - [Adafruit: Latching mini power relay](https://www.adafruit.com/product/2923)
