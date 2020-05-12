@@ -38,4 +38,4 @@ Here are some of the prototype boards for mounting your project via soldering:
 
 *****
 
- * [Robot50.net board](http://robot50.net/projects/prototype-board-01/) -- this board is no longer sold, but the board creator has put up the designs on the internet so you can print them up at a PCB fabricator like http://oshpark.com.  It is useful for Teensy 3.2 and 4.0 because it brings out a parallel set of pins to bring out your devices.  However, with only 20 pins being brought out, it is not as useful for the Teensy 3.5 and 3.6.
+ * [Robot50.net board](http://robot50.net/projects/prototype-board-01/) -- this board is no longer sold, but the board creator has put up the designs on the internet so you can print them up at a PCB fabricator like http://oshpark.com.  It is useful for Teensy 3.2 and 4.0 because it brings out a parallel set of pins to bring out your devices.  However, with only 20 pins being brought out, it is not as useful for the Teensy 3.5, 3.6, or 4.1.
