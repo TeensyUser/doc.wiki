@@ -46,9 +46,9 @@ These are used as Serial1 or Serial2 [ ... ] denoted on the Teensy Card as TX1/R
 * Teensy 4.0: 7 serial ports, all serial ports have 4 byte FIFOs
 * * Serial1: TX1 (1), RX1 (0), RTS1 (none), CTS1 (none);
 * * Serial2: TX2 (8), RX2 (7), RTS2 (none), CTS2 (none);
-* * Serial3: TX3 (14), RX3 (15), RTS3 (18), CTS3 (19);
+* * Serial3: TX3 (14), RX3 (15), RTS3 (any), CTS3 (19);
 * * Serial4: TX4 (17), RX1 (18), RTS4 (none), CTS4 (none);
-* * Serial5: TX5 (20, Alt: 39), RX1 (22, Alt: 38), RTS5 (34), CTS5 (35);
+* * Serial5: TX5 (20, Alt: 39), RX1 (22, Alt: 38), RTS5 (any), CTS5 (35);
 * * Serial6: TX6 (24), RX6 (25), RTS6 (none), CTS6 (none);
 * * Serial7: TX7 (29), RX7 (28), RTS7 (none), CTS7 (none).
 
