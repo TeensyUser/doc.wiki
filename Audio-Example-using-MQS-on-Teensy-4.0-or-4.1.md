@@ -1,8 +1,8 @@
-# Example using MQS on Teensy 4.0
-The Teensy 4.0 has the ability to emit sound using the MQS subsystem.
+# Example using MQS on Teensy 4.0 or 4.1
+The Teensy 4.0 and 4.1 have the ability to emit sound using the MQS subsystem.
 This is similar to the *DAC* (digital to analog converter) that is available on the Teensy 3.1, 3.2, 3.5, or 3.6.
 
-The *MQS* pins unfortunately collide with the first *SPI* pins on the Teensy 4.0 (pins 10 and 12).  This means if you want to use *SPI* devices like displays, you will need to use the second or third *SPI* buses.
+The *MQS* pins unfortunately collide with the first *SPI* pins on the Teensy 4.0 or 4.1 (pins 10 and 12).  This means if you want to use *SPI* devices like displays, you will need to use the second or third *SPI* buses.
 
 At the time this example was written, the audio tool did not have support for the *MQS* system.
 The code in the Teensy library supports it, but you can't use the audio tool to create the patch cables.
@@ -19,7 +19,7 @@ You need to select *I2S* and then edit the code afterwards.
   use of fixed pins (10, 12), you probably cannot use the main SPI bus when you
   are using the MQS output.
 
-  Pins:		Teensy 4.0
+  Pins:		Teensy 4.0/4.1
 
   MQSR:		Pin 10
   MQSL:		Pin 12.  */
