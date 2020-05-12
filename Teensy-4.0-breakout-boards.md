@@ -3,7 +3,7 @@ These boards allow you to access the bottom solder pads on the Teensy 4.0.
 
 - [PJRC has this list: breakout-board-for-teensy-4-0](https://www.pjrc.com/breakout-board-for-teensy-4-0/)
 - [Hyperbolic Labs: Teensy 4.0 Ultimate Breakout Board](https://www.tindie.com/products/Hyperbolic_Designs/teensy-40-ultimate-breakout-board/) -- sold out since October 2019
-- [Loglow thread for his forthcoming Teensy 4.0 shield](https://forum.pjrc.com/threads/57122-Teensy-4-0-Breakout-Kit?p=211992&viewfull=1)
+- [Loglow/talldog Teensy 4.0 breakout board](https://www.tindie.com/products/loglow/teensy-40-breakout-revision-a/?pt=ac_prod_search)
 - [SD-Connector for Teensy 4](https://github.com/TeensyUser/doc/wiki/Useful-Parts#sd-connector-for-teensy-4)
 
 - [Burgess T4.0 expansion board](https://www.tindie.com/products/cburgess129/arduino-teensy4-teensy-40-expansion-board/)
