@@ -10,7 +10,7 @@ The Teensy LC, 3.0, 3.1, 3.2, and 3.6 have special support for touch sensing usi
 * https://electricnoodlebox.wordpress.com/tutorials/paint-a-midi-controller-with-teensy/
 
 ## Teensys without hardware touch support
-Unfortunately, the Teensy 3.5 and 4.0 do NOT have touch sensitive pins.  The following libraries may help provide touch support for these systems:
+Unfortunately, the Teensy 3.5, 4.0, and 4.1 do NOT have touch sensitive pins.  The following libraries may help provide touch support for these systems:
 * https://github.com/adrianfreed/FastTouch.git
 * https://github.com/PaulStoffregen/CapacitiveSensor
 
