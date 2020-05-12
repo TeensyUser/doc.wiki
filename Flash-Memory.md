@@ -14,6 +14,8 @@ You can use Frank Boesing's Teensy Transfer to inspect, write to, and read from 
 * [Github page with the code](https://github.com/FrankBoesing/TeensyTransfer)
 * [PJRC thread about TeensyTransfer](https://forum.pjrc.com/threads/33859-TeensyTransfer?p=101306)
 
+In 2020, patches were provided in the thread by Michael Meissner to allow Teensy Transfer to work on the Teensy 4.0 to access flash memory on the audio shield.  Teensy Transfer has not yet been ported to the Teensy 4.1 to access the flash memory that can be directly soldered to the Teensy 4.1.
+
 # Teensy 4.1 QSPI flash and psram pads
 The Teensy 4.1 has two sets of pads to solder one or two 8 pin QSPI flash memory chips directly on the Teensy.  One of the pads is set up for a SOIC 8-pin flash (same flash as used by the audio board).  The other set of pads has a smaller footprint, and is meant for SOC 8-pin psram memory.
 
