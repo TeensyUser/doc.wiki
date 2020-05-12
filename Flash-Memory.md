@@ -5,9 +5,9 @@ You can also use a SOIC-8 pin to through hole pin header to bring out the flash 
 
 You would use the [Serial Flash](https://github.com/PaulStoffregen/SerialFlash) library to access this memory.
 
-Paul Stoffregen has said that the forthcoming Teensy 4.1 will have pads to solder one or two 8 pin QSPI flash memory chips directly on the Teensy.
+The Teensy 4.1 has two sets of pads to solder one or two 8 pin QSPI flash memory chips directly on the Teensy.  One of the pads is set up for a SOIC 8-pin flash (same flash as used by the audio board).  The other set of pads has a smaller footprint, and is meant for SOC 8-pin psram memory.
 
-Flash memory chips that are known to work include:
+Flash memory chips that are known to work with both the audio shield and the Teensy 4.1 include:
 * [W25Q128JVSIQ-ND](https://www.digikey.com/product-detail/en/winbond-electronics/W25Q128JVSIQ/W25Q128JVSIQ-ND/5803943), 128 megabit/16 megabyte storage.
 
 Here is a post containing timing information on accessing [flash memory vs. SD cards](https://forum.pjrc.com/threads/57498-Can-I-play-multiple-mp3s-at-once-with-a-teensy-3-6-and-serialflash?p=225359#post225359).
