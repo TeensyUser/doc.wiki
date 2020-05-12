@@ -20,7 +20,7 @@ Code:
   Modified to eliminate the audio shield, and use Max98357A mono I2S chip.
   https://smile.amazon.com/gp/product/B07PS653CD/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1
 
-  Pins:		Teensy 4.0	Teensy 3.x
+  Pins:		Teensy 4.x	Teensy 3.x
 
   LRCLK:	Pin 20/A6	Pin 23/A9
   BCLK:		Pin 21/A7	Pin 9
