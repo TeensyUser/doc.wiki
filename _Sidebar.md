@@ -63,6 +63,7 @@
   <summary>Libraries</summary>
   <ul>
      <li> <a href="https://www.pjrc.com/teensy/td_libs.html">PJRC library documentation</a>
+     <li> <a href="ftp://sourceware.org/pub/newlib/libc.pdf">libc: C Library</a>
      <li> <a href="ftp://sourceware.org/pub/newlib/libm.pdf">libm: Math library</a>
      <li> [[Peripherals]]
      <li> [[Moving Motors]]
