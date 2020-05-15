@@ -2,7 +2,7 @@
 Here are some libraries written by Teensy users that are not (yet) incorporated in the main Teensydunio releases:
 
 ## Teensy 4.0/4.1 Power button support ##
-This library provides tools modify the *on*/*off* pin in the Teensy 4.0 and 4.1.
+This library provides tools to modify the *on*/*off* pin in the Teensy 4.0 and 4.1.
  * T4_PowerButton was written by Frank Boesing (FrankB)
  * https://github.com/FrankBoesing/T4_PowerButton.git
 
