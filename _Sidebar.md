@@ -71,6 +71,7 @@
      <li> [[Audio / MIDI]]
      <li> [[USB Connectivity]]
      <li> [[Touch Sensing]]
+     <li> [[Teensy Libraries]]
   </ul>
 </details>
 
