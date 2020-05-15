@@ -1,13 +1,14 @@
 # Teensy Libraries #
-Here are some libraries written by Teensy users that are not incorporated in the main Teensydunio releases:
+Here are some libraries written by Teensy users that are not (yet) incorporated in the main Teensydunio releases:
 
 ## Teensy 4.0/4.1 Power button support ##
-This library provides tools modify the *on*/*off* pin in the Teensy 4.0 and 4.1.  It was written by Frank Boesing (FrankB):
+This library provides tools modify the *on*/*off* pin in the Teensy 4.0 and 4.1.
+ * T4_PowerButton was written by Frank Boesing (FrankB)
  * https://github.com/FrankBoesing/T4_PowerButton.git
 
 ## Arduino Teensy Codec lib ##
 Audiolibrary plugin, plays up to 320 kbps MP3, MP4(AAC), M4A(AAC), AAC-Raw or FLAC in software without external hardware - with only 48MHz.
-
+ * Arduino-Teensy-Codec-lib was written by Frank Boesing (FrankB)
  * Optimized for ARM Thumb2.
  * Play from SD, built-in Flash or optional serial Flash (with audio-shield)
  * Flac 4-24 BIT, (Teensy <= 3.2: Blocksize 128-1024 Bytes)
