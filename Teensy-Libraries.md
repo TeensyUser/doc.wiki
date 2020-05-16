@@ -31,6 +31,4 @@ Warning: This is an early beta version of SdFat Version 2.
 The TeensyTimerTool is a library that provides a generic, easy to use interface to the hardware timers of the PJRC Teensy boards. In addition, it provides up to 20 highly efficient software timers that use the same interface. All timers can be used in periodic and one-shot mode. Currently the library supports the ARM T3.X and T4.0 boards.
  * PJRC forum post about Teensy Timer Tool: https://forum.pjrc.com/threads/59112-TeensyTimerTool
  * Wiki: https://github.com/luni64/TeensyTimerTool/wiki
- * Download: https://github.com/luni64/TeensyTimerTool.git
-
- * https://github.com/luni64/TeensyTimerTool.git
+ * Source: https://github.com/luni64/TeensyTimerTool.git
