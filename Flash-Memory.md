@@ -22,5 +22,6 @@ The Teensy 4.1 has two sets of pads to solder one or two 8 pin QSPI flash memory
 PJRC.COM sells a psram chip for the Teensy 4.1:
 * [8 megabyte psram flash chip](https://www.pjrc.com/store/psram.html)
 * You can solder in 2 sets of psram chips instead of one psram chip and one flash memory chip.
-* If you solder in 1 or 2 psram chips, starting with Teensydunio 1.52 (beta5), the Teensy startup code will initialize the psram.
+* If you solder in 1 or 2 psram chips, starting with Teensydunio 1.52, the Teensy startup code will initialize the psram.
 * Unlike flash memory, psram does not persist when the Teensy is powered off.
+* This [post](https://forum.pjrc.com/threads/60532-Teensy-4-1-Beta-Test?p=239733&viewfull=1#post239733) on pjrc.com shows the pinouts of the flash pads underneath the Teensy 4.1.
