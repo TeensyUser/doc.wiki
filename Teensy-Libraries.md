@@ -12,7 +12,8 @@ Audiolibrary plugin, plays up to 320 kbps MP3, MP4(AAC), M4A(AAC), AAC-Raw or FL
  * Optimized for ARM Thumb2.
  * Play from SD, built-in Flash or optional serial Flash (with audio-shield)
  * Flac 4-24 BIT, (Teensy <= 3.2: Blocksize 128-1024 Bytes)
- * planned: OPUS decoder (new codec, the best so far. Great Specs.) http://opus-codec.org/comparison/ streaming audio
+ * planned: OPUS decoder (new codec, the best so far. Great Specs.) for streaming audio
+ * * http://opus-codec.org/comparison/
  * HINT: -O2 gives much better performance
  * https://github.com/FrankBoesing/Arduino-Teensy-Codec-lib.git
 
