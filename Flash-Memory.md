@@ -21,7 +21,9 @@ In 2020, patches were provided in the thread by Michael Meissner to allow Teensy
 The Teensy 4.1 has two sets of pads to solder one or two 8 pin QSPI flash memory chips directly on the Teensy.  One of the pads is set up for a SOIC 8-pin flash (same flash as used by the audio board).  The other set of pads has a smaller footprint, and is meant for SOC 8-pin psram memory.
 
 PJRC.COM sells a psram chip for the Teensy 4.1:
-* [8 megabyte psram flash chip](https://www.pjrc.com/store/psram.html)
+* [PJRC.com 8 megabyte psram flash chip](https://www.pjrc.com/store/psram.html)
+* [Aliexpress.com 8 megabyte psram flash chip](https://www.aliexpress.com/snapshot/0.html?orderId=8013546769664011)
+* [Electrodragon.com 8 megabyte psram flash chip](https://www.electrodragon.com/product-tag/psram/)
 * You can solder in 2 sets of psram chips instead of one psram chip and one flash memory chip.
 * If you solder in 1 or 2 psram chips, starting with Teensydunio 1.52, the Teensy startup code will initialize the psram.
 * Unlike flash memory, psram does not persist when the Teensy is powered off.
