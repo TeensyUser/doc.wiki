@@ -1,4 +1,5 @@
-# Flash Memory on the Audio Shield and externally
+# Flash Memory and psram memory #
+## Flash Memory ##
 The [Teensy audio shield](https://www.pjrc.com/store/teensy3_audio.html) contains 8 pads that you can solder a SOIC 8-pin flash memory chip to the shield.
 
 You can also use a SOIC-8 pin to through hole pin header to bring out the flash memory, such as the [Sparkfun BOB-13655](https://www.digikey.com/product-detail/en/sparkfun-electronics/BOB-13655/1568-1123-ND/5528943).
@@ -16,7 +17,7 @@ You can use Frank Boesing's Teensy Transfer to inspect, write to, and read from 
 
 In 2020, patches were provided in the thread by Michael Meissner to allow Teensy Transfer to work on the Teensy 4.0 to access flash memory on the audio shield.  Teensy Transfer has not yet been ported to the Teensy 4.1 to access the flash memory that can be directly soldered to the Teensy 4.1.
 
-# Teensy 4.1 QSPI flash and psram pads
+## Teensy 4.1 QSPI flash and psram pads ##
 The Teensy 4.1 has two sets of pads to solder one or two 8 pin QSPI flash memory chips directly on the Teensy.  One of the pads is set up for a SOIC 8-pin flash (same flash as used by the audio board).  The other set of pads has a smaller footprint, and is meant for SOC 8-pin psram memory.
 
 PJRC.COM sells a psram chip for the Teensy 4.1:
