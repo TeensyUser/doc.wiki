@@ -1,6 +1,9 @@
 # Flash Memory and psram memory #
-## Flash Memory ##
-The [Teensy audio shield](https://www.pjrc.com/store/teensy3_audio.html) contains 8 pads that you can solder a SOIC 8-pin flash memory chip to the shield.
+* Flash memory is persistent memory in that it is saved when the power is cut off to the Teensy.
+* psram memory is volatile memory that may not preserve its contents when the power is cut off.
+
+## Flash Memory on the Audio Shield ##
+The [Teensy audio shield](https://www.pjrc.com/store/teensy3_audio.html) contains 8 pads that you can solder a SOIC 8-pin flash memory chip to the shield.  The CS pin to access the flash memory is *6*.
 
 You can also use a SOIC-8 pin to through hole pin header to bring out the flash memory, such as the [Sparkfun BOB-13655](https://www.digikey.com/product-detail/en/sparkfun-electronics/BOB-13655/1568-1123-ND/5528943).
 
@@ -17,14 +20,23 @@ You can use Frank Boesing's Teensy Transfer to inspect, write to, and read from 
 
 In 2020, patches were provided in the thread by Michael Meissner to allow Teensy Transfer to work on the Teensy 4.0 to access flash memory on the audio shield.  Teensy Transfer has not yet been ported to the Teensy 4.1 to access the flash memory that can be directly soldered to the Teensy 4.1.
 
+## Flash memory on the prop shields ##
+Both of the prop shields (with motion detection and without) include an 8 megabyte flash memory module.  Like the audio shield, the CS pin is *6*.
+
 ## Teensy 4.1 QSPI flash and psram pads ##
-The Teensy 4.1 has two sets of pads to solder one or two 8 pin QSPI flash memory chips directly on the Teensy.  One of the pads is set up for a SOIC 8-pin flash (same flash as used by the audio board).  The other set of pads has a smaller footprint, and is meant for SOC 8-pin psram memory.
+The Teensy 4.1 has two sets of pads to solder one or two 8 pin QSPI flash memory chips directly on the Teensy.  * One of the pads is set up for a SOIC 8-pin flash (same flash as used by the audio board).
+* The other set of pads has a smaller footprint, and is meant for SOC 8-pin psram memory.
 
 PJRC.COM sells a psram chip for the Teensy 4.1:
 * [PJRC.com 8 megabyte psram flash chip](https://www.pjrc.com/store/psram.html)
 * [Aliexpress.com 8 megabyte psram flash chip](https://www.aliexpress.com/snapshot/0.html?orderId=8013546769664011)
 * [Electrodragon.com 8 megabyte psram flash chip](https://www.electrodragon.com/product-tag/psram/)
-* You can solder in 2 sets of psram chips instead of one psram chip and one flash memory chip.
+
+Flash/psram combinations:
+* If you only have a single psram chip, it must be soldered to the pads nearest the end of the Teensy (between pins 30 and 32).
+* If you only have a single FLASH chip, it must be soldered to the pads next to the first set of pads (between pins 28 and 30).
+* If you have one psram chip and one FLASH chip, they must be soldered to the pads mentioned above.
+* If you have 2 sets of psram chips, you can solder them to each of the two pads.
 * If you solder in 1 or 2 psram chips, starting with Teensydunio 1.52, the Teensy startup code will initialize the psram.
 * Unlike flash memory, psram does not persist when the Teensy is powered off.
 * This [post](https://forum.pjrc.com/threads/60532-Teensy-4-1-Beta-Test?p=239733&viewfull=1#post239733) on pjrc.com shows the pinouts of the flash pads underneath the Teensy 4.1.
