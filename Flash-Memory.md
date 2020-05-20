@@ -32,7 +32,7 @@ PJRC.COM sells a psram chip for the Teensy 4.1, and there are 2 other known sell
 * [Aliexpress.com 8 megabyte psram flash chip](https://www.aliexpress.com/snapshot/0.html?orderId=8013546769664011)
 * [Electrodragon.com 8 megabyte psram flash chip](https://www.electrodragon.com/product-tag/psram/)
 
-The psram chip is used on some ESP32 boards.  Some European users have de-soldered the psram chip from a donor ESP32 board and moved it to a Teensy 4.1.  This can be useful if you want to use the psram immediately, and can't wait for mail from the USA (PJRC.COM) or china.
+The psram chip is used on some ESP32 boards.  Frank Boesing has mentioned that he de-soldered the psram chip from a donor ESP32 board and moved it to a Teensy 4.1.  This can be useful if you want to use the psram immediately, and can't wait for mail from the USA (PJRC.COM) or china.
 
 At the moment, it does not look like Teensy 4.1 resellers (adafruit.com, sparkfun.com, etc.) are selling the psram chip.
 
