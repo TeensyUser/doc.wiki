@@ -27,10 +27,16 @@ Both of the prop shields (with motion detection and without) include an 8 megaby
 The Teensy 4.1 has two sets of pads to solder one or two 8 pin QSPI flash memory chips directly on the Teensy.  * One of the pads is set up for a SOIC 8-pin flash (same flash as used by the audio board).
 * The other set of pads has a smaller footprint, and is meant for SOC 8-pin psram memory.
 
-PJRC.COM sells a psram chip for the Teensy 4.1:
+PJRC.COM sells a psram chip for the Teensy 4.1, and there are 2 other known sellers of the chip:
 * [PJRC.com 8 megabyte psram flash chip](https://www.pjrc.com/store/psram.html)
 * [Aliexpress.com 8 megabyte psram flash chip](https://www.aliexpress.com/snapshot/0.html?orderId=8013546769664011)
 * [Electrodragon.com 8 megabyte psram flash chip](https://www.electrodragon.com/product-tag/psram/)
+
+The psram chip is used on some ESP32 boards.  Some European users have de-soldered the psram chip from a donor ESP32 board and moved it to a Teensy 4.1.  This can be useful if you want to use the psram immediately, and can't wait for mail from the USA (PJRC.COM) or china.
+
+At the moment, it does not look like Teensy 4.1 resellers (adafruit.com, sparkfun.com, etc.) are selling the psram chip.
+
+[This test from Frank Boesing](https://github.com/PaulStoffregen/teensy41_psram_memtest/blob/master/teensy41_psram_memtest.ino) can be used to test if the psram is properly connected.
 
 Flash/psram combinations:
 * If you only have a single psram chip, it must be soldered to the pads nearest the end of the Teensy (between pins 30 and 32).
