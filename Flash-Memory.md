@@ -34,7 +34,7 @@ PJRC.COM sells a psram chip for the Teensy 4.1, and there are 2 other known sell
 
 The psram chip is used on some ESP32 boards.  Frank Boesing has mentioned that he de-soldered the psram chip from a donor ESP32 board and moved it to a Teensy 4.1.  This can be useful if you want to use the psram immediately, and can't wait for mail from the USA (PJRC.COM) or china.
 
-At the moment, it does not look like Teensy 4.1 resellers (adafruit.com, sparkfun.com, etc.) are selling the psram chip.
+At the moment, none of the Teensy 4.1 resellers (adafruit.com, sparkfun.com, digikey.com, etc.) are selling the psram chip.
 
 [This test from Frank Boesing](https://github.com/PaulStoffregen/teensy41_psram_memtest/blob/master/teensy41_psram_memtest.ino) can be used to test if the psram is properly connected.
 
