@@ -29,7 +29,8 @@ The Teensy 4.1 has two sets of pads to solder one or two 8 pin QSPI flash memory
 
 PJRC.COM sells a psram chip for the Teensy 4.1, and there are 2 other known sellers of the chip:
 * [PJRC.com 8 megabyte psram flash chip](https://www.pjrc.com/store/psram.html)
-* [Aliexpress.com 8 megabyte psram flash chip](https://www.aliexpress.com/item/4000242457828.html?spm=a2g0s.12269583.0.0.73e055ceA37Za4)
+* [Aliexpress.com 8 megabyte psram flash chip, English version](https://www.aliexpress.com/item/4000242457828.html?spm=a2g0s.12269583.0.0.73e055ceA37Za4)
+* [Aliexpress.com 8 megabyte psram flash chip, German version](https://de.aliexpress.com/item/4000218445956.html?spm=a2g0s.9042311.0.0.27424c4d3xopP4)
 * [Electrodragon.com 8 megabyte psram flash chip](https://www.electrodragon.com/product-tag/psram/)
 
 The psram chip is used on some ESP32 boards.  Frank Boesing has mentioned that he de-soldered the psram chip from a donor ESP32 board and moved it to a Teensy 4.1.  This can be useful if you want to use the psram immediately, and can't wait for mail from the USA (PJRC.COM) or china.
