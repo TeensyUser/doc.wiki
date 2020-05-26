@@ -24,7 +24,8 @@ In 2020, patches were provided in the thread by Michael Meissner to allow Teensy
 Both of the prop shields (with motion detection and without) include an 8 megabyte flash memory module.  Like the audio shield, the CS pin is *6*.
 
 ## Teensy 4.1 QSPI flash and psram pads ##
-The Teensy 4.1 has two sets of pads to solder one or two 8 pin QSPI flash memory chips directly on the Teensy.  * One of the pads is set up for a SOIC 8-pin flash (same flash as used by the audio board).
+The Teensy 4.1 has two sets of pads to solder one or two 8 pin QSPI flash memory chips directly on the Teensy.
+* One of the pads is set up for a SOIC 8-pin flash (same flash as used by the audio board).
 * The other set of pads has a smaller footprint, and is meant for SOC 8-pin psram memory.
 
 PJRC.COM sells a psram chip for the Teensy 4.1, and there are 2 other known sellers of the chip:
