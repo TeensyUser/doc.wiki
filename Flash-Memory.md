@@ -47,3 +47,9 @@ Flash/psram combinations:
 * If you solder in 1 or 2 psram chips, starting with Teensydunio 1.52, the Teensy startup code will initialize the psram.
 * Unlike flash memory, psram does not persist when the Teensy is powered off.
 * This [post](https://forum.pjrc.com/threads/60532-Teensy-4-1-Beta-Test?p=239733&viewfull=1#post239733) on pjrc.com shows the pinouts of the flash pads underneath the Teensy 4.1.
+
+There is no compile time test for whether psram memory is installed or not.  Starting with Teensydunio 1.52, when the sketch starts up, the start up code indicates the number of megabytes of psram is available into the **external_psram_size** variable.  You should use the following declaration to check this variable:
+
+`extern "C" uint8_t external_psram_size __attribute__((weak));`
+
+On the Teensy 4.1, you can declare static or global variables to be **EXTMEM**, and the linker will allocate these variables in the space that the flash memory will be loaded into.  These variables cannot be initialized.
