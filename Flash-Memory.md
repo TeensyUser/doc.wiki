@@ -55,7 +55,7 @@ There is no compile time test for whether psram memory is installed or not.  Sta
 
 You would test it with:
 
-`    if (&external_psram_size && external_psram_size) { ... }`
+`    if (&external_psram_size && external_psram_size > 0) { ... }`
 
 If you aren't running on of the beta versions of Teensy 1.52, you can eliminate the **weak** attribute and the test to make sure the address is not NULL.
 
