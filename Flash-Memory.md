@@ -50,6 +50,22 @@ Flash/psram combinations:
 
 There is no compile time test for whether psram memory is installed or not.  Starting with Teensydunio 1.52, when the sketch starts up, the start up code indicates the number of megabytes of psram is available into the **external_psram_size** variable.  You should use the following declaration to check this variable:
 
-`extern "C" uint8_t external_psram_size __attribute__((weak));`
+`extern "C" uint8_t external_psram_size __attribute__((weak));
+
+// ...
+
+void setup (void)
+{
+  // ...
+#if (TEENSYDUINO > 151) && defined(ARDUINO_TEENSY41)
+  if (&external_psram_size && external_psram_size)
+    {
+      // ...
+    }
+#endif
+  // ..
+}`
+
+If you aren't running on of the beta versions of Teensy 1.52, you can eliminate the **weak** attribute and the test to make sure the address is not NULL.
 
 On the Teensy 4.1, you can declare static or global variables to be **EXTMEM**, and the linker will allocate these variables in the space that the flash memory will be loaded into.  These variables cannot be initialized.
