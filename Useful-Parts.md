@@ -6,3 +6,4 @@
 - [[Pin Headers]]
 - [[Prototype Boards]]
 - [[USB Host Cables]]
+- [[Soldering]]
