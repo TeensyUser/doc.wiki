@@ -56,12 +56,10 @@ Here the example from above with attached callback instead of overriden yield
 ```c++
 #include "EventResponder.h"
 
-
-
- void myCallback() //will be called from yield
- {
-   digitalToggleFast(0);
- }
+void myCallback() //will be called from yield
+{
+  digitalToggleFast(0);
+}
 
 void setup()
 {
