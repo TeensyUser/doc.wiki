@@ -1,15 +1,15 @@
 ## Why
 Sometimes your have code that needs to be called by the
 user as often as possible. Prominent examples are AccelStepper
-where you are required to call `run()` at high speed. Using the debounce library, you need to call `update()` or the PID library which requires a frequent call to `Compute()`.
+where you are required to call `run()` at high speed. Using the debounce library, you need to call `update()`. The PID library requires a frequent call to `Compute()` and so on. 
 
 Usually, the user of these libraries just calls these functions in loop which works fine for simple code. As soon as there is longer running code or some delays in loop the call rate of these functions can get unacceptably low and the libraries don't work as expected.
 
 ## Yield
-Teensyduino provides a `yield()` function which is called before each call to `loop()`. `delay()` and probably other long running core functions also call loop while they spin.
+Teensyduino provides a `yield()` function which is called before each call to `loop()`, during `delay()` and probably a lot of other long running core functions while they spin.
 
 ### Overriding Yield
-`Yield` is defined as *weak* function and can be overridden. Here an example how to do this.
+`Yield` is defined as *weak* function and can be overridden by user code. Here an example how to do this.
 
 ```c++
  void yield() // override the built in yield function
@@ -29,7 +29,8 @@ void loop()
   delay(250);
 }
 ```
-On a T4 this code generates the following pattern on pin 0 which shows that the overridden yield is called about 3 million times per second. The delay in loop does not influence this calles at all. 
+On a T4 this code generates the following pattern on pin 0 which shows that the overridden yield is called about 3 million times per second. The delay in loop does not influence this call frequency at all. 
+
 ![image](https://user-images.githubusercontent.com/12611497/85950371-9e2b7780-b95c-11ea-8492-9a4d0846456f.png)
 
 While this works nicely it overrides all the standard stuff which usually is done in the stock yield. In particular it handles the EnventResponders and the SerialEvent logic. As long as you don't need SerialEvents or the EventResponder you are fine with the simple approach shown above. 
