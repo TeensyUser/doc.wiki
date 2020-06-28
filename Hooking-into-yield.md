@@ -19,7 +19,7 @@ Teensyduino provides a `yield()` function which is called before each call to `l
 
 void setup()
 {
-  pinMomde(0,OUTPUT);
+  pinMode(0,OUTPUT);
   pinMode(LED_BUILTIN, OUTPUT);
 }
 
