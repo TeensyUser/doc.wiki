@@ -116,6 +116,7 @@
     <li>[[Chip Temperature]]</li>
     <li>[[C-Gibberish]]
     <li>[[GCC]]</li>
+    <li>[[Hooking into Yield]]
     <li>[[Using the cycle counter]]</li>
     <li>[[Using the STL]]</li>
   </ul>
