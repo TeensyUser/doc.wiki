@@ -16,4 +16,4 @@ These boards allow you to access the bottom solder pads on the Teensy 4.0.
 - Blackketter Teensy 4.0 boards:
 - - [PJRC thread about the Blackketter board](https://forum.pjrc.com/threads/57672-Another-Teensy-4-0-Breakout-Board)
 - - [Blackketter breakout board information](https://github.com/blackketter/teensy4_header_breakout)
-- - [OSH park PCB for Blackketter board](https://oshpark.com/shared_projects/9TplvPXu)
+- - [OSH park PCB for Blackketter board](https://oshpark.com/shared_projects/tZbsjC0v)
