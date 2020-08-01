@@ -12,6 +12,8 @@
 
 * Influence of Pin Setting on System Function and Performance: [NXP Application Note AN5078](https://www.nxp.com/docs/en/application-note/AN5078.pdf)
 
+* [ALT mux](https://forum.pjrc.com/printthread.php?t=51727&pp=25&page=1)
+
 * The Teensy 4.0 pinout card from PJRC.COM did not list pin 0 is also **SPI CS1**, and pin 1 is also **SPI MISO1**.
 
 * The Teensy 4.0/4.1 pinout card from PJRC.COM and the Audio Shield page use different conventions for **IN/OUT**.  On the Teensy pinout card, pin 7 is listed as **OUT1A** (meaning pin 7 is used to transmit data *to* the audio shield, i.e. play sounds). Pin 8 is listed as **IN1** (meaning pin 8 is used to get data *from* the audio shield, i.e. read the microphone).  The Audio shield documentation uses **IN** to mean the pin that is used to get input (i.e. sounds to play) and **OUT** to mean the pin that is used to send microphone output to the Teensy.
