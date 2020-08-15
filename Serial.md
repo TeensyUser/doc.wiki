@@ -220,8 +220,8 @@ void loop()
     while (Serial.available() > 0)
     {
         uint8_t c = Serial.read();
-        Serial.write(c);                            // echo
-        SerialUSB1.printf("Received byte %u\n", c); // debug messages on SerialUSB1
+        Serial.write(c);                              // echo
+        SerialUSB1.printf("Received byte %u\n", c);   // debug messages on SerialUSB1
 
         switch (c)
         {
@@ -232,7 +232,7 @@ void loop()
 
             case '-':
                 digitalWriteFast(LED_BUILTIN, LOW);
-                SerialUSB2.println("LED switched off"); // log on SerialUSB1
+                SerialUSB2.println("LED switched off"); // log on SerialUSB2
                 break;
 
             case '\r': // ignore carriage return and linefeed
