@@ -219,7 +219,7 @@ void loop()
 {
     while (Serial.available() > 0)
     {
-        byte c = Serial.read();
+        uint8_t c = Serial.read();
         Serial.write(c);                            // echo
         SerialUSB1.printf("Received byte %u\n", c); // debug messages on SerialUSB1
 
@@ -235,8 +235,8 @@ void loop()
                 SerialUSB2.println("LED switched off"); // log on SerialUSB1
                 break;
 
-            case 10: // ignore carriage return and linefeed
-            case 13:
+            case '\r': // ignore carriage return and linefeed
+            case '\n':
                 break;
 
             default:
