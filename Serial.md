@@ -247,8 +247,7 @@ void loop()
 }
 ```
 
-And here the generated output for the input`+`, `-` and `x` using three instances of  TyCommander. TyCommander nicely identifies the additional ports by the red numbers in the Teensy logo.
-
+And here the generated output for the input`+`, `-` and `x` using three instances of  TyCommander. TyCommander nicely identifies the additional ports by the red numbers in the Teensy logo. The left window shows Serial, the middle window shows SerialUSB1 and the right one SerialUSB2.
 
 ![image](assets/serial/multiSerialOutput.jpg).
 
