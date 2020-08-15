@@ -11,7 +11,6 @@
     * [Windows, C#](#windows,-c#)
     * [LINUX](#linux)
 * [Multiple Serial](#Multiple-Serial)
-* [Misc notes on ARM Teensy USB Serial when it is compiled in:](#misc-notes-on-arm-teensy-usb-serial-when-it-is-compiled-in:)
 
 <!-- vscode-markdown-toc-config
 	numbering=false
@@ -248,7 +247,7 @@ void loop()
 }
 ```
 
-Here the generated output for the input`+`, `-` and `x` using three instances of  TyCommander. TyCommander nicely identifies the additional ports by the red numbers in the Teensy logo.
+And here the generated output for the input`+`, `-` and `x` using three instances of  TyCommander. TyCommander nicely identifies the additional ports by the red numbers in the Teensy logo.
 
 
 ![image](assets/serial/multiSerialOutput.jpg).
