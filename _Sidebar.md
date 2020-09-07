@@ -115,6 +115,7 @@
     <li>[[Custom Serial Number]]</li>
     <li>[[Chip Temperature]]</li>
     <li>[[C-Gibberish]]
+    <li>[[Fun with modern Cpp]]
     <li>[[GCC]]</li>
     <li>[[Hooking into Yield]]
     <li>[[Using the cycle counter]]</li>
