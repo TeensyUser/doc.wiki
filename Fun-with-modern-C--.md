@@ -1,8 +1,8 @@
 Here a few things from the more modern corners of c++ which can be useful in embedded applications.
 
-- [[Initializing arrays of class objects]]
-- [[Using initializer lists]]
-- [[Pimp void(*)() callbacks]]
+- [Initializing arrays of class objects](#Initializing-arrays-of-class-objects)
+- [Using initializer lists](#Using-initializer-lists)
+- [Pimp my void(*)() callbacks](#Pimp-my-callbacks)
 
 ## Initializing arrays of class objects
 
@@ -74,7 +74,7 @@ void setup(){
 }
 ```
 
-## Pimp my void(*)() callbacks
+## Pimp my callbacks
 In the Arduino ecosystem callbacks are often required to be of type `void(*)()`. I.e., simple pointers to void functions. If, for example, you want to attach callbacks to pin interrupts you'd do something like:
 
 ```c++
@@ -139,4 +139,5 @@ void relay1(void){
 attachInterrupt(0,relay0, FALLING);
 attachInterrupt(1,relay1, FALLING);
 ```
+... To be continued...
 
