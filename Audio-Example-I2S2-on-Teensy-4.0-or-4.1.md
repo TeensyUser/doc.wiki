@@ -34,7 +34,7 @@ Some external I2S devices include:
   Other I2S2 pins not used by the Max98357A device:
 
   MCLK		Pin 33
-  VOUT		Pin 6
+  DOUT		Pin 6
 
   Gain setting:
 
