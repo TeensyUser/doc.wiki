@@ -33,7 +33,7 @@ Code:
   Other I2S2 pins not used by the Max98357A device:
 
   MCLK		Pin 23		Pin 11
-  VOUT		Pin 8		Pin 13
+  DOUT		Pin 8		Pin 13
 
   Gain setting:
 
