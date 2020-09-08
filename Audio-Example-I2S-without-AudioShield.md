@@ -10,7 +10,7 @@ Some external I2S devices include:
 
 Code:
 
-```
+```c++
 /*
   Demo of the audio sweep function.
   The user specifies the amplitude,
