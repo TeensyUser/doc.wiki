@@ -41,6 +41,8 @@
 - - You power the I2C bus with 5 volts (*VIN*); and
 - - You have a Teensy that is tolerant of 5 volts on the digital pins (Teensy 3.1, 3.2, or 3.5).  Note, the Teensy LC, 3.0, 3.6, 4.0, and 4.1 **ARE NOT** tolerant of 5 volts, and you can damage your Teensy if you attach a 5 volt I2C device.
 
+- According to [Paul Stoffregen](https://forum.pjrc.com/threads/57287-Teensy-4-0-i2c-pull-up-resistors?p=252100&viewfull=1#post252100) Internal i2c pull-up resistors are enabled for the Teensy 4.0/4.1.  These resistors should be strong enough for the basic I2C, but you may need external pull-resistors for faster speeds.  You still need pull-up resistors for the Teensy LC, 3.1, 3.2, 3.5, or 3.6.
+
 - A lower resistance will charge/discharge the cable's capacitance faster, which results in steeper edges. With the wider pulses of lower frequencies a less steep edge won't influence the pulse's shape as much.
 Therefore the I2C specification gives maximum values for the pull-up resistors as a function of bus capacitance for three speed classes: 
  ![The minimum values are defined in function of the bus voltage, and should limit the current through the drivers.](https://user-images.githubusercontent.com/2457514/77649626-734f1300-6f6a-11ea-8f27-ca5e7f6b9edb.png)
