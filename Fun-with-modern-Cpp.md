@@ -100,13 +100,35 @@ void loop(){
 
 ### Passing constant information to callbacks
 
-While the code shown above works, it might get tedious if we need to attach a lot of interrupts. We can improve it by defining only one callback and passing information about the pin to the callback instead. However, since such a  callback requires a parameter it is not compatible to the `void(*f)()` functions required by `attachInterrupt` anymore. Thus, it can not be attached to the pin interrupt directly.
-
-However, we can use anonymous functions, aka lambda expressions to achieve our goal.
+While the code shown above works, it might get tedious if we need to attach a lot of interrupts. Would be good to have one callback which would get information about the pin passed in. However, since such a  callback requires a the pin as a parameter it is not compatible to the `void(*)()` functions required by `attachInterrupt`. Thus, it can not be attached to the pin interrupt directly. We can of course work around this by defining some relay functions:
 
 ```c++
-#include "Arduino.h"
+void myCallback(int pin) {
+    Serial.printf("pin %d\n", pin);
+}
 
+void relay0(){
+    myCallback(0);
+}
+
+void relay1(){
+    myCallback(1);
+}
+
+void setup(){
+    pinMode(0, INPUT_PULLUP);
+    pinMode(1, INPUT_PULLUP);
+
+    attachInterrupt(0, relay0, FALLING);
+    attachInterrupt(1, relay1, FALLING);
+}
+
+void loop(){
+}
+```
+Hm, not really better than the first one. But, we can improve this pattern a lot by letting the compiler do all the work by using anonymous functions aka lambda expressions:
+
+```c++
 void myCallback(int pin) {
     Serial.print("pin");
     Serial.println(pin);
@@ -123,21 +145,42 @@ void setup(){
 void loop(){
 }
 ```
- Basically, this tells the compiler to generate code equivalent to this:
+
+Basically, the lambda expression `[]{myCallback(0);}` tells the compiler to
+- generate an anonymous function which takes no arguments
+- use the expression between the braces as function body and
+- return a pointer to this function.
+
+Which is exactly what we did manually with our relay functions.
+
+Here another example, showing how to blink an LED with an IntervalTimer using a lambda expression.
 
 ```c++
-//...
-void relay0(void){
-    myCallback(0);
+IntervalTimer t1;
+
+void setup(){
+    pinMode(LED_BUILTIN, OUTPUT);
+    t1.begin([] { digitalToggleFast(LED_BUILTIN); }, 250'000);
 }
 
-void relay1(void){
-    myCallback(1);
+void loop(){
 }
-//...
-
-attachInterrupt(0,relay0, FALLING);
-attachInterrupt(1,relay1, FALLING);
 ```
+In case you don't need to change or stop the timer later you can even dispose of the global reference to it by using:
+
+```c++
+void setup()
+{
+    pinMode(LED_BUILTIN, OUTPUT);
+    (new IntervalTimer())->begin([] { digitalToggleFast(LED_BUILTIN); }, 250'000);
+}
+
+void loop(){
+}
+```
+Which will construct the timer on the heap where it happily blinks the LED in the background forever.
+
+
+
 ... To be continued...
 
