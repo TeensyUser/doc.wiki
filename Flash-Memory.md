@@ -34,6 +34,7 @@ PJRC.COM sells a psram chip for the Teensy 4.1, and there are 3 other known sell
 * [Aliexpress.com 8 megabyte psram chip, German version](https://de.aliexpress.com/item/4000218445956.html?spm=a2g0s.9042311.0.0.27424c4d3xopP4)
 * [Electrodragon.com 8 megabyte psram chip](https://www.electrodragon.com/product-tag/psram/)
 * [ExpTech 8 megabyte psram chip (Germany)](https://www.exp-tech.de/plattformen/teensy/9947/psram-chip-for-teensy-4.1)
+* [Lyontek Inc. LY68L6400SLIT](https://lcsc.com/product-detail/RAM_Lyontek-Inc-LY68L6400SLIT_C261881.html) -- should work, but not confirmed.
 
 The psram chip is used on some ESP32 boards.  Frank Boesing has mentioned that he de-soldered the psram chip from a donor ESP32 board and moved it to a Teensy 4.1.  This can be useful if you want to use the psram immediately, and can't wait for mail from the USA (pjrc.com) or China (aliexpress.com or electrodragon.com).
 
