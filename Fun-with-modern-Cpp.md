@@ -3,7 +3,7 @@
 - [**Initializer Lists**](#initializer-lists)
   - [Initializing arrays of class objects](#initializing-arrays-of-class-objects)
   - [Using initializer lists](#using-initializer-lists)
-- [Callbacks](#callbacks)
+- [**Callbacks**](#callbacks)
   - [Tricks for legacy callbacks](#tricks-for-legacy-callbacks)
   - [Using modern callback concepts](#using-modern-callback-concepts)
 
@@ -197,7 +197,9 @@ Which will construct the timer on the heap where it happily blinks the LED in th
 
 ### A simple timer class as callback provider
 
-We will use the following simple software timer as an example of a class providing a callback mechanism. Here the class declaration (the complete sketch can be found [here](https://github.com/TeensyUser/doc/tree/master/examples/Better-Callbacks)):
+We will use the following simple software timer as an example of a class providing modern callback mechanism. Here the class declaration (the complete sketch can be found [here](https://github.com/TeensyUser/doc/tree/master/examples/Better-Callbacks)). 
+Let's start with the usual void(*)() type callback
+
 ```c++
 using callback_t = void (*)(void);   // c++ way to define a function pointer (since c++11)
 //typedef void (*callback_t)(void);  // traditional C typedef way works as well
@@ -226,20 +228,18 @@ void SimpleTimer::begin(unsigned _period, callback_t _callback)
 
 void SimpleTimer::tick()
 {
-    if (timer >= period)
-    {
+    if (timer >= period){
         timer -= period;
         callback();
     }
 }
 ```
-How does it work?
+**How does it work?**
 - The ```begin``` function takes and stores the timer period and the callback function and resets the elapsedMicros based timer variable.
-
 - The `tick()` function does the actual timing. You should call it as often as possible. It simply checks if the elapsed time is larger than the timer period and, in this case, invokes the callback function and resets the timer variable.
 
 
-You use the timer class as shown below. Here we define the callback function ```onTimer()``` and attach it to the timer which will call it every 100ms.
+You use the timer class as shown in the example below where we define the callback function `onTimer()` and attach it to the timer which will call it every 100ms.
 
 ```c++
 SimpleTimer timer;
