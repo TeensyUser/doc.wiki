@@ -198,6 +198,7 @@ Which will construct the timer on the heap where it happily blinks the LED in th
 ### A simple timer class as callback provider
 
 We will use the following simple software timer as an example of a class providing modern callback mechanism. Here the class declaration (the complete sketch can be found [here](https://github.com/TeensyUser/doc/tree/master/examples/Better-Callbacks)). 
+
 Let's start with the usual void(*)() type callback
 
 ```c++
@@ -215,10 +216,9 @@ class SimpleTimer
     elapsedMicros timer;
     callback_t callback;
 };
-```
 
-...and here the corresponding definitions:
-```c++
+//-------------------------
+
 void SimpleTimer::begin(unsigned _period, callback_t _callback)
 {
     period = _period;
@@ -239,7 +239,7 @@ void SimpleTimer::tick()
 - The `tick()` function does the actual timing. You should call it as often as possible. It simply checks if the elapsed time is larger than the timer period and, in this case, invokes the callback function and resets the timer variable.
 
 
-You use the timer class as shown in the example below where we define the callback function `onTimer()` and attach it to the timer which will call it every 100ms.
+You can use the timer class as shown in the example below where we define the callback function `onTimer()` and attach it to the timer which will call it every 100ms.
 
 ```c++
 SimpleTimer timer;
@@ -271,7 +271,7 @@ Called at 900 ms
 
 ### <a name='AFrequencyGeneratorusingtheSimpleTimerClass'></a>A Frequency Generator using the SimpleTimer Class
 
-Now, let's use our `SimpleTimer` class to implement a frequency generator. The fact that we use a SimpleTimer to generate the frequency can be considered an implementation detail. Thus, we would like to hide the `SimpleTimer` away from the user and encapsulate it in the frequency generator class instead. To achive this we define a member function `onTimer()` which simply toggles the output pin and try to attach this function as callback to the encapsulated `SimpleTimer`.
+Now, let's use our `SimpleTimer` class to implement a frequency generator class. The fact that we use a SimpleTimer to generate the frequency can be considered an implementation detail. Thus, we would like to hide the `SimpleTimer` away from the user and encapsulate it in the frequency generator class instead. To achive this we define a member function `onTimer()` which simply toggles the output pin and try to attach this function as callback to the encapsulated `SimpleTimer`.
 
 Here the declaration:
 ```c++
@@ -322,96 +322,24 @@ FrequencyGenerator.cpp:12:32: error: invalid use of non-static member function
 The root cause for this compiler error is, that all non static member functions carry an implicit and invisible, compiler generated parameter. This parameter is needed to identify the actual object the member function belongs to. Therefore, the real signature of the `onTimer()` function doesn't fit to the required type, i.e., void(*)(). We could of course fix this by making `onTimer()` static. But, this would make it impossible to use more than one `FrequencyGenerator` at the same time, since all objects would share the same static `onTimer()` callback.
 
 
-### Using std::function instead of function pointers
+### Using std::function instead of plain function pointers
 
-Opposed to a traditional function pointer, a std::function typed variable accepts pretty much any object which can be called. (If you are interested in more details there is a nice writeup on stackoverflow [Should I use std::function or a function pointer in C++?](https://stackoverflow.com/q/25848690/1842762))
+Opposed to a traditional function pointer, a std::function typed variable can hold pretty much any object which can be called using  paranthesis semantics. (If you are interested in more details there is a nice writeup on stackoverflow [Should I use std::function or a function pointer in C++?](https://stackoverflow.com/q/25848690/1842762))
 
-
-Before implementing this scheme for the frequency generator class, we'll have a look at some
-examples demonstrating what we can do with our new toy.
-
-### <a name='Functors-AddContexttoCallbacks'></a>Functors -  Add Context to Callbacks
-
-Functors are normal c++ classes with an overridden function call operator. Here a very simple example (the complete code can be downloaded [here](https://github.com/TeensyUser/doc/tree/master/examples/Better-Callbacks/03_Functors)):
-```c++
-class PulseGenerator
-{
- public:
-    PulseGenerator(unsigned _pin, unsigned _pulseLength)
-        : pin(_pin), pulseLength(_pulseLength)
-    {
-        pinMode(pin, OUTPUT);
-    }
-
-    void operator()()
-    {
-        digitalWriteFast(pin, HIGH);
-        delayMicroseconds(pulseLength);
-        digitalWriteFast(pin, LOW);
-    }
-
- protected:
-    unsigned pin, pulseLength;
-};
-```
-
-The PulseGenerator constructor just stores the passed in pin number and pulse length. The actual pulse generation is done in the overloaded operator(). Since `std::function<>` variables accept functors we can, without any change in the SimpleTimer class, use a PulseGenerator object as callback. Whenever the timer invokes its callback the overloaded operator() of the pulse generator will called.
-
-
-```c++
-SimpleTimer timer;
-
-void setup()
-{
-    timer.begin(10'000, PulseGenerator(0,2000)); // use a functor as callback and call it every 10ms
-}
-
-void loop()
-{
-    timer.tick();
-}
-```
-
-As expected, this sketch produces a train of 2ms pulses with 10ms period.
-
-
-![image](https://user-images.githubusercontent.com/12611497/76687973-fe561200-6628-11ea-9333-295507bf4e4b.png)
-
-That's nice, but we can do even better.
-
-TBD
-
-### <a name='LambdaExpressionsandEncapsulation'></a>Lambda Expressions and Encapsulation
-TBD
-
-## <a name='AsimpleFunctionGeneratorClass'></a>A simple FunctionGenerator Class
-
-WIP WIP WIP
-
-So, let's improve our timer example by using a std::function<>. Actually, all we have to do is to exchange the type of the callback_t alias at the top of SimpleTimer.h from a function pointer to a `std::function<>`:
-
+So, let's improve our timer example by using a std::function<>. Actually, all we have to do is to change the callback_t type alias. Instead of defining it as a void(*)() function pointer we redefine it to a std::function<void()> type.
 
 ```c++
 ...
 #include <functional>
 
-using callback_t = std::function<void(void)>; // define a "void foo(void)" typed std::function
-//using callback_t = void (*)(void);          // function pointer
+using callback_t = std::function<void(void)>; // define the callback type as std::function<void()>
+//using callback_t = void (*)(void);          // plain function pointer
 
 class SimpleTimer
 {
  public:
  ...
 ```
-
-
-![image](https://user-images.githubusercontent.com/12611497/76678531-169e4080-65d9-11ea-970e-a7e63e53e3d2.png)
-
-
-
-
-
-
 
 ... To be continued...
 
