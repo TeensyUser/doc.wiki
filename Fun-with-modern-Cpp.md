@@ -1,9 +1,13 @@
-Here a few things from the more modern corners of c++ which can be useful in embedded applications.
+<a name="start"></a> Here a few things from the more modern corners of c++ which can be useful in embedded applications.
 
-- [Initializing arrays of class objects](#Initializing-arrays-of-class-objects)
-- [Using initializer lists](#Using-initializer-lists)
-- [Pimp my void(*)() callbacks](#Pimp-my-callbacks)
+- [**Initializer Lists**](#initializer-lists)
+  - [Initializing arrays of class objects](#initializing-arrays-of-class-objects)
+  - [Using initializer lists](#using-initializer-lists)
+- [Callbacks](#callbacks)
+  - [Tricks for legacy callbacks](#tricks-for-legacy-callbacks)
+  - [Using modern callback concepts](#using-modern-callback-concepts)
 
+# Initializer Lists
 ## Initializing arrays of class objects
 
 If you have a class with a default constructor (parameter less constructor) you can easily declare arrays of objects of this class. Here an example showing how to do this with Servos
@@ -41,6 +45,7 @@ void loop()
 }
 
 ```
+[Back](#start)
 
 ## Using initializer lists
 
@@ -74,7 +79,10 @@ void setup(){
 }
 ```
 
-## Pimp my callbacks
+[Back](#start)
+
+# Callbacks
+## Tricks for legacy callbacks
 In the Arduino ecosystem callbacks are often required to be of type `void(*)()`. I.e., simple pointers to void functions. If, for example, you want to attach callbacks to pin interrupts you'd do something like:
 
 ```c++
@@ -97,6 +105,7 @@ void setup(){
 void loop(){
 }
 ```
+[Back](#start)
 
 ### Passing constant information to callbacks
 
@@ -153,6 +162,8 @@ Basically, the lambda expression `[]{myCallback(0);}` tells the compiler to
 
 Which is exactly what we did manually with our relay functions.
 
+[Back](#start)
+
 Here another example, showing how to blink an LED with an IntervalTimer using a lambda expression.
 
 ```c++
@@ -180,9 +191,9 @@ void loop(){
 ```
 Which will construct the timer on the heap where it happily blinks the LED in the background forever.
 
+[Back](#start)
 
-
-## Using std::function for callbacks
+## Using modern callback concepts
 
 ### A simple timer class as callback provider
 
@@ -255,6 +266,8 @@ Called at 800 ms
 Called at 900 ms
 ...
 ```
+
+[Back](#start)
 
 ### <a name='AFrequencyGeneratorusingtheSimpleTimerClass'></a>A Frequency Generator using the SimpleTimer Class
 
