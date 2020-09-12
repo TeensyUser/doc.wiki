@@ -44,7 +44,7 @@
   <ul>
      <li> [[ILI9341]]</li>
      <li> [[SSD1306 OLEDs|OLED]]</li>
-     <li> [[HD44780 Compatibles]]
+     <li> [[HD44780 Compatibles]]</li>
   </ul>
 </details>
 
@@ -63,16 +63,16 @@
 <details>
   <summary>Libraries</summary>
   <ul>
-     <li> <a href="https://www.pjrc.com/teensy/td_libs.html">PJRC library documentation</a>
-     <li> <a href="ftp://sourceware.org/pub/newlib/libc.pdf">libc: C Library</a>
-     <li> <a href="ftp://sourceware.org/pub/newlib/libm.pdf">libm: Math library</a>
-     <li> [[Peripherals]]
-     <li> [[Moving Motors]]
-     <li> [[Rotary Encoders]]
-     <li> [[Audio / MIDI]]
-     <li> [[USB Connectivity]]
-     <li> [[Touch Sensing]]
-     <li> [[Teensy Libraries]]
+     <li> <a href="https://www.pjrc.com/teensy/td_libs.html">PJRC library documentation</a></li>
+     <li> <a href="ftp://sourceware.org/pub/newlib/libc.pdf">libc: C Library</a></li>
+     <li> <a href="ftp://sourceware.org/pub/newlib/libm.pdf">libm: Math library</a></li>
+     <li> [[Peripherals]]</li>
+     <li> [[Moving Motors]]</li>
+     <li> [[Rotary Encoders]]</li>
+     <li> [[Audio / MIDI]]</li>
+     <li> [[USB Connectivity]]</li>
+     <li> [[Touch Sensing]]</li>
+     <li> [[Teensy Libraries]]</li>
   </ul>
 </details>
 
