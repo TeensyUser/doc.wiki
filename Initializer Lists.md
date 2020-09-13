@@ -35,7 +35,7 @@ void loop()
 }
 
 ```
-[Back](intializer-lists) | [Fun with modern c++](fun-with-modern-cpp)
+[Back](initializer-lists) | [Fun with modern c++](fun-with-modern-cpp)
 
 ## Using initializer lists
 
