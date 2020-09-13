@@ -7,3 +7,4 @@
   - [Tricks for legacy callbacks](callbacks#tricks-for-legacy-callbacks)
   - [Using modern callback concepts](callbacks#using-modern-callback-concepts)
 
+-----
