@@ -1,3 +1,9 @@
+- [**Tricks for legacy callbacks**](#tricks-for-legacy-callbacks)
+  - [Passing constant information to callbacks](#passing-constant-information-to-callbacks)
+- [**Using modern callback concepts**](#using-modern-callback-concepts)
+  - [A simple timer class as callback provider](#a-simple-timer-class-as-callback-provider)
+  - [Encapsulating the SimpleTimer](#encapsulating-the-simpletimer) 
+
 ## Tricks for legacy callbacks
 In the Arduino ecosystem callbacks are often required to be of type `void(*)()`. I.e., simple pointers to void functions. If, for example, you want to attach callbacks to pin interrupts you'd do something like:
 
@@ -51,8 +57,7 @@ void setup(){
 void loop(){
 }
 ```
-Hm, not really better than the first one. But, we can improve this pattern a lot by letting the compiler do all the work by using anonymous functions aka lambda expressions:
-
+Hm, not really better than the first one. But, we can improve by using anonymous functions (aka lambda expressions) and let the compiler do all the work for us:
 ```c++
 void myCallback(int pin) {
     Serial.print("pin");
@@ -93,7 +98,7 @@ void setup(){
 void loop(){
 }
 ```
-In case you don't need to change or stop the timer later you can even dispose of the global reference to it by using:
+In case you don't need to change or stop the timer later you can even dispose of the global reference and say:
 
 ```c++
 void setup()
@@ -113,9 +118,9 @@ Which will construct the timer on the heap where it happily blinks the LED in th
 
 ### A simple timer class as callback provider
 
-We will use the following simple software timer as an example of a class providing modern callback mechanism. Here the class declaration (the complete sketch can be found [here](https://github.com/TeensyUser/doc/tree/master/examples/Better-Callbacks)). 
+We will use the following simple software timer as an example of how to develop a class providing a modern callback mechanism. Here the class declaration (the complete sketch can be found [here](https://github.com/TeensyUser/doc/tree/master/examples/Better-Callbacks)). 
 
-Let's start with the usual void(*)() type callback
+Let's start with the usual `void(*)()` type callback
 
 ```c++
 using callback_t = void (*)(void);   // c++ way to define a function pointer (since c++11)
@@ -132,9 +137,9 @@ class SimpleTimer
     elapsedMicros timer;
     callback_t callback;
 };
-
-//-------------------------
-
+```
+and here the definition:
+```c++
 void SimpleTimer::begin(unsigned _period, callback_t _callback)
 {
     period = _period;
@@ -151,9 +156,8 @@ void SimpleTimer::tick()
 }
 ```
 **How does it work?**
-- The ```begin``` function takes and stores the timer period and the callback function and resets the elapsedMicros based timer variable.
+- The ```begin``` function takes and stores the timer period and the callback function and resets the `elapsedMicros` based timer variable.
 - The `tick()` function does the actual timing. You should call it as often as possible. It simply checks if the elapsed time is larger than the timer period and, in this case, invokes the callback function and resets the timer variable.
-
 
 You can use the timer class as shown in the example below where we define the callback function `onTimer()` and attach it to the timer which will call it every 100ms.
 
@@ -168,8 +172,7 @@ void loop(){
     timer.tick();                   // update as often as possible
 }
 
-void onTimer()                      // callback Function
-{
+void onTimer(){                     // callback Function
     Serial.printf("Called at %d ms\n", millis());
 }
 ```
@@ -178,14 +181,12 @@ Which will print out:
 Called at 500 ms
 Called at 600 ms
 Called at 700 ms
-Called at 800 ms
-Called at 900 ms
 ...
 ```
 
 [Back](#start)
 
-### <a name='AFrequencyGeneratorusingtheSimpleTimerClass'></a>A Frequency Generator using the SimpleTimer Class
+### Encapsulating the SimpleTimer
 
 Now, let's use our `SimpleTimer` class to implement a frequency generator class. The fact that we use a SimpleTimer to generate the frequency can be considered an implementation detail. Thus, we would like to hide the `SimpleTimer` away from the user and encapsulate it in the frequency generator class instead. To achive this we define a member function `onTimer()` which simply toggles the output pin and try to attach this function as callback to the encapsulated `SimpleTimer`.
 
