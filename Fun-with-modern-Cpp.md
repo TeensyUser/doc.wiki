@@ -3,7 +3,7 @@
 - [**Initializer Lists**](#initializer-lists)
   - [Initializing arrays of class objects](#initializing-arrays-of-class-objects)
   - [Using initializer lists](#using-initializer-lists)
-- [**Callbacks**](#callbacks)
+- [[Callbacks|fun-with-callbacks]]
   - [Tricks for legacy callbacks](#tricks-for-legacy-callbacks)
   - [Using modern callback concepts](#using-modern-callback-concepts)
 
