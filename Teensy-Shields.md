@@ -12,6 +12,8 @@
 - Sparkfun Shields
 - - [Sparkfun: Teensy -> Arduino shield](https://www.sparkfun.com/products/15716)
 - - [Sparkfun: TeensyView, 128x32 mono OLED diplay](https://www.sparkfun.com/products/14048)
+- - [Sparkfun: Teensy 3.2, 4.0, and LC Qwiic shield](https://www.sparkfun.com/products/17119)
+- - [Sparkfun: Teensy 3.5, 3.6, and 4.1 Qwiic shield](https://www.sparkfun.com/products/17156)
 
 - Onehorse Shields:
 - - [Onehorse: STBC08 High-Current LiPo Battery Charger](https://www.tindie.com/products/onehorse/stbc08-high-current-lipo-battery-charger/)
