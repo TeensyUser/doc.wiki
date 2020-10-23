@@ -5,6 +5,8 @@
 - [Implementing the Teensy clock](#implementing-the-teensy-clock)
 - [Usage examples](#usage-examples)
 
+[Back to Fun with modern c++](fun-with-modern-cpp)
+
 ----
 
 As shown [here](durations-timepoints-and-clocks#a-simple-Teensy-clock) it
@@ -20,6 +22,8 @@ use for the high resolution clock. However, we need to take the following into a
    Mapping this to nanoseconds is possible of course but would introduce
    a significant rounding error for small times.
 3) To be able to track absolute times a synchronization to the Teensy RTC would useful.
+
+[Back](Implementing-a-high-resolution-Teensy-clock) | [Fun with modern c++](fun-with-modern-cpp)
 
 ## Extending the cycle counter to 64bit
 To achieve useful rollover times we first need to extend the 32bit
@@ -54,7 +58,7 @@ at least once per ARM_DWT_CYCCNT overflow period (7.6s @600MHz). We could use
 one of the `IntervalTimer`s to call it periodically, but, wasting one of the 4 timers
 would be too expensive.
 
-[Back](#start) | [Fun with modern c++](fun-with-modern-cpp#start)
+[Back](Implementing-a-high-resolution-Teensy-clock) | [Fun with modern c++](fun-with-modern-cpp)
 
 ## The periodic timer of the real time clock
 Fortunately there is a seldom/never used periodic timer in the real time clock
@@ -89,7 +93,7 @@ void SNVS_isr(void)
     asm("dsb");        // wait until flag is synced over the busses to prevent double calls of the isr
 }
 ```
-[Back](#start) | [Fun with modern c++](fun-with-modern-cpp#start)
+[Back](Implementing-a-high-resolution-Teensy-clock) | [Fun with modern c++](fun-with-modern-cpp)
 
 ## Implementing the Teensy clock
 
@@ -143,18 +147,27 @@ void teensy_clock::syncToRTC()
     t0 = ((uint64_t)rtc_get()) * F_CPU - cycles64::get();
 }
 ```
-It uses rtc_get() to read out the current value of the RTC in seconds and
-converts it into the 1/F_CPU ticks the clock needs and sets the offset
-`t0` to reflect the new time.
+It uses rtc_get() to read out the current value of the built in RTC
+in seconds, converts it to the 1/F_CPU ticks the clock needs and sets
+the offset `t0` to reflect the new time.
 
 Please note that the PJRC Teensy uploader sets the current PC time during
 uploading. Thus the clock will run with the correct time after uploading.
 In case you have no battery attached, this time will be reset to 0:00h 1990-01-01 after
 power cycling the teensy.
 
-The complete code for the `teensy_clock` can be found here: XXXXX
+The complete code for the `teensy_clock` can be found here: https://github.com/luni64/TeensyHelpers
+
+[Back](Implementing-a-high-resolution-Teensy-clock) | [Fun with modern c++](fun-with-modern-cpp)
 
 ## Usage examples
+
+The following example demonstrates the resolution of the clock
+by using it to time a random delay. Besides this it converts the
+current time to a time_t value and pretty prints the result. Please
+note that you don't need a battery attached to the Teensy to try this
+example since the Teensy loader will update the built in RTC at every
+firmware upload.
 
 ```c++
 #include "teensy_clock.h"
@@ -189,3 +202,30 @@ void loop()
     delay(1000);
 }
 ```
+
+Which prints out:
+```
+delayMicroseconds(3099)
+dt = t_1-t_0: 3099.08 µs
+Current Time: Fri Oct 23 17:02:34 2020
+
+delayMicroseconds(4945)
+dt = t_1-t_0: 4945.08 µs
+Current Time: Fri Oct 23 17:02:35 2020
+
+delayMicroseconds(4714)
+dt = t_1-t_0: 4714.08 µs
+Current Time: Fri Oct 23 17:02:36 2020
+
+delayMicroseconds(4384)
+dt = t_1-t_0: 4384.08 µs
+Current Time: Fri Oct 23 17:02:37 2020
+
+delayMicroseconds(806)
+dt = t_1-t_0:  806.08 µs
+Current Time: Fri Oct 23 17:02:38 2020
+...
+```
+[Back](Implementing-a-high-resolution-Teensy-clock) | [Fun with modern c++](fun-with-modern-cpp)
+
+
