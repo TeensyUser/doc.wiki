@@ -1,5 +1,10 @@
 <a name="start"></a>
-- [Extending ARM_DWCCNT to 64bit (TBD)]()
-- [Using the periodic timer of the RTC (TBD)]()
+- [Extending the cycle counter to 64bit](#Extending-the-cycle-counter-to-64bit)
+- [The periodic timer of the real time clock]()
 - [Defining teensy_clock (TBD)]()
 - [Usage examples (TBD)]()
+
+## Extending the cycle counter to 64bit
+## The periodic timer of the real time clock
+## Implementing the Teensy clock
+## Usage examples
