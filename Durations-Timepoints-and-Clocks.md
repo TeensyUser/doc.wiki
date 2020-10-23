@@ -171,7 +171,6 @@ timePoint start = system_clock::now();        // using time_points to loop for 1
 while (system_clock::now() < start + 1.5min)
 {
   // do something
-  now = system_clock::now();
 }
 ```
 
@@ -223,14 +222,13 @@ Wait for 12s
 1: Thu Jan  1 00:00:02 1970
 2: Thu Jan  1 00:00:12 1970
 ```
-As mentioned above, the c-api assumes the clocks epoch is 0:00h 1979-01-01. If you
+As mentioned above, the c-api assumes the clocks epoch is 0:00h 1970-01-01. If you
 want to set the clock, you need to add the corresponding offset in the `now()`
 function. We will see later how to use the RTC for this.
 
 For now we can simply look up the current time here:
-https://www.epochconverter.com/. At the time of writing, I got `1603443711`
-
-Adding this to the definition of `system_clock::now` we get:
+https://www.epochconverter.com/. At the time of writing (Fri Oct 23 09:01:51 2020), I got `1603443711` from the web page.
+Adding this information to the definition of `system_clock::now`:
 ```c++
 system_clock::time_point system_clock::now()
 {
@@ -239,7 +237,7 @@ system_clock::time_point system_clock::now()
 }
 ```
 
-The sketch now prints:
+With this change the sketch now prints:
 ```
 Wait for 12s
 0: Fri Oct 23 09:01:51 2020
