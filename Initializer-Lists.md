@@ -1,4 +1,6 @@
+<a name="start"></a>
 ## Initializing arrays of class objects
+
 
 If you have a class with a default constructor (parameter less constructor) you can easily declare arrays of objects of this class. Here an example showing how to do this with Servos
 
@@ -35,7 +37,7 @@ void loop()
 }
 
 ```
-[Back](initializer-lists) | [Fun with modern c++](fun-with-modern-cpp)
+[Back](#start) | [Fun with modern c++](fun-with-modern-cpp#start)
 
 ## Using initializer lists
 
@@ -69,4 +71,4 @@ void setup(){
 }
 ```
 
-[Back](#start)
+[Back](#start) | [Fun with modern c++](fun-with-modern-cpp#start)

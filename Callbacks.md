@@ -1,8 +1,11 @@
+<a name="start"></a>
 - [**Tricks for legacy callbacks**](#tricks-for-legacy-callbacks)
   - [Passing constant information to callbacks](#passing-constant-information-to-callbacks)
 - [**Using modern callback concepts**](#using-modern-callback-concepts)
   - [A simple timer class as callback provider](#a-simple-timer-class-as-callback-provider)
-  - [Encapsulating the SimpleTimer](#encapsulating-the-simpletimer) 
+  - [Encapsulating the SimpleTimer](#encapsulating-the-simpletimer)
+
+----
 
 ## Tricks for legacy callbacks
 In the Arduino ecosystem callbacks are often required to be of type `void(*)()`. I.e., simple pointers to void functions. If, for example, you want to attach callbacks to pin interrupts you'd do something like:
@@ -27,7 +30,7 @@ void setup(){
 void loop(){
 }
 ```
-[Back](#start)
+[Back](#start) | [Fun with modern c++](fun-with-modern-cpp#start)
 
 ### Passing constant information to callbacks
 
@@ -83,7 +86,7 @@ Basically, the lambda expression `[]{myCallback(0);}` tells the compiler to
 
 Which is exactly what we did manually with our relay functions.
 
-[Back](#start)
+[Back](#start) | [Fun with modern c++](fun-with-modern-cpp#start)
 
 Here another example, showing how to blink an LED with an IntervalTimer using a lambda expression.
 
@@ -112,13 +115,13 @@ void loop(){
 ```
 Which will construct the timer on the heap where it happily blinks the LED in the background forever.
 
-[Back](#start)
+[Back](#start) | [Fun with modern c++](fun-with-modern-cpp#start)
 
 ## Using modern callback concepts
 
 ### A simple timer class as callback provider
 
-We will use the following simple software timer as an example of how to develop a class providing a modern callback mechanism. Here the class declaration (the complete sketch can be found [here](https://github.com/TeensyUser/doc/tree/master/examples/Better-Callbacks)). 
+We will use the following simple software timer as an example of how to develop a class providing a modern callback mechanism. Here the class declaration (the complete sketch can be found [here](https://github.com/TeensyUser/doc/tree/master/examples/Better-Callbacks)).
 
 Let's start with the usual `void(*)()` type callback
 
@@ -184,7 +187,7 @@ Called at 700 ms
 ...
 ```
 
-[Back](#start)
+[Back](#start) | [Fun with modern c++](fun-with-modern-cpp#start)
 
 ### Encapsulating the SimpleTimer
 
@@ -238,6 +241,7 @@ FrequencyGenerator.cpp:12:32: error: invalid use of non-static member function
 
 The root cause for this compiler error is, that all non static member functions carry an implicit and invisible, compiler generated parameter. This parameter is needed to identify the actual object the member function belongs to. Therefore, the real signature of the `onTimer()` function doesn't fit to the required type, i.e., void(*)(). We could of course fix this by making `onTimer()` static. But, this would make it impossible to use more than one `FrequencyGenerator` at the same time, since all objects would share the same static `onTimer()` callback.
 
+[Back](#start) | [Fun with modern c++](fun-with-modern-cpp#start)
 
 ### Using std::function instead of plain function pointers
 
@@ -257,6 +261,7 @@ class SimpleTimer
  public:
  ...
 ```
+[Back](#start) | [Fun with modern c++](fun-with-modern-cpp#start)
 
 ... To be continued...
 

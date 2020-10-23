@@ -15,7 +15,7 @@
 
 Since c++ 11 the language provides a standard way to represent time. It provides the namespace  `std::chrono` which defines an abstract concept for durations, time-points and clocks.
 
-[Back](#start)
+[Back](#start) | [Fun with modern c++](fun-with-modern-cpp#start)
 
 ### Durations
 
@@ -60,7 +60,7 @@ Serial.println(t_in_us.count());  // prints 42'010'000
 Serial.println(t_in_s.count());   // prints 42
 ```
 
-[Back](#start)
+[Back](#start) | [Fun with modern c++](fun-with-modern-cpp#start)
 
 ### Define custom durations
 
@@ -86,7 +86,7 @@ You can easily define your own duration types. If, for example, you need types h
     // 2 weeks -> 1209600000 ms
 ```
 
-[Back](#start)
+[Back](#start) | [Fun with modern c++](fun-with-modern-cpp#start)
 
 ### Using the cycle counter
 
@@ -133,7 +133,7 @@ ARM_DWT_CYCCNT in seconds 0.6s
 ...
 ```
 
-[Back](#start)
+[Back](#start) | [Fun with modern c++](fun-with-modern-cpp#start)
 
 ### Time points and clocks
 
@@ -247,6 +247,6 @@ Wait for 12s
 2: Fri Oct 23 09:02:03 2020
 ```
 
-[Back](#start)
+[Back](#start) | [Fun with modern c++](fun-with-modern-cpp#start)
 
 To be continued....
