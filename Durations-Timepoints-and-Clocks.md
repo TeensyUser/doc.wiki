@@ -15,7 +15,7 @@
 
 Since c++ 11 the language provides a standard way to represent time. It provides the namespace  `std::chrono` which defines an abstract concept for durations, time-points and clocks.
 
-[Back](#start) | [Fun with modern c++](fun-with-modern-cpp#start)
+
 
 ### Durations
 
@@ -173,6 +173,8 @@ while (system_clock::now() < start + 1.5min)
   // do something
 }
 ```
+
+### A simple Teensy clock
 
 **Please note:** On embedded systems, the `chrono::xxx_clock`s don't work out of the box since
 the compiler can't possibly know which time keeping hardware you have.
