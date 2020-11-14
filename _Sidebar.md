@@ -69,6 +69,7 @@
      <li> [[Peripherals]]</li>
      <li> [[Moving Motors]]</li>
      <li> [[Rotary Encoders]]</li>
+     <li> [[Snooze Library]]</li>
      <li> [[Audio / MIDI]]</li>
      <li> [[USB Connectivity]]</li>
      <li> [[Touch Sensing]]</li>
