@@ -99,3 +99,6 @@ CYCCNT: 7379763147 -> 12.299605245 s
 
 
 **Please note:** This algorithm only works if you call cycles64() at least once per overflow time (see table above). As long as your sketch doesn't block for several seconds placing a dummy call to cycles64 in loop should be enough.
+
+(See here how to use the 1s RTC interrupt to update the 64bit cycle counter in the background
+https://github.com/TeensyUser/doc/wiki/implementing-a-high-resolution-teensy-clock#the-periodic-timer-of-the-real-time-clock)
