@@ -118,6 +118,7 @@
     <li>[[Fun with modern Cpp]]
     <li>[[GCC]]</li>
     <li>[[Hooking into Yield]]
+    <li>[[Timers and delays]]
     <li>[[Using the cycle counter]]</li>
     <li>[[Using the STL]]</li>
   </ul>
