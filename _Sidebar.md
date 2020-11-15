@@ -39,12 +39,24 @@
   </ul>
 </details>
 
+
+
 <details>
   <summary>Displays</summary>
   <ul>
      <li> [[ILI9341]]</li>
      <li> [[SSD1306 OLEDs|OLED]]</li>
      <li> [[HD44780 Compatibles]]</li>
+  </ul>
+</details>
+
+<details>
+  <summary>Timing, delays and clocks</summary>
+  <ul>
+     <li> [[Timing]]</li>
+     <li> [[Delaying|delaying]]</li>
+     <li> [[The real time clock]]</li>
+     <li> [[Cpp clocks]]
   </ul>
 </details>
 
