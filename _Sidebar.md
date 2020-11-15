@@ -57,7 +57,7 @@
      <li> [[Delaying|delaying]]</li>
      <li> [[The real time clock]]</li>
      <li> [[std::chrono clocks|durations-timepoints-and-clocks]]
-     <li> [[High precision Teensy clock|implementing-a-high-resolution-teensy-clock]]
+     <li> [[High resolution Teensy clock|implementing-a-high-resolution-teensy-clock]]
   </ul>
 </details>
 
