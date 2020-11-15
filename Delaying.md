@@ -1,7 +1,3 @@
-# This currently is WIP (luni)
-
-## Delaying execution
-
 Teensyduino provides the standard delay functions `delay(uint32_t ms)`, '
 `delayMicrosecons(uint32_t mus)` and `delayNanoseconds(uint32_t ns)`.
 
@@ -13,10 +9,8 @@ void loop(){
   delay(250);  // 250ms
 }
 ```
-shows how to use the delay function. After toggling the led it pauses execution
-of the loop function for 250ms before loop returns.
-
-Of course you get the same effect by using
+shows how to use the delay function. After toggling the led it simply pauses execution
+of the loop function for 250ms. Of course, you get the same effect by using
 ```c++
 void loop()
 {
@@ -25,8 +19,8 @@ void loop()
 }
 ```
 
-DelayNanoseconds comes in handy if you need to wait for very short times. This
-is often the case if you access external hardware.
+`delayNanoseconds()` comes in handy if you need to wait for very short times. This
+is often the case if you access external hardware. Here an example how to read out data from a [74165](https://www.ti.com/store/ti/en/p/product/?p=SN74LV165ARGYR&keyMatch=74165&tisearch=Search-EN-everything) 'parallel in / serial out' shift register. 
 
 ```c++
 //...
@@ -61,9 +55,9 @@ automatically after each iteration of loop. If you place a say
 those backup tasks. To avoid this `delay(unsigned ms)` also calls yield while it
 spins.
 
-In contrary, `delayMicroseconds` and `delayNanoseconds` do not call yield. So,
+In contrary, `delayMicroseconds` and `delayNanoseconds` do not call `yield()`. So,
 try to avoid using delayMicroseconds for long delays if you rely on background
-tasks being run from yield().
+tasks being run from `yield()`.
 ```c++
 //...
 // delayMicroseconds(500'000);  // not good, doesn't call yield()
@@ -72,12 +66,15 @@ delay(500);                     // better, calls yield() while it spins
 ```
 
 Also, if your own code takes significant time it might be a good idea to manually
-call yield() between iterations to keep the background tasks alive:
+call `yield()` between iterations to keep the background tasks alive:
 
 ```c++
 void someFunction()
 {
     for (int i = 0; i < 10000; i++)
     {
-        // do something important
-
+        // do something important  
+        yield();
+    }
+}
+```
