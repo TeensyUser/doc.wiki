@@ -8,7 +8,7 @@
     - [Using elapsedMillis etc]()
     - [Using the cycle counter]()
 
-- [**Using Timers**]
+- [[**Using Timers**]]
   - [IntervalTimer](The-IntervalTimer)
   - [The TeensyTimerTool](The-TeensyTimerTool)
 
