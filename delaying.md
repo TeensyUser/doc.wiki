@@ -1,9 +1,9 @@
-Teensyduino provides the Arduino delay functions `delay(uint32_t ms)`, '
+Teensyduino provides the Arduino delay functions `delay(uint32_t ms)`, 
 `delayMicrosecons(uint32_t mus)`. Additionally, you can use
 `delayNanoseconds(uint32_t ns)`. All those functions block the execution of
 the sketch for the specified period.
 
-To see how that works we can have a look at the usual heartbeat code
+To see how that works, we can have a look at the usual heartbeat code
 ```c++
 void loop(){
   digitalToggleFast(LED_BUILTIN);
@@ -11,7 +11,7 @@ void loop(){
 }
 ```
 After toggling the led we simply call `delay(250)` to pause execution for 250ms
-and get a 2Hz blinking LED.Of course, instead of `delay()` you can use
+and get a 2Hz blinking LED. Of course, instead of `delay(250)` you can use
 `delayMicroseconds(250'000)` to get the same effect.
 ```c++
 void loop()
@@ -53,12 +53,11 @@ for (unsigned i = 1; i < 8; i++)     // shift out the the rest of the data
 
 Teensyduino implements a `yield()` function which handles stuff like
 SerialEvents and much more in the background. In principle `yield` is called
-automatically after each iteration of loop. If you place a say
-`delay(10'000)` in loop, yield wouldn't be called for 10s which might mess up
-those backup tasks. To avoid this `delay(unsigned ms)` also calls yield while it
-spins.
+automatically after each iteration of loop. If your code blocks loop for e.g. 10s, yield wouldn't be called for 10s which might mess up
+those backup tasks. To avoid this `delay(unsigned ms)` calls yield while it
+spins. 
 
-In contrary, `delayMicroseconds` and `delayNanoseconds` do not call yield. So,
+However, `delayMicroseconds` and `delayNanoseconds` **do not call yield**. Therefore,
 try to avoid using delayMicroseconds for long delays if you rely on background
 tasks being run from yield().
 ```c++
