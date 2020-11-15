@@ -2,12 +2,11 @@
 
 - [**Delaying (ms, µs and ns delays)**](delaying)
   - [Delay functions](delaying#delay-functions)
-  - [How to keep background tasks alive](delaying#How to keep background tasks
-    alive)
-  - [Delay without blocking**](delaying#delay-without-blocking)
-    - [Using millis() etc]()
-    - [Using elapsedMillis etc]()
-    - [Using the cycle counter]
+  - [How to keep background tasks alive](delaying#how-to-keep-background-tasks-alive)
+  - [Delay without blocking](delaying#delay-without-blocking)
+    - [Using millis() etc](delaying)
+    - [Using elapsedMillis etc](delaying)
+    - [Using the cycle counter](delaying)
 
 - [**Using Timers**](using-timers)
   - [IntervalTimer](The-IntervalTimer)
