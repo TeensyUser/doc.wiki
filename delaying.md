@@ -1,20 +1,18 @@
-## Delay functions
+Teensyduino provides the Arduino delay functions `delay(uint32_t ms)`, '
+`delayMicrosecons(uint32_t mus)`. Additionally, you can use
+`delayNanoseconds(uint32_t ns)`. All those functions block the execution of
+the sketch for the specified period.
 
-Teensyduino provides the standard delay functions `delay(uint32_t ms)`, '
-`delayMicrosecons(uint32_t mus)` and `delayNanoseconds(uint32_t ns)`.
-
-Those functions are blocking execution of the sketch for the specified period.
-The usual heartbeat code
+To see how that works we can have a look at the usual heartbeat code
 ```c++
 void loop(){
   digitalToggleFast(LED_BUILTIN);
   delay(250);  // 250ms
 }
 ```
-shows how to use the delay function. After toggling the led it pauses execution
-of the loop function for 250ms before loop returns.
-
-Of course you get the same effect by using
+After toggling the led we simply call `delay(250)` to pause execution for 250ms
+and get a 2Hz blinking LED.Of course, instead of `delay()` you can use
+`delayMicroseconds(250'000)` to get the same effect.
 ```c++
 void loop()
 {
@@ -23,21 +21,22 @@ void loop()
 }
 ```
 
-DelayNanoseconds comes in handy if you need to wait for very short times. This
-is often the case if you access external hardware.
+`DelayNanoseconds` does the obvious and comes in handy if you need to wait for
+very short times. This is often the case if you access external hardware. Here
+an example showing how to readout a 74165 (parallel in / serial out) shift register.
 
 ```c++
 //...
 digitalWriteFast(LD, LOW);           // load pin requires a low pulse (>100 ns) to
-delayNanoseconds(100);               // store the values at the data pins A-E
+delayNanoseconds(100);               // store the current values at the data pins A-E
 digitalWriteFast(LD, HIGH);          // in the shift register
 
 int value = digitalReadFast(QH);     // read the first data bit
 // do something with the bit...
 
-for (unsigned i = 1; i < 8; i++)     // shift in the the rest of the data
+for (unsigned i = 1; i < 8; i++)     // shift out the the rest of the data
 {
-    digitalWriteFast(CLK, HIGH);     // set the clock pin
+    digitalWriteFast(CLK, HIGH);     // shift starts with the rising edge of clk
     delayNanoseconds(50);            // the 74165 needs some time for the shifting
 
     int value = digitalReadFast(QH); // read the next data bit
@@ -65,7 +64,7 @@ tasks being run from yield().
 ```c++
 //...
 // delayMicroseconds(500'000);  // not good, doesn't call yield()
-delay(500);                     // better, calls yield() while it spins
+delay(500);                     // good, calls yield() while it spins
 //...
 ```
 
@@ -77,11 +76,93 @@ void someFunction()
 {
     for (int i = 0; i < 10000; i++)
     {
-        // do something important
+        // do something important here...
 
         yield();
     }
 }
 ```
 
+## Delay without blocking
+
+The concept of delaying/blocking code execution is very simple but it generates
+issues whenever other things should happen while the delay functions spin. The
+standard example for this is blinking two LEDs with different frequencies.
+Obviously this can not be achieved by simple delaying.
+
+Instead, we can pre calculate the time when we need to toggle the LED. In loop
+we just check if reached that time. If we did, we toggle the LED and calculate
+the next time to toggle. If not we continue with other tasks.
+
+```c++
+uint32_t lastTime = 0;
+uint32_t period = 250; //ms
+
+void loop()
+{
+    if(millis() - lastTime >= period ) // if it is time to toggle
+    {
+        digitalToggle(LED_BUILTIN);
+        lastTime = millis();           // calculate the next time for toggling
+    }
+
+    // do something else
+}
+```
+Using this pattern it is easy to have second LED blinking at a different frequency:
+```c++
+constexpr uint32_t led_1 = 0;         // led1 on pin 0
+constexpr uint32_t period_1 = 250;
+uint32_t lastTime_1 = 0;
+
+constexpr uint32_t led_2 = 1;          // led2 on pin 1
+constexpr uint32_t period_2 = 350;
+uint32_t lastTime_2 = 0;
+
+void loop()
+{
+    uint32_t currentTime = millis();
+
+    if(currentTime - lastTime_1 > period_1)
+    {
+        digitalToggle(led_1);
+        lastTime_1 = currentTime;
+    }
+
+    if(currentTime - lastTime_2 > period_2 )
+    {
+        digitalToggle(led_2);
+        lastTime_2 = currentTime;
+    }
+    // do something else
+}
+```
+
+## Using elapsedMillis and elapsedMicros
+
+Teensyduino  provides the useful 'autoincrementing' types `elapsedMillis` and
+`elapsedMicros`. The value of variables of this type increments automatically
+which makes them a perfect fit for the pattern we used above. Using
+elapsedMillis you can simply say:
+
+```c++
+constexpr uint32_t led_1 = 0, led_2 = 1;
+constexpr uint32_t period_1 = 250, period_2 = 350;
+elapsedMillis stopwatch_1, stopwatch_2;
+
+void loop(){
+    if (stopwatch_1 >= period_1)
+    {
+        digitalToggle(led_1);
+        stopwatch_1 = 0;
+    }
+
+    if (stopwatch_2 > period_2)
+    {
+        digitalToggle(led_2);
+        stopwatch_2 = 0;
+    }
+    // do something else
+}
+```
 
