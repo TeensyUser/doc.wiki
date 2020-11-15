@@ -56,7 +56,7 @@
      <li> [[Timing]]</li>
      <li> [[Delaying|delaying]]</li>
      <li> [[The real time clock]]</li>
-     <li> [[Cpp clocks]]
+     <li> [[std::chrono clocks|durations-timepoints-and-clocks]]
   </ul>
 </details>
 
