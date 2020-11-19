@@ -159,9 +159,11 @@ void loop(){
     if (stopwatch_2 > period_2)
     {
         digitalToggle(led_2);
-        stopwatch_2 = 0;
+        stopwatch_2 = 0;  // *Note below
     }
     // do something else
 }
 ```
+*Note: Sometimes "stopwatch_2 = 0;" is the right thing.
+Other times (depending on the task) "**stopwatch_2 -= period_2;**" gives the desired results
 
