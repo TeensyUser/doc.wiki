@@ -37,9 +37,9 @@ You can store other python-programs with other names but they don't get exectute
 To make it easier for beginners execution is limited to code.py
 
 So here is the "Hello World I link demo-code
-`### the "###" acts as the comment-character
+` the "doublecross" acts as the comment-character
  everything behind a ### is treated as comment
-#If you want to use functions the first thing to do is importing 
+ If you want to use functions the first thing to do is importing 
 import board
 import digitalio
 import time
