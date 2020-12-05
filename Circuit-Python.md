@@ -25,14 +25,13 @@ If you release the white button after 15 seconds the tiny red LED turns on and a
 the resetting has finished and the organge OnBoard-LED should start blink one second on/  one second off.
 
 
-# the pythoncode must have the name code.py
+# the pythoncode must have the name code.py to get executed automatically
 
 Now programming your teensy 4.0 with python works this way:
 You can edit a pythonfile with whatever editor you like and save it on the CIRCUITPY-drive
-The program that gets executed must have the name **code.py**
+The program shall be executed automatically it must have the filename **code.py**
 
-You can store other python-programs with other names but they don't get exectuted.
-To make it easier for beginners execution is limited to code.py
+You can store other python-programs with other names but they don't get exectuted automatically
 
 So here is the "Hello World I link demo-code
 
