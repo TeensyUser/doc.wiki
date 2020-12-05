@@ -38,28 +38,28 @@ To make it easier for beginners execution is limited to code.py
 
 So here is the "Hello World I link demo-code
 ` the "doublecross" acts as the comment-character
- everything behind a ### is treated as comment
+ everything behind a doublecorss is treated as comment
  If you want to use functions the first thing to do is importing 
 import board
 import digitalio
 import time
 
-led = digitalio.DigitalInOut(board.D13)    # define variable named "led" as digital-IO-PIN
-                                           # use IO-Pin number 13 as this is the IO-pin that is connected to the orange OnBoard-LED
-led.direction = digitalio.Direction.OUTPUT # setup IO-pin to work as output
-duration = 0.1                             # define a variable "duration" and assign value 0.2
+led = digitalio.DigitalInOut(board.D13)    doublecross define variable named "led" as digital-IO-PIN
+                                           doublecross use IO-Pin number 13 as this is the IO-pin that is connected to the orange OnBoard-LED
+led.direction = digitalio.Direction.OUTPUT doublecross setup IO-pin to work as output
+duration = 0.1                             doublecross define a variable "duration" and assign value 0.2
 
-print('Hello World!')                      # print text on the serial interface 
+print('Hello World!')                      doublecross print text on the serial interface 
 
-while True:                                # start a while-loop that runs forever
-    # all lines of code that are indented belong to the while-loop
-    led.value = True                       # set logical state of IO-pin to "ON"
-    #print('led.value = True')
-    time.sleep(duration)                   # do nothing for the time stored in variable duration
+while True:                                doublecross start a while-loop that runs forever
+    doublecross all lines of code that are indented belong to the while-loop
+    led.value = True                       doublecross set logical state of IO-pin to "ON"
+    doublecross print('led.value = True')
+    time.sleep(duration)                   doublecross do nothing for the time stored in variable duration
     
     led.value = False                      
-    #print('led.value = False')
-    time.sleep(duration)                   # set logical state of IO-pin to "OFF"
+    doublecross print('led.value = False')
+    time.sleep(duration)                   doublecross set logical state of IO-pin to "OFF"
 
 `
 
