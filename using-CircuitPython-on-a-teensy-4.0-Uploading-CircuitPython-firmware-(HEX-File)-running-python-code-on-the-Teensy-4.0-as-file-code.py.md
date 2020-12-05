@@ -37,32 +37,25 @@ You can store other python-programs with other names but they don't get exectute
 To make it easier for beginners execution is limited to code.py
 
 So here is the "Hello World I link demo-code
-` the "doublecross" acts as the comment-character
- everything behind a doublecorss is treated as comment
- If you want to use functions the first thing to do is importing 
-import board
+`import board
 import digitalio
 import time
 
-led = digitalio.DigitalInOut(board.D13)    doublecross define variable named "led" as digital-IO-PIN
-                                           doublecross use IO-Pin number 13 as this is the IO-pin that is connected to the orange OnBoard-LED
-led.direction = digitalio.Direction.OUTPUT doublecross setup IO-pin to work as output
-duration = 0.1                             doublecross define a variable "duration" and assign value 0.2
+led = digitalio.DigitalInOut(board.D13)    
+                                           
+led.direction = digitalio.Direction.OUTPUT 
+duration = 0.1                             
 
-print('Hello World!')                      doublecross print text on the serial interface 
+print(Hello World!)                      
 
-while True:                                doublecross start a while-loop that runs forever
-    doublecross all lines of code that are indented belong to the while-loop
-    led.value = True                       doublecross set logical state of IO-pin to "ON"
-    doublecross print('led.value = True')
-    time.sleep(duration)                   doublecross do nothing for the time stored in variable duration
+while True:                              
+    led.value = True                       
+    time.sleep(duration)                   
     
     led.value = False                      
-    doublecross print('led.value = False')
-    time.sleep(duration)                   doublecross set logical state of IO-pin to "OFF"
+    time.sleep(duration)                   
 
 `
-
 Only if you store your code with filename code.py the code gets executed
 
 
