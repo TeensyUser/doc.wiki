@@ -62,11 +62,11 @@ example the one for the T3.2 and [here](https://github.com/PaulStoffregen/cores/
 ### Static and global variables
 
 Global variables are variables defined outside of any functions, static
-variables are defined inside a function. Here some examples.
+variables are defined inside a function using the keyword `static`. Static variables keep their values between function calls. Here some examples.
 
 ```c++
 int i;            // global variable (uninitalized)
-double x = 42;    // global variable (uninitalized)
+double x = 42;    // global variable (initalized)
 
 void setup(){
   static int k;
@@ -75,13 +75,11 @@ void setup(){
 void loop(){
 }
 ```
-The linker places such variables at a fixed location in the RAM. This location,
-is determined at link-time and can not change at runtime.
+The linker places such variables at fixed locations in the RAM. These locations 
+are determined at link-time and can not be changed at runtime.
 
 If you want to have a closer look yourself, you can use the `MemoryTool` which
-consists of the two files `MemoryTool.h` and `MemoryTool.cpp` and can be
-downloaded from here: https://github.com/luni64/TeensyHelpers.
-
+consists of only two files `MemoryTool.h` and `MemoryTool.cpp` which you can copy to your sketch folder. You can download them from here: https://github.com/luni64/TeensyHelpers.
 
 ```c++
 int i;                    // global variable (uninitalized)
