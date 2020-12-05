@@ -37,6 +37,7 @@ You can store other python-programs with other names but they don't get exectute
 To make it easier for beginners execution is limited to code.py
 
 So here is the "Hello World I link demo-code
+
 `import board
 import digitalio
 import time
@@ -46,16 +47,16 @@ led = digitalio.DigitalInOut(board.D13)
 led.direction = digitalio.Direction.OUTPUT 
 duration = 0.1                             
 
-print(Hello World!)                      
+print(Hello World)                      
 
 while True:                              
     led.value = True                       
     time.sleep(duration)                   
     
     led.value = False                      
-    time.sleep(duration)                   
+    time.sleep(duration)                   `
 
-`
+
 Only if you store your code with filename code.py the code gets executed
 
 
