@@ -1,5 +1,3 @@
-So as a first very quick description:
-
 # Download CircuitPython-Firmware:
 here the CiruitPython Firmware can be downloaded: https://circuitpython.org/board/teensy40/
 
@@ -58,7 +56,7 @@ while True:
     time.sleep(duration)                   `
 ```
 
-### Only if you store your code with filename code.py the code gets executed
+### Only the filename code.py the code gets executed automatically
 
 
 here is a link to a link-collection with information that gets deeper into it
