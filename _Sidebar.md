@@ -98,6 +98,7 @@
      <li> [[VisualTeensy]] </li>
      <li> [[TSet]] </li>
      <li> [[NodeBlue]]</li>
+     <li> [[Circuit Python]]<li>
      <li> [[Uploaders]]</li>
   </ul>
 </details>
