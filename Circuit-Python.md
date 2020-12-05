@@ -38,6 +38,7 @@ To make it easier for beginners execution is limited to code.py
 
 So here is the "Hello World I link demo-code
 
+```py
 import board
 import digitalio
 import time
@@ -55,7 +56,7 @@ while True:
     
     led.value = False                      
     time.sleep(duration)                   `
-
+```
 
 ### Only if you store your code with filename code.py the code gets executed
 
