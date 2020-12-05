@@ -1,7 +1,9 @@
 So as a first very quick description:
 
+# Download CircuitPython-Firmware:
 here the CiruitPython Firmware can be downloaded: https://circuitpython.org/board/teensy40/
 
+# Tool for uploading CircuitPython-Firmware
 The manufacturer of the the teensy 4.0-Board provides a small software called teensy-loader
 which can be downloaded from here: https://www.pjrc.com/teensy/loader.html
 
@@ -16,15 +18,20 @@ Then there comes up a short message Reboot OK.
 After that you should here this typical sound of unplugging and plugging an USB-device and a new explorer-window
 of a drive named CIRCUITPY should popup
 
+## Reset your Teensy 4.0 to factory settings:
+
 A Teensy 4.0 has a second µC that works as bootloader. This bootloader has a "reset-to-factory-settings"-feature.
-If you hold down the white button on the Teensy 4.0-Board for 15 seconds nit 13 seconds nor 17 seconds
+If you hold down the white button on the Teensy 4.0-Board for 15 seconds (**not** 13 seconds **nor** 17 seconds
 the bootloader will erase the complete flash-memory and store the Blink-OnBoard-LED program on it.
 If you release the white button after 15 seconds the tiny red LED turns on and after aproximately 20-30 seconds 
-the resetting has finsihed and the organeg OnBoard-LED should start blink on second on one second off.
+the resetting has finished and the organge OnBoard-LED should start blink one second on/  one second off.
 
-Now programming your teensy 4.0 with python works this way.
+
+# the pythoncode must have the name code.py
+
+Now programming your teensy 4.0 with python works this way:
 You can edit a pythonfile with whatever editor you like and save it on the CIRCUITPY-drive
-The program that gets executed must have the name code.py
+The program that gets executed must have the name **code.py**
 
 You can store other python-programs with other names but they don't get exectuted.
 To make it easier for beginners execution is limited to code.py
