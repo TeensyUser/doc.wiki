@@ -91,7 +91,7 @@
 </details>
 
 <details>
-  <summary>Compiling & Uploading</summary>
+  <summary>Compiling, Languages & Uploading</summary>
   <ul>
      <li> [[Arduino IDE]]</li>
      <li> [[PlatformIO]] </li>
