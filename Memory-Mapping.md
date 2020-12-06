@@ -1,22 +1,88 @@
-### WIP (luni)
-
 Here some information about how the various Teensies utilize the available on-
 and off chip memory, how you can specify which part of the memory to use and how to
 handle sketches with high memory demand.
 
-- [**Memory Maps**](initializer-lists)
-  - [Teensy LC and Teensy 3.x](xxx)
-  - [Teensy 4.x is different](xxx)
+- [**Quick Guide**](#quick-guide)
 
-- [**What is stored where**](xxx)
-  - [Static and global variables](xxx)
-  - [Automatic variables (Stack, or local variables)](xxx)
-  - [Constants](xxx)
-  - [Code](xxx)
+- [**Memory Maps**](#memory-maps)
+  - [Teensy LC and Teensy 3.x](#teensy-LC-and-Teensy-3.x)
+  - [Teensy 4.x is different](#teensy-4.x-is-different)
 
-- [**Exploring the memory**](xxx)
-  - [Where are my variables](xx)
-  - [Using the symbol table](xx)
+- [**What is stored where**](#what-is-stored-where)
+  - [Experiments with the MemoryTool](#experiments-with-the-memoryTool)
+
+
+
+## Quick Guide
+
+Here a quick write up for those, only interested in how to generate variables,
+constants and functions in certain parts of the available memory:
+
+### Teensy 3.x
+By default, static and global variables are stored in RAM code is stored in
+FLASH and local variables are stored on the STACK.
+
+```c++
+int i;                // <- RAM
+const int k = 5       // <- FLASH
+
+void func(void)       // <- FLASH
+{
+    static float f;   // <- RAM
+    double d;         // <- STACK
+    // do something
+}
+```
+
+Since reading from FLASH is a bit slower than reading from RAM you might
+consider moving time critical functions to RAM:
+```c++
+FASTRUN               // <- move function to RAM
+void func(void)       // <- RAM
+{
+    static float f;   // <- RAM
+    double d;         // <- STACK
+    // do something
+}
+```
+
+### Teensy 4.x
+Global, static and local variables behave like they do for the T3.x boards. However,
+Teensy 4.x uses external flash memory which is significantly slower than RAM. Thus,
+The T4.x linker moves all code to RAM per default. If you need a lot of RAM you
+might consider not to copy code which is not time critical to the RAM:
+
+```c++
+int i;                           // <- RAM
+char txt2[]{"Hello RAM"};        // <- RAM
+const char txt[]{"Hello FLASH"}; // <- FLASH
+
+FLASHMEM                         // do not copy this function to RAM
+void func(void)                  // <- FLASH
+{
+    static float f;              // <- RAM
+    double d;                    // <- STACK
+    // do something
+}
+```
+
+The T4.x boards have a second RAM block which, per default, is used for DMA
+buffers and the HEAP. Optionally you can solder up to 16MB external RAM on the
+bottom side of the board.
+If you want to place some variables in the second block (DMAMEM) or on the
+external RAM (EXTMEM) you can use the following code:
+```c++
+uint8_t buffer1[100 * 1024];     // Place a 100kB buffer in RAM
+
+DMAMEM
+uint8_t buffer2[300 * 1024];     // Place a 300kB buffer in the second RAM block
+
+EXTMEM
+uint8_t buffer3[3* 1024 * 1024]  // Place a 3MB buffer in the external RAM
+```
+
+
+
 
 ## Memory Maps
 
@@ -59,14 +125,12 @@ details, these locations are defined in so called linker scripts. [Here](https:/
 example the one for the T3.2 and [here](https://github.com/PaulStoffregen/cores/blob/master/teensy4/imxrt1062_t41.ld) the script for the T4.1)
 
 
-### Static and global variables
-
 Global variables are variables defined outside of any functions, static
 variables are defined inside a function using the keyword `static`. Static variables keep their values between function calls. Here some examples.
 
 ```c++
-int i;            // global variable (uninitalized)
-double x = 42;    // global variable (initalized)
+int i;                      // global variable (uninitalized)
+double x = 42;              // global variable (initalized)
 
 void setup(){
   static int k;
@@ -75,11 +139,13 @@ void setup(){
 void loop(){
 }
 ```
-The linker places such variables at fixed locations in the RAM. These locations 
+The linker places such variables at fixed locations in the RAM. These locations
 are determined at link-time and can not be changed at runtime.
 
+### Experiments with the MemoryTool
+
 If you want to have a closer look yourself, you can use the `MemoryTool` which
-consists of only two files `MemoryTool.h` and `MemoryTool.cpp` which you can copy to your sketch folder. You can download them from here: https://github.com/luni64/TeensyHelpers.
+consists of only two files `MemoryTool.h` and `MemoryTool.cpp` which you can copy to your sketch folder. You can download it from here: https://github.com/luni64/TeensyHelpers.
 
 ```c++
 int i;                    // global variable (uninitalized)
@@ -196,6 +262,4 @@ myLocalString
   Size:          15 Bytes
   Location:      STACK
 ```
-
-## To be continued
 
