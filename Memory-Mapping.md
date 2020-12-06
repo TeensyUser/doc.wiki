@@ -50,7 +50,7 @@ void func(void)       // <- RAM
 Global, static and local variables behave like they do for the T3.x boards. However,
 Teensy 4.x uses external flash memory which is significantly slower than RAM. Thus,
 The T4.x linker moves all code to RAM per default. If you need a lot of RAM you
-might consider not to copy code which is not time critical to the RAM:
+might consider leaving code which is not time critical in FLASH:
 
 ```c++
 int i;                           // <- RAM
@@ -67,7 +67,7 @@ void func(void)                  // <- FLASH
 ```
 
 The T4.x boards have a second RAM block which, per default, is used for DMA
-buffers and the HEAP. Optionally you can solder up to 16MB external RAM on the
+buffers and the HEAP. Optionally, you can solder up to 16MB external RAM on the
 bottom side of the board.
 If you want to place some variables in the second block (DMAMEM) or on the
 external RAM (EXTMEM) you can use the following code:
