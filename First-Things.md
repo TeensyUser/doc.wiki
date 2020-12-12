@@ -14,7 +14,7 @@
 |Teensy 3.2| MK20DX256VLH7 | ARM Cortex M4 | 64kB   | 256kB |
 |Teensy 3.5| MK64FX512VMD12| ARM Cortex M4F| 256kB  | 512kB |
 |Teensy 3.6| MK66FX1M0VMD18| ARM Cortex M4F| 256kB  | 1024kB|
-|Teensy 4.0| IMXRT1062DVL6A| ARM Cortex M7 | 1024kB | 2048kB|
-|Teensy 4.1| IMXRT1062DVL6A| ARM Cortex M7 | 1024kB | 8192kB|
+|Teensy 4.0| IMXRT1062DVL6A| ARM Cortex M7 | 1024kB | 1984kB|
+|Teensy 4.1| IMXRT1062DVL6A| ARM Cortex M7 | 1024kB | 7936kB|
 
 **Early Teensy 1 and 2 are 8bit AVR type microcontrollers**
