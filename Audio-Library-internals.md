@@ -20,7 +20,7 @@ As with the AUDIO\_BLOCK\_SAMPLES it is possible to either edit the #define or a
 
 Teensy 3 has the frequency hardcoded to the outputs. It uses 44113Hz. The reason for that is, that there is no hardware-setting  for the analog in- and outputs that allows exactly 44100. As all in- and outs need to be in sync, 44113Hz is used for I2S, too. There is a [forum thread](https://forum.pjrc.com/threads/38753-Discussion-about-a-simple-way-to-change-the-sample-rate) however, that shows a way to modify the frequency on Teensy 3.x, too.
 
-In case anyone wonders why AUDIO\_SAMPLERATE\_EXACT exists: This exists only for historical reasons. Some parts use UDIO\_SAMPLERATE\_EXAC, others AUDIO\_SAMPLE\_RATE. So it is important that both have the same value.
+In case anyone wonders why AUDIO\_SAMPLERATE\_EXACT exists: This exists only for historical reasons. Some parts use UDIO\_SAMPLERATE\_EXAC, others AUDIO\_SAMPLE\_RATE. So it is important that [both have the same value](https://github.com/PaulStoffregen/cores/blob/master/teensy4/AudioStream.h#L61).
 
 _...to be continued.._
 
