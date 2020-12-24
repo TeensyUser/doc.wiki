@@ -30,6 +30,7 @@ void loop()
 }
 ```
 On a T4 this code generates the following pattern on pin 0 which shows that the overridden yield is called about 3 million times per second. The delay in loop does not influence this call frequency at all. 
+The disadvantage is that you have no control over it. Yield is called at many places in the core, even within interrupts. Therefore one should be very careful with additional code.
 
 ![image](https://user-images.githubusercontent.com/12611497/85950371-9e2b7780-b95c-11ea-8492-9a4d0846456f.png)
 
