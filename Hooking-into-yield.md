@@ -93,7 +93,7 @@ void attachYieldFunc(void (*_callback)(void))
 
 Especially if you do libraries this technique is much more friendly than overriding yield which might be used by the user of your library. 
 
-The disadvantage of Yield is that you have no control over it. Yield is called at many places in the core, even within interrupts. Therefore one should be very careful with additional code.
+The disadvantage of Yield is that you have no control over it. Yield is called at many places in the core, even within interrupts. Therefore one should be very careful with additional code. It can slow down the rest of your code more than you want.
 
 
 
