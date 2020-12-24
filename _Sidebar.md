@@ -129,11 +129,12 @@
   <ul>    
     <li>[[Custom Serial Number]]</li>
     <li>[[Chip Temperature]]</li>
-    <li>[[C-Gibberish]]
-    <li>[[Fun with modern Cpp]]
-    <li>[[GCC]]</li>
-    <li>[[Hooking into Yield]]
-    <li>[[Timers and delays]]
+    <li>[[C-Gibberish]]</li>
+    <li>[[Fun with modern Cpp]]</li>
+    <li>[[GCC]]</li></li>
+    <li>[[Hooking into Yield]]</li>
+    <li>[[Timers and delays]]</li>
+    <li>[[Interrupts]]</li>
     <li>[[Using the cycle counter]]</li>
     <li>[[Using the STL]]</li>
   </ul>
