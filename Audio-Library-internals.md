@@ -12,7 +12,7 @@ Simplified, it is a linked list. There is a software interrupt that is called ev
 
 ## AUDIO\_BLOCK\_SAMPLES (Blocksize)
 
-By default, it uses blocks of [128 Samples](https://github.com/PaulStoffregen/cores/blob/master/teensy4/AudioStream.h#L53). So the duration of block is (128 / 44100) = 0,0029 seconds, or 2.9 milliseconds. This also defines the latency.  
+By default, it uses blocks of [128 Samples](https://github.com/PaulStoffregen/cores/blob/master/teensy4/AudioStream.h#L53). So the duration of block is (128 / 44100) = 0,0029 seconds, or 2.9 milliseconds (see below). This also defines the latency.  
 If you want shorter blocks to reduce the latency, it is possible to reduce the blocksize on both, Teensy 3.x and Teensy 4.x - either by editing the #define AUDIO\_BLOCK\_SAMPLES to a **multiple of 16** or by adding a define to your IDE (Not possible with the Arduino-IDE) . Reducing the block size comes at the cost of higher computational overhead.
 
 ## AUDIO\_SAMPLE\_RATE
