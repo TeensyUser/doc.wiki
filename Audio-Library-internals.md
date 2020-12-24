@@ -16,7 +16,7 @@ If you want shorter blocks to reduce the latency, it is possible to reduce the b
 
 On the Teensy 3.x models, there is no _official_ way to change the Sampling frequency - On Teensy 4, this is partly supported. Not all parts of the library will work with a modified sample rate. Things that will not work without additional modifications are USB-Audio and some of effects may not work as expected.
 
-As with the AUDIO\_BLOCK\_SAMPLES it is possible to either edit the #define or add to your IDE (Again, not possible with Arduino). The outputs will use automatically use the new frequency .
+Teensy 4: As with the AUDIO\_BLOCK\_SAMPLES it is possible to either edit the #define or add it to your IDE (Again, not possible with Arduino-IDE). The outputs will use automatically use the new frequency .
 
 Teensy 3 has the frequency hardcoded to the outputs. It uses 44113Hz. The reason for that is, that there is no hardware-setting  for the analog in- and outputs that allows exactly 44100. As all in- and outs need to be in sync, 44113Hz is used for I2S, too. There is a [forum thread](https://forum.pjrc.com/threads/38753-Discussion-about-a-simple-way-to-change-the-sample-rate) however, that shows a way to modify the frequency on Teensy 3.x, too.
 
