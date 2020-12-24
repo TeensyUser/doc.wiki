@@ -65,12 +65,13 @@
 <details>
   <summary>Audio & MIDI</summary>
   <ul>
-     <li><a href="https://www.pjrc.com/teensy/td_libs_Audio.html" target="_blank"> Audio Library</a></li>
+     <li><a href="https://www.pjrc.com/teensy/td_libs_Audio.html" target="_blank">Audio Library (PJRC Page)</a></li>
+     <li>[[Audio Library internals]]</li>
      <li><a href="https://github.com/TeensyUser/doc/wiki/FAQ#sd-card">FAQ: SD Card</a></li>
      <li>[[USB Audio]]</li>
-     <li>[[Audio WAV Files]]</li>
-     <li>[[Flash Memory]]</li>
+     <li>[[Audio WAV Files]]</li>    
      <li>[[Audio Examples]]</li>
+     <li>[[Flash Memory]]</li>
   </ul>
 </details>
 
@@ -84,7 +85,6 @@
      <li> [[Moving Motors]]</li>
      <li> [[Rotary Encoders]]</li>
      <li> [[Snooze Library]]</li>
-     <li> [[Audio / MIDI]]</li>
      <li> [[USB Connectivity]]</li>
      <li> [[Touch Sensing]]</li>
      <li> [[Teensy Libraries]]</li>
