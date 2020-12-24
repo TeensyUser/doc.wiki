@@ -4,3 +4,5 @@ The wav player from the Audio Library can play files with a special format only:
 *   WAVE audio Microsoft PCM,
 *   16 bit,
 *   Stereo 44100 Hz
+
+Some examples are downloadable [here](https://www.pjrc.com/teensy/td_libs_AudioDataFiles.html).
