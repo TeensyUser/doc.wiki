@@ -2,10 +2,13 @@
 
 The Audio Library uses 44100Hz, 16BIT sampling.
 
-On of the used inputs or outputs is responsible for the timing. Usually, this is one of the I2S interfaces.
+One of the used inputs or outputs is responsible for the timing. Usually, this is one of the I2S interfaces.
+
+## AudioStream
 
 The heart of the library, AudioStream, is part if the Teensy core (Teensy 3 [AudioStream.h](https://github.com/PaulStoffregen/cores/blob/master/teensy3/AudioStream.h) [AudioStream.cpp](https://github.com/PaulStoffregen/cores/blob/master/teensy3/AudioStream.cpp) / Teensy 4 [AudioStream.h](https://github.com/PaulStoffregen/cores/blob/master/teensy4/AudioStream.h) [AudioStream.cpp](https://github.com/PaulStoffregen/cores/blob/master/teensy4/AudioStream.cpp)).  
-The AudioStream is responsible to call all other parts (such as inputs, outputs, effects, etc)
+The AudioStream is responsible to call all other parts (such as inputs, outputs, effects, etc).  
+Simplified, it is a linked list. There is a software interrupt that is called every 2.9 milliseconds. For each audio object used the update() function is called ([example](https://github.com/PaulStoffregen/Audio/blob/master/analyze_peak.cpp#L30)).
 
 ## AUDIO\_BLOCK\_SAMPLES (Blocksize)
 
