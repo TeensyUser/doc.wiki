@@ -2,40 +2,41 @@ Here some information about how the various Teensies utilize the available on-
 and off chip memory, how you can specify which part of the memory to use and how to
 handle sketches with high memory demand.
 
-- [**Quick Guide**](#quick-guide)
+- [**Reference**](#reference)
+  - [Teensy 3.x and Teensy LC](#teensy-3.x-and-lc)
+  - [Teensy 4.x](#teensy-4.x)
+- [**Experiments**](#experiments)
 
-- [**Memory Maps**](#memory-maps)
-  - [Teensy LC and Teensy 3.x](#teensy-LC-and-Teensy-3.x)
-  - [Teensy 4.x is different](#teensy-4.x-is-different)
+## Reference
 
-- [**What is stored where**](#what-is-stored-where)
-  - [Experiments with the MemoryTool](#experiments-with-the-memoryTool)
+Here a quick write up for those, only interested in how to generate variables, constants and functions in certain parts of the available memory:
 
+### Teensy 3.x and LC
+Per default, code and constants are stored in FLASH and all variables (static, global, local and dynamic) are stored in RAM. Specifically, local variables are stored on the [STACK](https://www.guru99.com/stack-vs-heap.html), and dynamic variables, i.e. those created with `malloc` or `new` are stored in [HEAP](https://www.guru99.com/stack-vs-heap.html#2) memory.
 
-
-## Quick Guide
-
-Here a quick write up for those, only interested in how to generate variables,
-constants and functions in certain parts of the available memory:
-
-### Teensy 3.x
-By default, static and global variables are stored in RAM code is stored in
-FLASH and local variables are stored on the STACK.
-
+Examples:
 ```c++
-int i;                // <- RAM
-const int k = 5       // <- FLASH
+unsigned i;                 // Global variable -> RAM
+const float k = 5;          // Constant -> FLASH
+constexpr int x = 3.14;     // Compile time constant usually not stored at all
+char[] t1 = "Hello"         // array of char variables -> RAM
+const char[] t2 = "World";  // array of char constants -> FLASH
+double* d;                  // Global variable -> RAM
 
-void func(void)       // <- FLASH
+void func(void)             // Code -> FLASH
 {
-    static float f;   // <- RAM
-    double d;         // <- STACK
-    // do something
+    static float f;         // Static variable -> RAM
+    int  i;                 // local variable  -> STACK part of the RAM
+    f = new double(2)       // dynamic variable -> HEAP part of the RAM *)
+    //...
 }
+// *) the global pointer variable `d` is stored in RAM, the float
+//    which f points to is stored in the HEAP.
 ```
 
 Since reading from FLASH is a bit slower than reading from RAM you might
-consider moving time critical functions to RAM:
+consider moving time critical functions to RAM. To do so you need to use
+the attribute FASTRUN before the function definition:
 ```c++
 FASTRUN               // <- move function to RAM
 void func(void)       // <- RAM
@@ -47,105 +48,82 @@ void func(void)       // <- RAM
 ```
 
 ### Teensy 4.x
-Global, static and local variables behave like they do for the T3.x boards. However,
-Teensy 4.x uses external flash memory which is significantly slower than RAM. Thus,
-The T4.x linker moves all code to RAM per default. If you need a lot of RAM you
-might consider leaving code which is not time critical in FLASH:
+
+The Teensy 4.x boards have two 512kB RAM banks RAM1 and RAM2.
+
+Global, static
+and local variables behave like they do for the T3.x boards.
+All of those variables use a part of the first RAM bank by default.
+The part of RAM1 used for variables is called DTCM (**D**ata
+**T**ightly **C**oupled **M**emory).
 
 ```c++
-int i;                           // <- RAM
-char txt2[]{"Hello RAM"};        // <- RAM
-const char txt[]{"Hello FLASH"}; // <- FLASH
+char t1[]               = "Hello"; // variable -> RAM1 (DTCM)
+const char t2[]         = "RAM";   // constant, copied to DTCM
+PROGMEM const char t3[] = "FLASH"; // constant, leave in FLASH
+
+void func(void)
+{
+    char t4[] = "STACK";           // local -> RAM1 (STACK)
+}
+```
+Unlike the T3.x boards the FLASH memory of the Teensy 4.x is
+external and significantly slower than RAM. Therefore,
+the linker moves all code and constants to the
+ITCM (**I**nstruction **T**ightly **C**oupled **M**emory) section of
+RAM1.
+
+In case your application requires a lot of RAM you might consider
+leaving code which is not time critical or large constants in FLASH.
+
+```c++
+const char t1[]       = "RAM";   // constant, but copied to RAM
+PROGMEM const char t2 = "FLASH"  // constant, leave in FLASH
 
 FLASHMEM                         // do not copy this function to RAM
-void func(void)                  // <- FLASH
+void func(void)
 {
-    static float f;              // <- RAM
-    double d;                    // <- STACK
-    // do something
+    // do something not time critical
 }
 ```
 
 The T4.x boards have a second RAM block which, per default, is used for DMA
-buffers and the HEAP. Optionally, you can solder up to 16MB external RAM on the
-bottom side of the board.
-If you want to place some variables in the second block (DMAMEM) or on the
+buffers and the HEAP. You can also place normal variables into RAM2 by using the
+DMAMEM attribute.
+
+```c++
+DMAMEM int k = 5;               // Place integer variable k into RAM2
+
+byte* buf = new byte[1024];     // buf is a global 4 byte variable and lives in DTCM (RAM1)
+                                // it points to a 1kB buffer in HEAP (RAM2).
+```
+
+Here a picture from the PJRC site (https://www.pjrc.com/store/teensy40_pins.html) showing the setup both RAM banks and the FLASH of the T4.x
+boards.
+
+![](https://www.pjrc.com/store/teensy4_memory.png)
+
+
+### External RAM
+
+Optionally, you can solder up to 16MB external RAM on the
+bottom side of a **T4.1** board. If you want to place some variables in the second block (DMAMEM) or on the
 external RAM (EXTMEM) you can use the following code:
 ```c++
-uint8_t buffer1[100 * 1024];     // Place a 100kB buffer in RAM
-
-DMAMEM
-uint8_t buffer2[300 * 1024];     // Place a 300kB buffer in the second RAM block
-
-EXTMEM
-uint8_t buffer3[3* 1024 * 1024]  // Place a 3MB buffer in the external RAM
+        uint8_t buffer1[100 * 1024];     // Place a 100kB buffer in DTCM (RAM1)
+DMAMEM  uint8_t buffer2[300 * 1024];     // Place a 300kB buffer in the second RAM block
+EXTMEM  uint8_t buffer3[3* 1024 * 1024]  // Place a 3MB buffer in the external RAM
 ```
 
 
-
-
-## Memory Maps
-
-### Teensy LC and Teensy 3.x
-
-The Teensy LC and all of the Teensy 3.x boards have a very simple memory model:
-There is a single block of flash and a single block of RAM memory. The size of
-RAM and flash depend on the board type. For all boards the flash memory starts
-at address 0x0000'0000. The image below shows the flash and RAM sizes and the
-respective start/end addresses.
-
-
-![image](assets/memory/mem_3x.png)
-
-Please note: the processors used on the T3.x boards distinguish between a low (<
-0x1FFF'FFFF) and high (> 0x1FFF'FFFF) part of the RAM. Usually this splitting
-has no consequences. However, in rare cases it can generate weird alignment errors if
-the linker places a variable across the bank border (see
-[here](https://forum.pjrc.com/threads/45489-A-dangerous-Teensy-3-6-quirk) for
-more information on this issue).
-
-For the T-LC and T3.x boards, both, RAM and flash memory are part of the processor and can be
-accessed very quickly. The maximum wait cycles to access RAM is 2 cycles (for
-consecutive reads the processor often can access the RAM without any wait
-cycle). Data from the flash can be read with maximal 4 wait cycles.
-
-### Teensy 4.x is different
-
-to be described
-
-![Memory Map T4x](assets/memory/mem_4x.png)
-
-to be described
-
-## What is stored where
-
-The linker will place different objects, like constants, variables, code etc.
-into various locations in the given memory. (For those, interested in technical
-details, these locations are defined in so called linker scripts. [Here](https://github.com/PaulStoffregen/cores/blob/master/teensy3/mk20dx256.ld) for
-example the one for the T3.2 and [here](https://github.com/PaulStoffregen/cores/blob/master/teensy4/imxrt1062_t41.ld) the script for the T4.1)
-
-
-Global variables are variables defined outside of any functions, static
-variables are defined inside a function using the keyword `static`. Static variables keep their values between function calls. Here some examples.
-
-```c++
-int i;                      // global variable (uninitalized)
-double x = 42;              // global variable (initalized)
-
-void setup(){
-  static int k;
-}
-
-void loop(){
-}
-```
-The linker places such variables at fixed locations in the RAM. These locations
-are determined at link-time and can not be changed at runtime.
-
-### Experiments with the MemoryTool
+# Experiments
 
 If you want to have a closer look yourself, you can use the `MemoryTool` which
-consists of only two files `MemoryTool.h` and `MemoryTool.cpp` which you can copy to your sketch folder. You can download it from here: https://github.com/luni64/TeensyHelpers.
+consists of only two files `MemoryTool.h` and `MemoryTool.cpp`
+which you can copy to your sketch folder.
+You can download it from here: https://github.com/luni64/TeensyHelpers.
+
+**Please note that this tool currently only works for T3.x Boards**
 
 ```c++
 int i;                    // global variable (uninitalized)
