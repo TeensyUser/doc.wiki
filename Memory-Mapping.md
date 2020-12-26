@@ -27,7 +27,7 @@ void func(void)             // Code -> FLASH
 {
     static float f;         // Static variable -> RAM
     int  i;                 // local variable  -> STACK part of the RAM
-    f = new double(2)       // dynamic variable -> HEAP part of the RAM *)
+    d = new double(2)       // dynamic variable -> HEAP part of the RAM *)
     //...
 }
 // *) the global pointer variable `d` is stored in RAM, the float
