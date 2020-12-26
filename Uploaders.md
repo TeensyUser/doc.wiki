@@ -1,8 +1,5 @@
-## Teensy.exe
-tbd
-
 ## Teensy CLI
-tbd
+See [this](https://www.pjrc.com/teensy/loader_cli.html) PJRC Page
 
 ## TyTools
 TyTools is a collection of tools for uploading firmware to Teensy boards. It nicely handles more than one Teensy and has a very good serial monitor. There is also an option to directly integrate tyTools to the Arduino IDE. 
