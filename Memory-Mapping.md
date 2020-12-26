@@ -105,6 +105,8 @@ boards.
 
 ![](https://www.pjrc.com/store/teensy4_memory.png)
 
+RAM2 is a little bit slower than RAM, and it is connected through a bus. To compensate for this disadvantage, there is a cache:
+
 ### RAM2 / DMA
 RAM2 has a 32KB [cache](https://en.wikipedia.org/wiki/Cache_(computing)). On startup, the cache is configured "Write Back".
 This means, if you store a value to RAM2, it may not be written to the RAM2 immedeately and may get held in the cache instead.
