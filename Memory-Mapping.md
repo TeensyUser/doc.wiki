@@ -57,20 +57,23 @@ All of those variables use a part of the first RAM bank by default.
 The part of RAM1 used for variables is called DTCM (**D**ata
 **T**ightly **C**oupled **M**emory).
 
-```c++
-char t1[]       = "Hello"; // variable -> RAM1 (DTCM)
-const char t2[] = "RAM";   // constant, copied to DTCM
 
-void func(void)
-{
-    char t4[] = "STACK";           // local -> RAM1 (STACK)
-}
-```
 Unlike the T3.x boards the FLASH memory of the Teensy 4.x is
 external and significantly slower than RAM. Therefore,
 the linker moves all code and constants to the
 ITCM (**I**nstruction **T**ightly **C**oupled **M**emory) section of
 RAM1.
+
+```c++
+char t1[]       = "Hello"; // variable -> RAM1 (DTCM)
+const char t2[] = "RAM";   // constant -> copied to DTCM
+
+void func(void)            // code .>copied to ITCM (RAM1)
+{
+    char t4[] = "STACK";   // local -> RAM1 (STACK)
+}
+```
+
 
 In case your application requires a lot of RAM you might consider
 leaving code which is not time critical or large constants in FLASH.
