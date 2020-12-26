@@ -58,9 +58,8 @@ The part of RAM1 used for variables is called DTCM (**D**ata
 **T**ightly **C**oupled **M**emory).
 
 ```c++
-char t1[]               = "Hello"; // variable -> RAM1 (DTCM)
-const char t2[]         = "RAM";   // constant, copied to DTCM
-PROGMEM const char t3[] = "FLASH"; // constant, leave in FLASH
+char t1[]       = "Hello"; // variable -> RAM1 (DTCM)
+const char t2[] = "RAM";   // constant, copied to DTCM
 
 void func(void)
 {
