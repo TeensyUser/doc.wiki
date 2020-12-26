@@ -1,6 +1,3 @@
-## Teensy.exe
-tbd
-
 ## Teensy CLI
 See [this](https://www.pjrc.com/teensy/loader_cli.html) PJRC Page
 
