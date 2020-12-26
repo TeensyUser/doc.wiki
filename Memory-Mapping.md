@@ -18,7 +18,7 @@ Examples:
 ```c++
 unsigned i;                 // Global variable -> RAM
 const float k = 5;          // Constant -> FLASH
-constexpr int x = 3.14;     // Compile time constant usually not stored at all
+constexpr float x = 3.14;   // Compile time constant usually not stored at all
 char[] t1 = "Hello"         // array of char variables -> RAM
 const char[] t2 = "World";  // array of char constants -> FLASH
 double* d;                  // Global variable -> RAM
