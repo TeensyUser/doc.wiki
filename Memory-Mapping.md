@@ -31,7 +31,7 @@ void func(void)             // Code -> FLASH
     //...
 }
 // *) the global pointer variable `d` is stored in RAM, the float
-//    which f points to is stored in the HEAP.
+//    which d points to is stored in the HEAP.
 ```
 
 Since reading from FLASH is a bit slower than reading from RAM you might
