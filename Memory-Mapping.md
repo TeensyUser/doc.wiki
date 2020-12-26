@@ -96,8 +96,8 @@ DMAMEM attribute.
 ```c++
 DMAMEM int k = 5;               // Place integer variable k into RAM2
 
-byte* buf = new byte[1024];     // buf is a global 4 byte variable and lives in DTCM (RAM1)
-                                // it points to a 1kB buffer in HEAP (RAM2).
+byte* buf = new byte[1024];     // buf is a global 4 byte pointer variable and lives in DTCM (RAM1)
+                                // it stores the address of a 1kB buffer in HEAP (RAM2).
 ```
 
 Here a picture from the PJRC site (https://www.pjrc.com/store/teensy40_pins.html) showing the setup both RAM banks and the FLASH of the T4.x
