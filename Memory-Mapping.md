@@ -110,11 +110,11 @@ RAM2 has a 32KB [cache](https://en.wikipedia.org/wiki/Cache_(computing)). On sta
 This means, if you store a value to RAM2, it may not be written to the RAM2 immedeately and may get held in the cache instead.
 DMA can only access RAM and will always use the values from RAM. For this purpose there are [three functions](https://github.com/PaulStoffregen/cores/blob/master/teensy4/imxrt.h#L9507):
 
-**1. arm_dcache_flush(void *addr, uint32_t size)** - Flush data from cache to memory - Normally arm_dcache_flush() is used when metadata written to memory will be used by a DMA or a bus-master peripheral.  Any data in the cache is written to memory.  A copy remains in the cache, so this is typically used with special fields you will want to quickly access in the future.  For data transmission, use arm_dcache_flush_delete().
+1. arm_dcache_flush(void *addr, uint32_t size) - Flush data from cache to memory - Normally arm_dcache_flush() is used when metadata written to memory will be used by a DMA or a bus-master peripheral.  Any data in the cache is written to memory.  A copy remains in the cache, so this is typically used with special fields you will want to quickly access in the future.  For data transmission, use arm_dcache_flush_delete().
 
-**2. arm_dcache_delete(void *addr, uint32_t size)** - Delete data from the cache, without touching memory - Normally arm_dcache_delete() is used before receiving data via DMA or from bus-master peripherals which write to memory.  You want to delete anything the cache may have stored, so your next read is certain to access the physical memory.
+2. arm_dcache_delete(void *addr, uint32_t size) - Delete data from the cache, without touching memory - Normally arm_dcache_delete() is used before receiving data via DMA or from bus-master peripherals which write to memory.  You want to delete anything the cache may have stored, so your next read is certain to access the physical memory.
 
-**3. arm_dcache_flush_delete(void *addr, uint32_t size)** - Flush data from cache to memory, and delete it from the cache. Normally arm_dcache_flush_delete() is used when transmitting data via DMA or bus-master peripherals which read from memory.  You want any cached data written to memory, and then removed from the cache, because you no longer need to access the data after transmission.
+3. arm_dcache_flush_delete(void *addr, uint32_t size) - Flush data from cache to memory, and delete it from the cache. Normally arm_dcache_flush_delete() is used when transmitting data via DMA or bus-master peripherals which read from memory.  You want any cached data written to memory, and then removed from the cache, because you no longer need to access the data after transmission.
 
 ### External RAM
 
