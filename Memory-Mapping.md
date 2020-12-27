@@ -58,11 +58,11 @@ The part of RAM1 used for variables is called DTCM (**D**ata
 **T**ightly **C**oupled **M**emory).
 
 
-Unlike the T3.x boards the FLASH memory of the Teensy 4.x is
-external and significantly slower than RAM. Therefore,
-the linker moves all code and constants to the
+Unlike the T3.x boards the FLASH memory of the Teensy 4.x is external
+and significantly slower than RAM (though there is a 32KB code cache.)
+Therefore, the linker associates all code and constants to the
 ITCM (**I**nstruction **T**ightly **C**oupled **M**emory) section of
-RAM1.
+RAM1. Teensy startup code performs the actual move to RAM1.
 
 ```c++
 char t1[]       = "Hello"; // variable -> RAM1 (DTCM)
