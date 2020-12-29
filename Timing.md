@@ -63,4 +63,39 @@ One timer module with four independent 32bit channels. All channels share one IS
 
 ### GPT - General purpose timer
 Two timer modules with one 32bit channel per module. 
+
+Here a simple example to use GPT1 for a 1us (microsecond) timer witch toggles the pin 23 on the Teensy 4.1.
+
+```c++
+void GPT1_GPT_IRQHANDLER(void)
+{
+    GPT1_SR = GPT_SR_OF1;
+    digitalToogleFast(23);
+    // GPIO6_DR_TOGGLE = (1 << 25); // even faster.....
+    asm volatile("dsb");
+}
+
+int main(void)
+{
+    pinMode(23, OUTPUT);
+
+    uint32_t us = 1;
+
+    CCM_CCGR1 |= CCM_CCGR1_GPT(CCM_CCGR_ON);     //enable clock for General Purpose Timer 1
+    GPT1_CR = 0;
+    GPT1_PR = 0;
+    GPT1_SR = 0x3F;                              // clear all prior status
+    GPT1_IR = GPT_IR_OF1IE;                      // enable GPT1 COMPARE 1 Interrupt
+    GPT1_CR = GPT_CR_EN | GPT_CR_CLKSRC(1);      // sets timer clock to 24 MHz (Teensy 4)
+    GPT1_OCR1 = 24000000 / 1000000 * us - 1 ;    // set compare value
+
+    attachInterruptVector(IRQ_GPT1, GPT1_GPT_IRQHANDLER);
+    NVIC_SET_PRIORITY(IRQ_GPT1, 0);
+    NVIC_ENABLE_IRQ(IRQ_GPT1);
+
+    for(;;)
+    {
+    }
+}
+```
  
