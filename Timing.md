@@ -64,7 +64,7 @@ One timer module with four independent 32bit channels. All channels share one IS
 ### GPT - General purpose timer
 Two timer modules with one 32bit channel per module. 
 
-Here a simple example to use GPT1 for a 1us (microsecond) timer witch toggles the pin 23 on the Teensy 4.1.
+Here a simple example how to use GPT1 for a 1us (microsecond) timer witch toggles the pin 23 on the Teensy 4.1.
 
 ```c++
 void GPT1_GPT_IRQHANDLER(void)
