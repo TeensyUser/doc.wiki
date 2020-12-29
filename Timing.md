@@ -98,4 +98,4 @@ int main(void)
     }
 }
 ```
-Important in this example is the use of `asm volatile("dsb")` at the end of the ISR. Without that, the ISR will finish before the interrupt flag (first commend in the ISR) is cleared and the ISR will be called again. The result on the oscilloscope is, the pin will lower after ~60ns and not 1us as it should. 
+Important in this example is the use of `asm volatile("dsb")` at the end of the ISR. Without that, the ISR will finish before the interrupt flag (first commend in the ISR) is cleared and the ISR will be called again, immediatly after leaving it. The result on the oscilloscope is, the pin goes down after ~60ns and not after 1us as expected. 
