@@ -47,13 +47,13 @@ This sets the serial number to "MYSN00001" as can be seen in the Windows device 
 **Please note:** The bootloader will still report the standard serial number stored in the processor. Some uploaders (e.g. tyCommander) will get confused if a Teensy changes its serial number after uploading. The PJRC stock uploader works without problem.
 
 ## DIY Teensies (T3.x)
-If you have a DIY Teensy and want to assign running serial numbers during production the method described above might be not feasible since it stores the serial number in the sketch.
+If you have a DIY Teensy and want to assign serial numbers during production, the method described above might be not feasible since it stores the serial number in the sketch.
 
 ### How to program your own serial number
-At startup, Teensyduino reads the serial number from a one time programmable
-section of the flash memory. In a DIY Teensy this section is of course not programmed and you can program your serial number into it.
+At startup, teensyduino reads the serial number from a one time programmable
+section of the flash memory. Of course, in a DIY Teensy this section is not programmed and you can write your own serial number into it.
 
-Here code tested for a DIY T3.2 (i.e. a MK20DX256 processor)
+Here code writing a number to the one time programmable section. The code was tested for a DIY T3.2 (i.e. a MK20DX256 processor)
 ```c++
 include "Arduino.h"
 
@@ -67,15 +67,12 @@ void setSerialNumberOnce(uint32_t sn)
     FTFL_FCCOB1 = 15;                                                          // use slot #15  (there are 16 32bit slots available, the SN needs to go into #15)
     *(uint32_t*)&FTFL_FCCOB7 = sn;                                             // set the sn to the corresponding registers
     FTFL_FSTAT = FTFL_FSTAT_CCIF;                                              // start programming
-    while (!(FTFL_FSTAT & FTFL_FSTAT_CCIF))                                    // wait until done
-        ; // wait
+    while (!(FTFL_FSTAT & FTFL_FSTAT_CCIF));                                   // wait until done
     __enable_irq();
 }
 
 void setup()
-{
-    while(!Serial){}
-
+{   
     pinMode(LED_BUILTIN, OUTPUT);
 
     uint32_t sn = 1234;      // in a real life program you'd get the SN to program from outside, e.g. via Serial etc.
