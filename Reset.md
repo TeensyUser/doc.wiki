@@ -1,4 +1,4 @@
-All 3.x and 4.x Teensy can do a reset via software:
+All 3.x and 4.x Teensies can do a reset in software:
 
 ```
 SCB_AIRCR = 0x05FA0004;
