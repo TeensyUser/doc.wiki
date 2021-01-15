@@ -9,3 +9,7 @@ Similar to reset, but starts the bootlader:
 ```
 asm volatile ("BKPT 254");
 ```
+
+For using the Power-Pin on the Teensy 4 you can use this library:
+
+[https://github.com/TeensyUser/doc/wiki/Teensy-Libraries#teensy-4041-power-button-support](https://github.com/TeensyUser/doc/wiki/Teensy-Libraries#teensy-4041-power-button-support)
