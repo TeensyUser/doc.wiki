@@ -51,6 +51,11 @@
     <li>[[Why do I need to press the program button to upload]]</li>
   </ul>
 </details>
+<summary>Uploading Firmware</summary>
+  <ul>
+    <li>[[Reset]]</li> 
+  </ul>
+</details>
 <details>
 <summary>Miscellaneous</summary>
   <ul>
