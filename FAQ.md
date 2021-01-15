@@ -52,7 +52,7 @@
   </ul>
 </details>
 <details>
-<summary>Uploading Firmware</summary>
+<summary>Reset</summary>
   <ul>
     <li>[[Reset]]</li> 
   </ul>
