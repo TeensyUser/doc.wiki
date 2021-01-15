@@ -53,7 +53,7 @@ If you have a DIY Teensy and want to assign serial numbers during production, th
 At startup, teensyduino reads the serial number from a one time programmable
 section of the flash memory. Of course, in a DIY Teensy this section is not programmed and you can write your own serial number into it.
 
-Here code writing a number to the one time programmable section. The code was tested for a DIY T3.2 (i.e. a MK20DX256 processor)
+Here code writing a number to the one time programmable section. The code was tested for a DIY T3.2 (https://github.com/luni64/MicroMod_3.2)
 ```c++
 include "Arduino.h"
 
