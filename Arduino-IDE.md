@@ -36,6 +36,10 @@ Additionally using [both on the 'Sketch' menu] 'Ctrl + Alt + S' will 'Export a c
 To maintain one or more installs without using the executable installer the 'ZIP' file can be downloaded and extracted to any folder.  In that folder is 'arduino.exe' that will start the IDE. To install TeensyDuino - point to that folder. 
 
 Downloading the Teensyduino installer will usually place the file `TeensyduinoInstall.exe` into the download folder. Windows won't let you execute this without admin rights. Just rename `TeensyduinoInstall.exe` to something not containing 'install' (e.g. `tdi.exe`) and move it out of the download folder. Voilà, it now installs without admin rights. Seems to be quite easy to outsmart Windows :-)
+### Arduino IDE extensions/plugins
+A Arduino IDE extension is not a standalone tool, instead it can sometimes extend the functionality of the IDE.
+Here is the forum thread, until there is a separate page.
+https://forum.pjrc.com/threads/65798-Arduino-IDE-extensions-plugins
 
 ### Please add more info
 * 2+2=4
