@@ -2,6 +2,7 @@ All 3.x and 4.x Teensies can do a reset in software:
 
 ```
 SCB_AIRCR = 0x05FA0004;
+asm volatile ("dsb");
 ```
 
 Similar to reset, but starts the bootlader:
