@@ -2,7 +2,7 @@ Hardware tested with Teensy
 
 | Teensy | Hardware | Input | Output | Channels |   |
 | --- | --- | --- | --- | --- | --- |
-| LC, 3.x, 4.x | PT8211 |   | PT8211 | 2 out |   |
+| LC, 3.x, 4.x | PT8211, TM8211(clone?) |   | PT8211 | 2 out |   |
 | LC, 3.x, 4.x | TDA1543 |   | I2S | 2 out |   |
 | 3.x, 4.x | SGTL-5000 (Audio Board) | I2S | I2S | 2 in, 2 out | max two shields |
 | LC | SGTL-5000 (Audio Board) | I2Sslave | I2Sslave | 2 in, 2 out |   |
