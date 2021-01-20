@@ -22,7 +22,7 @@ Hardware tested with Teensy
 | 3.x | Inbuilt DAC |   |   | 2 out |   |
 | 3.x | Inbuilt ADC |   |   | 2 in |   |
 | 4.x | Inbuilt ADC |   |   | 1 in, experimental |   |
-| 3.x, 4.x | [Microphone SPH0645 (MEMS)](https://forum.pjrc.com/threads/60599?p=238070&viewfull=1#post238070) |   | PDM |   |   |
+| 3.x, 4.x | [Microphone SPH0645 (MEMS)](https://forum.pjrc.com/threads/60599?p=238070&viewfull=1#post238070) |   | I2S |   |   |
 | 3.x, 4.x | Microphone INMP441 |   | I2S |   |   |
 | 3.x, 4.x | Microphone IMP34DT01-M |   | PDM |   |   |
 
