@@ -13,6 +13,7 @@ Hardware tested with Teensy
 | 3.x, 4.x | CS42448 | TDM | TDM | 6 in, 8 out |   |
 | 3.x, 4.x | TLV320AIC3110 | I2S | I2s | 2 in, 2 out |   |
 | 3.x, 4.x | UDA1334A |   | I2S | 2 out |   |
+|   | other: |   |   |   |   |
 | 3.x, 4.x |   |   | S/PDIF | 2 out |   |
 | 4.x |   | S/PDIF |   | 2 in |   |
 
