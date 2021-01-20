@@ -10,3 +10,5 @@
 | 3.x, 4.x | WM8731, WM8731m | I2S | I2S |   |   |
 | 3.x, 4.x | CS42448 | TDM | TDM | 6 in, 8 out |   |
 | 3.x, 4.x | TLV320AIC3110 | I2S | I2s | 2 in, 2 out |   |
+
+Some interfaces exist twice. I.e. you can connect 2pcs PT8211 on Teensy 4.x
