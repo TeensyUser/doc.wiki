@@ -19,7 +19,8 @@ Hardware tested with Teensy
 | 4.x |   | S/PDIF |   | 2 in |   |
 | 4.x |   |   | MQS | 2 out |   |
 | 3.x | Inbuilt DAC |   |   | 2 out |   |
-| 3.x, 4.x | Inbuilt ADC |   |   | 2 in (4.x: 1 channel, experimental) |   |
+| 3.x | Inbuilt ADC |   |   | 2 in  |   |
+| 4.x | Inbuilt ADC |   |   | 1 in, experimental |   |
 
 LC: Teensyduino 1.54 needed (not released yet)
 
