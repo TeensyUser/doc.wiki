@@ -1,3 +1,5 @@
+Hardware tested with Teensy
+
 | Teensy | Hardware | Input | Output | Channels |   |
 | --- | --- | --- | --- | --- | --- |
 | LC, 3.x, 4.x | PT8211 |   | PT8211 | 2 out |   |
