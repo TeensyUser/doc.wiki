@@ -14,3 +14,5 @@ Hardware tested with Teensy
 | 3.x, 4.x | TLV320AIC3110 | I2S | I2s | 2 in, 2 out |   |
 
 Some interfaces exist twice. I.e. you can connect 2pcs PT8211 on Teensy 4.x
+
+See https://www.pjrc.com/teensy/gui/
