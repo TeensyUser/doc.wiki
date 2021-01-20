@@ -69,6 +69,7 @@
      <li>[[Audio Library internals]]</li>
      <li><a href="https://github.com/TeensyUser/doc/wiki/FAQ#sd-card">FAQ: SD Card</a></li>
      <li>[[USB Audio]]</li>
+     <li>[[Audio Library Hardware]]</li>
      <li>[[Audio WAV Files]]</li>    
      <li>[[Audio Examples]]</li>
      <li>[[Flash Memory]]</li>
