@@ -14,13 +14,15 @@ Hardware tested with Teensy
 | 3.x, 4.x | TLV320AIC3110 | I2S | I2s | 2 in, 2 out |   |
 | 3.x, 4.x | UDA1334A |   | I2S | 2 out |   |
 | 3.x, 4.x | MAX98357 |   | I2S | 2 (combined to mono) |   |
+| 3.x, 4.x | [ADAU1966A](https://oshpark.com/shared_projects/O7iqdcLr) |   | TDM | 16 out |   |
 |   | other: |   |   |   |   |
 | 3.x, 4.x |   |   | S/PDIF | 2 out |   |
 | 4.x |   | S/PDIF |   | 2 in |   |
 | 4.x |   |   | MQS | 2 out |   |
 | 3.x | Inbuilt DAC |   |   | 2 out |   |
-| 3.x | Inbuilt ADC |   |   | 2 in  |   |
+| 3.x | Inbuilt ADC |   |   | 2 in |   |
 | 4.x | Inbuilt ADC |   |   | 1 in, experimental |   |
+| 3.x, 4.x | [Microphone SPH0645 (MEMS)](https://forum.pjrc.com/threads/60599?p=238070&viewfull=1#post238070) |   |   |   |   |
 
 LC: Teensyduino 1.54 needed (not released yet)
 
