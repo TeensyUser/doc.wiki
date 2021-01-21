@@ -21,10 +21,6 @@ On the Teensy 3.x models, there is no _official_ way to change the Sampling freq
 
 Teensy 4: As with the AUDIO\_BLOCK\_SAMPLES it is possible to either edit the #define or add it to your IDE (Again, not possible with Arduino-IDE). The outputs will use automatically use the new frequency .
 
-Teensy 3 has the frequency hardcoded to the outputs. It uses 44113Hz. The reason for that is, that there is no hardware-setting  for the analog in- and outputs that allows exactly 44100. As all in- and outs need to be in sync, 44113Hz is used for I2S, too. There is a [forum thread](https://forum.pjrc.com/threads/38753-Discussion-about-a-simple-way-to-change-the-sample-rate) however, that shows a way to modify the frequency on Teensy 3.x, too.
+Teensy 3 has the frequency hardcoded to the outputs. It uses 44117Hz. The reason for that is, that there is no hardware-setting  for the analog in- and outputs that allows exactly 44100. As all in- and outs need to be in sync, 44117Hz is used for I2S, too. There is a [forum thread](https://forum.pjrc.com/threads/38753-Discussion-about-a-simple-way-to-change-the-sample-rate) however, that shows a way to modify the frequency on Teensy 3.x, too.
 
 In case anyone wonders why AUDIO\_SAMPLERATE\_EXACT exists: This exists only for historical reasons. Some parts use AUDIO\_SAMPLERATE\_EXACT, others AUDIO\_SAMPLE\_RATE. So it is important that [both have the same value](https://github.com/PaulStoffregen/cores/blob/master/teensy4/AudioStream.h#L61).
-
-_...to be continued.._
-
-_WIP_
