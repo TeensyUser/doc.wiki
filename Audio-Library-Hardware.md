@@ -25,7 +25,8 @@ Hardware tested with Teensy
 | 4.x | Inbuilt ADC |   |   | 1 in | experimental |
 | 3.x, 4.x | [Microphone SPH0645 (MEMS)](https://forum.pjrc.com/threads/60599?p=238070&viewfull=1#post238070) |   | I2S |   |   |
 | 3.x, 4.x | Microphone INMP441 |   | I2S |   |   |
-| 3.x, 4.x | Microphone IMP34DT01-M |   | PDM |   |   |
+| 3.x, 4.x | Microphone IMP34DT01-M |   | PDM |   |   |
+| 3.x, 4.x | Microphone ICS 43434 |   | I2S |   | up to 4   |
 
 LC: Teensyduino 1.54 needed (not released yet)
 
