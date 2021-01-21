@@ -12,7 +12,7 @@ Hardware tested with Teensy
 | 3.x, 4x. | AK4558 | I2S | I2S |   |   |
 | 3.x, 4.x | WM8731, WM8731m | I2S | I2S |   |   |
 | 3.x, 4.x | CS42448 | TDM | TDM | 6 in, 8 out | [(3.x Board)](https://oshpark.com/shared_projects/2Yj6rFaW) [(4.x Board)](https://oshpark.com/shared_projects/gVFy0fWQ) 
-| 3.x, 4.x | TLV320AIC3110 | I2S | I2s | 2 in, 2 out |   |
+| 3.x, 4.x | TLV320AIC3110 | I2S | I2s | 1 in, 2 out |   |
 | 3.x, 4.x | UDA1334A |   | I2S | 2 out |   |
 | 3.x, 4.x | MAX98357 |   | I2S | 2 (combined to mono) |   |
 | 3.x, 4.x | [ADAU1966A](https://oshpark.com/shared_projects/O7iqdcLr) |   | TDM | 16 out |   |
