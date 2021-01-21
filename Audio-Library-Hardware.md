@@ -6,7 +6,7 @@ Hardware tested with Teensy
 | LC, 3.x, 4.x | TDA1543 |   | I2S | 2 out |   |
 | 3.x | [SGTL-5000 (Audio Board)](https://www.pjrc.com/store/teensy3_audio.html) REV A,B,C | I2S | I2S | 2 in, 2 out | max two shields |
 | 4.x | SGTL-5000 (Audio Board) REV D | I2S | I2S | 2 in, 2 out | max two shields |
-| LC | SGTL-5000 (Audio Board) | I2Sslave | I2Sslave | 2 in, 2 out |   |
+| LC | SGTL-5000 (Audio Board) REV A,B,C | I2Sslave | I2Sslave | 2 in, 2 out |   |
 | LC, 3.x, 4.x | PCM5102, PCM5102A [(link)](https://e2e.ti.com/support/audio/f/6/t/952100) |   | I2S | 2 out |   |
 | LC, 3.x, 4.x | [PCM1802 (hint)](https://www.pjrc.com/pcm1802-breakout-board-needs-hack/), PCM1808 | I2S |   | 2 in |   |
 | 3.x, 4x. | AK4558 | I2S | I2S |   |   |
