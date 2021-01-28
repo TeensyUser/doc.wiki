@@ -24,3 +24,7 @@
   - Good quality, fast, but expensive
   - Provide stencils and front panels
   - [3D-MID](https://uk.beta-layout.com/3d-mid/)
+- **EURO Circuits** (https://www.eurocircuits.com/)
+  - Good quality, fast, but expensive
+  - Do assembly as well
+  - Manufacturing and assembly in Europe
