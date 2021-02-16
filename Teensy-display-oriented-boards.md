@@ -1,6 +1,6 @@
 These boards primarily add various display elements to a Teensy:
 - Gamedunio3 board
-- - [Teensy 3.6, Teensy 4.1, and Feather Gamedunio3 shield](https://github.com/AnthonyDiGirolamo/teensy-display-shield)
+- - [Teensy 3.6, Teensy 4.1, and Feather Gamedunio3 shield by Anthony DiGirolamo](https://github.com/AnthonyDiGirolamo/teensy-display-shield)
 
 - SmartMatrix RGB display boards
 - - [Teensy shield information](http://docs.pixelmatix.com/SmartMatrix/shieldref.html)
