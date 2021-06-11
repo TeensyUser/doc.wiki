@@ -34,7 +34,7 @@ You need to select *I2S* and then edit the code afterwards.
 AudioSynthToneSweep	tonesweep;		//xy=99,198
 AudioMixer4		mixer2;			//xy=280,253
 AudioMixer4		mixer1;			//xy=280,175
-AudioOutputMqs		mqs;			//xy=452,189
+AudioOutputMQS		mqs;			//xy=452,189
 
 AudioConnection		patchCord1 (tonesweep, 0, mixer1, 0);
 AudioConnection		patchCord2 (tonesweep, 0, mixer2, 0);
