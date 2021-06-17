@@ -36,8 +36,8 @@ void loop()
 Receiving data on the PC is nearly as easy as sending it from the Teensy. However, it is important to understand that RAWHID exposes two HID interfaces, the first one is the actual RAWHID, the second one is a SEREMU interface. Operating systems (*at least Win10, what about LINUX?*) generate a dedicated HID device for each HID interface a device provides. Thus, if you plug in the Teeny two HID devices, one RAWHID and one SEREMU device will appear.
 
 You can distinguish them by having a look at their usagepage and usages:
-- RAWHID: usage = 0xFFAB, usage page: 0x0200
-- SEREMU: usage = 0xFFC9, usage page: 0x0004
+- RAWHID: usage page = 0xFFAB, usage: 0x0200
+- SEREMU: usage page = 0xFFC9, usage: 0x0004
 
 The following Win10 (dotNet, c#) example shows how to read in those packages. It uses [Mike ò Brians hidlibrary](https://www.nuget.org/packages/hidlibrary/3.3.24) to talk to the HID devices. The application looks for devices with the correct VID/PID and identifies the correct one by checking its usage identifier. If it finds the correct device it waits for HID Reports from the Teensy and prints out the first byte of the received report on the console.
 
