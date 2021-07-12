@@ -1,1 +1,1 @@
-stub
+Teensy as delivered doesn't currently support JTAG / SWD debugging
