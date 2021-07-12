@@ -36,6 +36,6 @@ In the event of a found CrashReport the persistent ( while powered ) nature of t
 
 `DMAMEM byte myWarmRam[13]; // This array will be in RAM2 and present with prior values on restart.`
 When allocated this way it will reside at a specific location between restarts, and this memory is not zero initialized or otherwise overwritten - unless new code upload has it moved during the build.
-`// As long as the cache was flushed to physical RAM before the Crash`
-`arm_dcache_flush(myWarmRam, sizeof(myWarmRam));`
+
+`arm_dcache_flush(myWarmRam, sizeof(myWarmRam)); // As long as the cache was flushed to physical RAM before the Crash`
 
