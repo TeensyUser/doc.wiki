@@ -106,6 +106,15 @@
 </details>
 
 <details>
+  <summary>Debugging</summary>
+  <ul>
+     <li> [[The Watchdog timer]]</li>
+     <li> [[The fault handler on Teensy 4]]</li>
+     <li> [[JTAG / SWD debugging]]</li>
+  </ul>
+</details>
+
+<details>
   <summary>Electronics</summary>
   <ul>
      <li> [[ECAD]]</li>
