@@ -13,7 +13,7 @@ When allocated this way it will reside at a specific location between restarts, 
 
 ***
 
-`arm_dcache_flush(myWarmRam, sizeof(myWarmRam)); // In the watchdog expired restart code having the cache flushed to physical RAM requires`
+`arm_dcache_flush(myWarmRam, sizeof(myWarmRam)); // In the watchdog expired restart code having the cache flushed to physical RAM`
 
 If the code restarts without the cache flushed, RAM won't hold the most recent values.
 
