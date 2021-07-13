@@ -3,7 +3,7 @@
 
 ## China
 - **ALLPCB** (https://www.allpcb.com/)
-  - Every month one order for free (incl shipping)  ≤0.015㎡
+  - Every month one order for free (incl shipping) up to 4 layers  ≤0.015㎡
   - Assembly services
 - **JLCPCB** (https://jlcpcb.com/)
   - like Seeed, 2$ / 5 pcs
