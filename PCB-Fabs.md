@@ -2,6 +2,9 @@
 - **PCB Shopper** (https://pcbshopper.com/) will take your board specifications and give you cost estimates for a large number of Fab houses including shipping costs and time estimates.
 
 ## China
+- **ALLPCB** (https://www.allpcb.com/)
+  - Every month one order for free (incl shipping)  ≤0.015㎡
+  - Assembly services
 - **JLCPCB** (https://jlcpcb.com/)
   - like Seeed, 2$ / 5 pcs
   - Hong Kong based. DHL shipping to USA is fast and relative inexpensive.
