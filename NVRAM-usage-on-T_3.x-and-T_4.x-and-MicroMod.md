@@ -1,4 +1,8 @@
-The code below shows using battery backed RAM provided while power is present or if an RTC cell is powering while off:
+The code below shows using battery backed RAM provided while power is present or if an RTC cell is powering while off.
+
+This can hold info for debugging on restart, or state info or counter value from prior execution.
+
+Also shows program controlled RESET of Teensy or entering Bootloader.
 
 ```cpp
 // Accessing as 4 32 bit DWORDS of NVRAM backed data on 1062 MCU
