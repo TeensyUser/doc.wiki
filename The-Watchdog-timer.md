@@ -7,13 +7,17 @@ Shows another manually created WDOG created on Teensy 4.x and also notes how the
 
 ***
 
-`DMAMEM byte myWarmRam[13]; // This array will be in RAM2 and present with prior values on restart.`
+```cpp
+DMAMEM byte myWarmRam[13]; // This array will be in RAM2 and present with prior values on restart.
+```
 
 When allocated this way it will reside at a specific location between restarts, and this memory is not zero initialized or otherwise overwritten - unless new code upload has it moved during the build.
 
 ***
 
-`arm_dcache_flush(myWarmRam, sizeof(myWarmRam)); // In the watchdog expired restart code having the cache flushed to physical RAM`
+```cpp
+arm_dcache_flush(myWarmRam, sizeof(myWarmRam)); // In the watchdog expired restart code having the cache flushed to physical RAM
+```
 
 If the code restarts without the cache flushed, RAM won't hold the most recent values.
 
