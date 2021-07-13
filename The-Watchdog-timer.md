@@ -18,3 +18,5 @@ When allocated this way it will reside at a specific location between restarts, 
 If the code restarts without the cache flushed, RAM won't hold the most recent values.
 
 
+A working example of this posted here : [watchdog3_demo.ino  with DMA Storage and recall](https://forum.pjrc.com/threads/67649-Non-volatile-data-for-debugging-RTWDOG-reset?p=283532&viewfull=1#post283532)
+
