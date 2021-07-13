@@ -106,11 +106,12 @@
 </details>
 
 <details>
-  <summary>Debugging</summary>
+  <summary>Debugging and NVRAM</summary>
   <ul>
      <li> [[The Watchdog timer]]</li>
      <li> [[The fault handler on Teensy 4]]</li>
      <li> [[JTAG / SWD debugging]]</li>
+     <li> [[NVRAM-usage-on-T_3.x-and-T_4.x-and-MicroMod]]</li>
   </ul>
 </details>
 
