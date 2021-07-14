@@ -110,8 +110,7 @@
   <ul>
      <li> [[The Watchdog timer]]</li>
      <li> [[The fault handler on Teensy 4]]</li>
-     <li> [[JTAG / SWD debugging]]</li>
-     <li> [[NVRAM-usage-on-T_3.x-and-T_4.x-and-MicroMod]]</li>
+     <li> [[JTAG / SWD debugging]]</li>   
   </ul>
 </details>
 
@@ -143,11 +142,9 @@
     <li>[[C-Gibberish]]</li>
     <li>[[Fun with modern Cpp]]</li>
     <li>[[GCC]]</li></li>
-    <li>[[Hooking into Yield]]</li>
-    <li>[[Timers and delays]]</li>
-    <li>[[Interrupts]]</li>
-    <li>[[Using the cycle counter]]</li>
-    <li>[[Using the STL]]</li>
+    <li>[[Hooking into Yield]]</li>    
+    <li>[[Using the on-chip NVRAM | NVRAM-usage-on-T_3.x-and-T_4.x-and-MicroMod]]</li>
+    <li>[[Using the cycle counter]]</li>  
   </ul>
 </details>
 
