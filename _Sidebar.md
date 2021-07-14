@@ -106,8 +106,9 @@
 </details>
 
 <details>
-  <summary>Debugging and NVRAM</summary>
+  <summary>Debugging</summary>
   <ul>
+     <li> [[Debugging with an LA]]</li>
      <li> [[The Watchdog timer]]</li>
      <li> [[The fault handler on Teensy 4]]</li>
      <li> [[JTAG / SWD debugging]]</li>   
