@@ -130,4 +130,9 @@ toolchain
 ```
 
 ### PlatformIO
-Any info anybody?
+You can easily switch the version of the toolchain that PlatformIO uses to build.
+Edit your platformio.ini and add the following to the [env] section:
+`platform_packages =
+   toolchain-gccarmnoneeabi @ =1.70201.0
+`
+Obviously you can specify whatever version you want to try using [PlatformIO semantic version syntax](https://devhints.io/semver)
