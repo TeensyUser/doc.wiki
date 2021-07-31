@@ -70,6 +70,8 @@ namespace receiver
 
 The following example demonstrates sending RAWHID reports from a PC to a Teensy. Instead of sending a boring incrementing number, this time we send a random advice slip from adviceslip.com to the Teensy.
 
+**C-Sharp**
+
 ```c#
 using HidLibrary;
 using System;
@@ -106,6 +108,29 @@ namespace hid
     }
 }
 ```
+**Python**
+```python
+import hid
+from urllib import request
+import json
+
+hidInterfaces = hid.enumerate()          # get all hid interfaces
+t_it = filter(lambda t:                  # filter by vid and usagepage/usage
+  t['vendor_id']  == 0x16c0 and
+  t['usage_page'] == 0xFFAB and
+  t['usage']      == 0x0200, hidInterfaces)
+
+rawHID_interface = next(t_it, None)      # 'firstOrDefault'
+
+if rawHID_interface != None:
+   teensy = hid.Device(path = rawHID_interface["path"])
+
+   for i in range(10):
+     jsonurl = request.urlopen("https://api.adviceslip.com/advice")
+     slip = '\0' + json.loads(jsonurl.read())['slip']['advice']  # the sent report must always start with \0
+     teensy.write(slip.encode()[:64])                            # rawHID report is 64 bytes long
+```
+
 
 The receiving code on the Teensy is as simple as this:
 
