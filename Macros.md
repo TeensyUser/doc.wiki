@@ -18,8 +18,8 @@
 *   NUM\_ANALOG\_INPUTS
 *   LED\_BUILTIN - default 13
 *   BUILTIN\_SDCARD - defined on boards with SD slot
-*   \[...\]  TODO  
-     
+*   ARM\_DWT\_CYCCNT - ARM cycle counter
+*   \[...\]  TODO
 
 Audio Library:
 
