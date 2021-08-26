@@ -16,6 +16,7 @@
 *   ARDUINO\_TEENSYMM - Teensy 4 MM
 *   NUM\_DIGITAL\_PINS
 *   NUM\_ANALOG\_INPUTS
+*   LED\_BUILTIN - default 13
 
 Audio Library:
 
