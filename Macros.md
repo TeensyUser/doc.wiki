@@ -2,7 +2,8 @@
 
 *   ARDUINO\_ARCH\_AVR - Avr Architecture / (all Teensy \< 3.0)
 *   TEENSYDUINO=Version - Is a Teensy + gives TD version
-*   KINETISL - Teensy LC KINETISK - All Teensy 3.x
+*   KINETISL - Teensy LC 
+*   KINETISK - All Teensy 3.x
 *   \_\_MK20DX128\_\_ - Teensy 3.0
 *   \_\_MK20DX256\_\_ - Teensy 3.1, 3.2
 *   \_\_MK64FX512\_\_ - Teensy 3.5
