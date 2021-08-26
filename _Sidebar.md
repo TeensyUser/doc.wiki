@@ -11,6 +11,7 @@
     <li>[[Teensy Vendors|Vendors]]</li>
     <li>[[Teensy Shields and Breakout Boards]]</li>
     <li>[[Teensy 4.0 design and usage notes]]</li>
+    <li>[[Predefined Macros|Macros]]
     <li>[[Memory Mapping]]
     <li>[[Flash Memory]]</li>
   </ul>
