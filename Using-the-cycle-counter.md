@@ -45,7 +45,7 @@ The table below shows the CPU frequency (standard setting), the counter period a
 | T3.0, T3.1, T3.2 |  96 MHz | 10.4 ns       |  44.7 s  |
 | T3.5             | 120 MHz | 8.33 ns       |  35.8 s  |
 | T3.6             | 180 MHz | 5.56 ns       |  23.9 s  |
-| T4.0, T4.1       | 600 MHz | 1.67 ns       |  7.16 s  |
+| T4.0, T4.1, MM   | 600 MHz | 1.67 ns       |  7.16 s  |
 
 
 If you need longer overflow times you can easily extend the 32bit counter to 64bit as shown in the sketch below. Whenever you call cycles64() it first checks if an overflow happened since the last call. If there was an overflow it increments the upper 32bit of the 64 bit result. It then returns the logical OR of the upper 32bit and the cycle counter in the lower 32bit.
