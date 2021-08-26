@@ -14,7 +14,6 @@
 *   ARDUINO\_TEENSY40 - Teensy 4.0
 *   ARDUINO\_TEENSY41 - Teensy 4.1
 *   ARDUINO\_TEENSYMM - Teensy 4 MM
-
 *   NUM\_DIGITAL\_PINS
 *   NUM\_ANALOG\_INPUTS
 
