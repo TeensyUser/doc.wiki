@@ -17,9 +17,18 @@
 *   NUM\_DIGITAL\_PINS
 *   NUM\_ANALOG\_INPUTS
 *   LED\_BUILTIN - default 13
+*   BUILTIN\_SDCARD - defined on boards with SD slot
+*   \[...\]  TODO  
+     
 
 Audio Library:
 
 *   AUDIO\_BLOCK\_SAMPLES - default 128 (Teensy LC: 64) - Number of samples per audio block.
 *   AUDIO\_SAMPLE\_RATE\_EXACT - default 44.100f (T4), 44117.64706 (Teensy LC + Teensy 3.x)
 *   MAX\_AUDIO\_MEMORY
+
+USB Modes:
+
+*   USB\_SERIAL
+*   USB\_KEYBOARDONLY
+*   \[...\]  TODO
