@@ -10,7 +10,7 @@
 
 Since c++ 11 the language provides a standard way to handle clocks, time points
 and durations. The related classes and templates are declared in the header
-`<chorono>` and are part of the namespace `std::chrono`.
+`<chrono>` and are part of the namespace `std::chrono`.
 
 
 ### Durations
