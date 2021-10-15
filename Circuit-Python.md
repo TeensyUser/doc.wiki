@@ -13,25 +13,25 @@ After choosing the PythonCircuit-Hexfile
 The Teensy-loader says press button to manually enter Program Mode
 Press the button and the firmware-hex-file gets uploaded into the flash-memory of the Teensy 4.0
 Then there comes up a short message Reboot OK.
-After that you should here this typical sound of unplugging and plugging an USB-device and a new explorer-window
-of a drive named CIRCUITPY should popup
+After that you should hear this typical sound of unplugging and plugging an USB-device and a new explorer-window
+of a drive named CIRCUITPY should popup.
 
 ## Reset your Teensy 4.0 to factory settings:
 
 A Teensy 4.0 has a second µC that works as bootloader. This bootloader has a "reset-to-factory-settings"-feature.
 If you hold down the white button on the Teensy 4.0-Board for 15 seconds (**not** 13 seconds **nor** 17 seconds
 the bootloader will erase the complete flash-memory and store the Blink-OnBoard-LED program on it.
-If you release the white button after 15 seconds the tiny red LED turns on and after aproximately 20-30 seconds 
-the resetting has finished and the organge OnBoard-LED should start blink one second on/  one second off.
+If you release the white button after 15 seconds the tiny red LED turns on and after approximately 20-30 seconds 
+the resetting has finished and the orange OnBoard-LED should start blink one second on/  one second off.
 
 
 # the pythoncode must have the name code.py to get executed automatically
 
 Now programming your teensy 4.0 with python works this way:
-You can edit a pythonfile with whatever editor you like and save it on the CIRCUITPY-drive
+You can edit a python file with whatever editor you like and save it on the CIRCUITPY-drive
 The program shall be executed automatically it must have the filename **code.py**
 
-You can store other python-programs with other names but they don't get exectuted automatically
+You can store other python-programs with other names but they don't get executed automatically.
 
 So here is the "Hello World I link demo-code
 
