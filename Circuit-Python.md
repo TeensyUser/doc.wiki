@@ -10,7 +10,7 @@ TEENSY.EXE is a single file application, so there is no installer required. You 
 If you start the teensy-loader click on File - open Hexfile   choose the circuitPython-HEX-file downloaded like described above
 
 After choosing the PythonCircuit-Hexfile
-The Teensy-loader says press button to manually enter Program Mode
+The Teensy-loader says press button to manually enter Program Mode.
 Press the button and the firmware-hex-file gets uploaded into the flash-memory of the Teensy 4.0
 Then there comes up a short message Reboot OK.
 After that you should hear this typical sound of unplugging and plugging an USB-device and a new explorer-window
