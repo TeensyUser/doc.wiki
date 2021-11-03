@@ -1,6 +1,9 @@
 This library exists to show use of Teensy 4.x watchdog timers with examples:
 [Teensy 4 Watchdog library](https://github.com/tonton81/WDT_T4/)
 
+For Teensy 3.x (and 4.x?) there is this library:
+[Teensy 3 Watchdog library](https://github.com/janelia-arduino/Watchdog)
+
 This PJRC Forum post [https://forum.pjrc.com/threads/67649-Non-volatile-data-for-debugging-RTWDOG-reset?p=282962&viewfull=1#post282962](Non-volatile-data-for-debugging-RTWDOG)
 
 Shows another manually created WDOG created on Teensy 4.x and also notes how the persistent ( while powered ) nature of the RAM2/DMAMEM can retain data values in use before the watchdog restart can be present on restart after the watchdog time out.
