@@ -172,7 +172,7 @@ Now scanf and its variations will work.
 
 ### Include file
 
-Since the Arduino ecosystem is based on C++, include <cstdio> at the top of those files that need to use the stdio functions.
+Since the Arduino ecosystem is based on C++, include `<cstdio>` at the top of those files that need to use the stdio functions.
 
 ### Floating point in Newlib-nano
 
