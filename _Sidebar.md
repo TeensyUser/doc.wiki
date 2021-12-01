@@ -137,14 +137,15 @@
 </details>
 
 <details>
-<summary>Tips'n Tricks</summary>
+<summary>HowTo's</summary>
   <ul>    
     <li>[[Custom Serial Number]]</li>
     <li>[[Chip Temperature]]</li>
     <li>[[C-Gibberish]]</li>
     <li>[[Fun with modern Cpp]]</li>
     <li>[[GCC]]</li></li>
-    <li>[[Hooking into Yield]]</li>    
+    <li>[[Hooking into Yield]]</li> 
+    <li>[[How To - stdio (printf - scanf - stdout)]]/>
     <li>[[Using the on-chip NVRAM | NVRAM-usage-on-T_3.x-and-T_4.x-and-MicroMod]]</li>
     <li>[[Using the cycle counter]]</li>  
   </ul>
