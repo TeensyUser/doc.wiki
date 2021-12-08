@@ -23,4 +23,25 @@ Teensy 4: As with the AUDIO\_BLOCK\_SAMPLES it is possible to either edit the #d
 
 Teensy 3 has the frequency hardcoded to the outputs. It uses 44117Hz. The reason for that is, that there is no hardware-setting  for the analog in- and outputs that allows exactly 44100. As all in- and outs need to be in sync, 44117Hz is used for I2S, too. There is a [forum thread](https://forum.pjrc.com/threads/38753-Discussion-about-a-simple-way-to-change-the-sample-rate) however, that shows a way to modify the frequency on Teensy 3.x, too.
 
-In case anyone wonders why AUDIO\_SAMPLERATE\_EXACT exists: This exists only for historical reasons. Some parts use AUDIO\_SAMPLERATE\_EXACT, others AUDIO\_SAMPLE\_RATE. So it is important that [both have the same value](https://github.com/PaulStoffregen/cores/blob/master/teensy4/AudioStream.h#L61).
+Some parts use AUDIO\_SAMPLERATE\_EXACT, others AUDIO\_SAMPLE\_RATE. So it is important that [both have the same value](https://github.com/PaulStoffregen/cores/blob/master/teensy4/AudioStream.h#L61).
+
+##### Snippet to change the I2S frequency on T4.x / MicroMod:
+
+```
+#include <utility/imxrt_hw.h>
+
+[...]
+
+void setI2SFreq(int freq) {
+ int n1 = 4; //SAI prescaler 4 => (n1*n2) = multiple of 4
+ int n2 = 1 + (24000000 * 27) / (freq * 256 * n1);
+ double C = ((double)freq * 256 * n1 * n2) / 24000000;
+ int c0 = C;
+ int c2 = 10000;
+ int c1 = C * c2 - (c0 * c2);
+ set_audioClock(c0, c1, c2, true);
+ CCM_CS1CDR = (CCM_CS1CDR & ~(CCM_CS1CDR_SAI1_CLK_PRED_MASK | CCM_CS1CDR_SAI1_CLK_PODF_MASK))
+      | CCM_CS1CDR_SAI1_CLK_PRED(n1-1)
+      | CCM_CS1CDR_SAI1_CLK_PODF(n2-1);
+}
+```
