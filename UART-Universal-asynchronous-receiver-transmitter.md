@@ -3,6 +3,8 @@
 * [Arduino Serial](https://www.arduino.cc/reference/en/language/functions/communication/serial/)
 * [Teensy Serial](https://www.pjrc.com/teensy/td_uart.html) - PJRC Teensy notes (unfortunately not updated for Teensy 4.0)
 * [Teensy 4.0 CTS](https://forum.pjrc.com/threads/60448-Teensy-4-0-CTS-pins) - Post on Teensy 4.0 CTS pins
+* [Teensy 4.x baud rates](https://forum.pjrc.com/threads/69115-Baud-rate-error-for-Tennsy-4-x-at-230-400?p=296623&viewfull=1#post296623) - thread on Teensy 4 baud rates
+The   
 
 ## Information
 * **On ARM Teensy the UARTs are 3.3V**.  Note, Teensy LC, 3.0, 3.6, and 4.0 can be damaged if they are attached to a 5v system via a UART and the voltage is not converted to 3.3 volts.
@@ -63,7 +65,28 @@ These are used as Serial1 or Serial2 [ ... ] denoted on the Teensy Card as TX1/R
 * * Serial8: TX8 (35), RX7 (34), RTS8 (any), CTS8 (50).
 
 * Teensy LC, 3.1, 3.2, 3.5, and 3.6 have the first 3 serial ports on the same pins (Serial1 = 0/1, Serial2 = 9/10, Serial3 = 7/8).
-* Teensy 4.0 and 4.1 only have one serial port (Serial1) in the same location as the other Teensys.  Teensy 4.0/4.1 Serial2 (pins 7/8) is in the same location as the other Teensys Serial3.  The other serial ports are on different pins.  
+* Teensy 4.0 and 4.1 only have one serial port (Serial1) in the same location as the other Teensys.  Teensy 4.0/4.1 Serial2 (pins 7/8) is in the same location as the other Teensys Serial3.  The other serial ports are on different pins.
+
+* Teensy 4, 4.1, Micromod: Baud Rates, generated with sketch up on forum thread
+* *  baud: 4608000	Actual: 4800000	Error: -4.17	osr=5, div=1
+* *  baud: 2000000	Actual: 2000000	Error: 0.00	osr=12, div=1
+* *  baud: 1000000	Actual: 1000000	Error: 0.00	osr=24, div=1
+* *  baud: 921600	Actual: 923076	Error: -0.16	osr=26, div=1
+* *  baud: 500000	Actual: 500000	Error: 0.00	osr=24, div=2
+* *  baud: 460800	Actual: 461538	Error: -0.16	osr=26, div=2
+* *  baud: 250000	Actual: 250000	Error: 0.00	osr=32, div=3
+* *  baud: 230400	Actual: 230769	Error: -0.16	osr=26, div=4
+* *  baud: 115200	Actual: 115384	Error: -0.16	osr=26, div=8
+* *  baud: 57600	Actual: 57692	Error: -0.16	osr=26, div=16
+* *  baud: 38400	Actual: 38400	Error: 0.00	osr=25, div=25
+* *  baud: 31250	Actual: 31250	Error: 0.00	osr=32, div=24
+* *  baud: 19200	Actual: 19200	Error: 0.00	osr=25, div=50
+* *  baud: 9600	Actual: 9600	Error: 0.00	osr=25, div=100
+* *  baud: 4800	Actual: 4800	Error: 0.00	osr=25, div=200
+* *  baud: 2400	Actual: 2400	Error: 0.00	osr=25, div=400
+* *  baud: 1200	Actual: 1200	Error: 0.00	osr=32, div=625
+* *  baud: 300	Actual: 300	Error: 0.00	osr=32, div=2500
+
 
 ## Sample Teensy sketch
 Sample Teensy sketch to feed UART Serial1 or Serial2 out USB Serial for use like an FTDI converter:
