@@ -3,8 +3,7 @@
 * [Arduino Serial](https://www.arduino.cc/reference/en/language/functions/communication/serial/)
 * [Teensy Serial](https://www.pjrc.com/teensy/td_uart.html) - PJRC Teensy notes (unfortunately not updated for Teensy 4.0)
 * [Teensy 4.0 CTS](https://forum.pjrc.com/threads/60448-Teensy-4-0-CTS-pins) - Post on Teensy 4.0 CTS pins
-* [Teensy 4.x baud rates](https://forum.pjrc.com/threads/69115-Baud-rate-error-for-Tennsy-4-x-at-230-400?p=296623&viewfull=1#post296623) - thread on Teensy 4 baud rates
-The   
+* [Teensy 4.x baud rates](https://forum.pjrc.com/threads/69115-Baud-rate-error-for-Tennsy-4-x-at-230-400?p=296623&viewfull=1#post296623) - thread on Teensy 4.x baud rates
 
 ## Information
 * **On ARM Teensy the UARTs are 3.3V**.  Note, Teensy LC, 3.0, 3.6, and 4.0 can be damaged if they are attached to a 5v system via a UART and the voltage is not converted to 3.3 volts.
