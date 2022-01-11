@@ -11,6 +11,11 @@
 *   [TME](https://www.tme.eu/)
 *   [Watterott](https://shop.watterott.com/)
 
+## UK
+*   [CoolComponents](https://coolcomponents.co.uk/)
+*   [Pimoroni](https://shop.pimoroni.com/)
+*   [ThePiHut](https://thepihut.com/)
+
 ## South Africa
 
 *   [Micro Robotics](https://www.robotics.org.za/index.php?route=product/category&path=20_69)
