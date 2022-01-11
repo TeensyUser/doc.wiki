@@ -4,6 +4,6 @@ For Win10 applications there is [TeensySharp](https://github.com/luni64/TeensySh
 * Uploading of firmware (hex files) from within the user application.
 
 GitHub: https://github.com/luni64/TeensySharp   
-Nuget package: https://www.nuget.org/packages/lunoptics.TeensySharp/
+Nuget package: https://www.nuget.org/packages/lunOptics.libTeensySharp/
 
 [[Back to FAQ|FAQ]]
