@@ -2,6 +2,8 @@
 
 *   [ElectroSeed](https://www.electroseed.fr/shop/index.php?cPath=31_5&sort=3a&filter_id=9)
 
+
+
 ## Germany:
 
 *   [Antratek](https://www.antratek.de/teensy-4-0)
@@ -10,6 +12,14 @@
 *   [Reichelt](https://www.reichelt.de/)
 *   [TME](https://www.tme.eu/)
 *   [Watterott](https://shop.watterott.com/)
+*   [BerryBase](https://www.berrybase.de/)
+
+## Italy
+*   [Robot Italy](https://www.robot-italy.com/it/)
+
+## Netherlands
+*   [TinyTronics](https://www.tinytronics.nl/shop/en)
+*   [Opencircuit](https://opencircuit.shop/)
 
 ## UK
 *   [CoolComponents](https://coolcomponents.co.uk/)
