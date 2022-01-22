@@ -17,20 +17,20 @@ The Teensy core defines these as weak functions, so you can override them by def
 
 ## Output
 
-Since the lowest level of output in Arduino-land is the Print class, we use a pointer to an instance of one of these to define where output goes. Let's call it stdPrint and assign it to point to Serial. We could actually let it point to anything that implements Print: serial ports, network streams, files, etc.
+Since the lowest level of output in Arduino-land is the `Print` class, we use a pointer to an instance of one of these to define where output goes. Let's call it `stdPrint` and assign it to point to `Serial`. We could actually let it point to anything that implements `Print`: serial ports, network streams, files, etc.
 
 ```c++
 Print *stdPrint = &Serial;
 ```
 
-Next, define `_write()` somewhere in your project:
+Next, define `_write()` somewhere in your project (and include `<unistd.h>` at the top of that file for `STDOUT_FILENO` and `STDERR_FILENO` definitions):
 
 ```c++
 int _write(int file, const void *buf, size_t len) {
   Print *out;
 
   // Send both stdout and stderr to stdPrint
-  if (file == stdout->_file || file == stderr->_file) {
+  if (file == STDOUT_FILENO || file == STDERR_FILENO) {
     out = stdPrint;
   } else {
     out = (Print *)file;
@@ -47,8 +47,8 @@ int _write(int file, const void *buf, size_t len) {
 
 You'll notice a few things in the code:
 
-We use knowledge of Newlib's FILE structure to compare the passed-in file descriptor to the descriptors for the standard output streams. We've chosen here to send both stdout and stderr to stdPrint.
-The second half of that if statement casts the file descriptor to a pointer to Print because that's how Teensy's core implements `Print::printf()`. The pointer to the current instance of Print is cast to an int and then passed to Newlib's output functions. This goes for anything that extends from Print, including serial ports, network clients, etc. 
+We use knowledge of Newlib's `FILE` structure to compare the passed-in file descriptor to the descriptors for the standard output streams. We've chosen here to send both `stdout` and `stderr` to `stdPrint`.
+The second half of that if statement casts the file descriptor to a pointer to `Print` because that's how Teensy's core implements `Print::printf()`. The pointer to the current instance of `Print` is cast to an int and then passed to Newlib's output functions. This goes for anything that extends from `Print`, including serial ports, network clients, etc. 
 If the output goes nowhere, i.e. `stdPrint` is `nullptr` or the file descriptor is zero, then we consider as if all the output has been written by returning the length. Otherwise, we trust those variables and call the instance's write() function.
 
 For errors or invalid state (for example, an invalid file descriptor), you can set errno to the desired error code and return -1.
@@ -61,7 +61,7 @@ The lowest level of input in Arduino-land is the `Stream` class. It derives from
 
 Note that we could use this same variable for output, because a `Stream` is also a `Print`, merging it with `stdPrint`.
 
-Taking a similar approach as for output, let's define a `_read()` function:
+Taking a similar approach as for output, let's define a `_read()` function (and include `<unistd.h>` at the top of that file for the `STDIN_FILENO` definition):
 
 ```c++
 Stream *stdStream = &Serial;
@@ -69,7 +69,7 @@ Stream *stdStream = &Serial;
 int _read(int file, void *buf, size_t len) {
   Stream *in;
 
-  if (file == stdin->_file) {
+  if (file == STDIN_FILENO) {
     in = stdStream;
   } else {
     in = (Stream *)file;
@@ -112,7 +112,7 @@ It is common to want blocking behaviour for line-based input. However, different
 int _read(int file, void *buf, size_t len) {
   Stream *in;
 
-  if (file == stdin->_file) {
+  if (file == STDIN_FILENO) {
     in = stdStream;
   } else {
     in = (Stream *)file;
@@ -176,7 +176,7 @@ Since the Arduino ecosystem is based on C++, include `<cstdio>` at the top of th
 
 ### Floating point in Newlib-nano
 
-Some boards by default (or you've compiled it in by choice) use an alternative, smaller, library called Newlib-nano. For example, Teensy LC uses this by default. Floating point is not enabled in this version of the library. To enable floating point for the printf family of functions, add this to setup():
+Some boards by default (or you've compiled it in by choice) use an alternative, smaller, library called Newlib-nano. For example, Teensy LC uses this by default. Floating point is not enabled in this version of the library. To enable floating point for the `printf` family of functions, add this to `setup()`:
 
 ```c++
 asm(".global _printf_float");
@@ -186,9 +186,9 @@ To enable floats for the scanf family of functions, add this:
 asm(".global _scanf_float");
 ```
 
-### The printf gotcha
+### The `printf` gotcha
 
-You may encounter calls to printf that just don't seem to work; they don't show output, say on the serial port. I encountered this when debugging the QNEthernet client code. The key point is to recognize which printf is being called. Because I was calling it from within a class that implemented its own printf (in my case because the class ultimately derived from Print), the call needed to be qualified with a namespace. Once the call was changed to std::printf() (and <cstdio> was imported), the debug printing worked.
+You may encounter calls to `printf` that just don't seem to work; they don't show output, say on the serial port. I encountered this when debugging the _QNEthernet_ client code. The key point is to recognize which `printf` is being called. Because I was calling it from within a class that implemented its own `printf` (in my case because the class ultimately derived from `Print`), the call needed to be qualified with a namespace. Once the call was changed to `std::printf()` (and `<cstdio>` was imported), the debug printing worked.
 
 
 ## References
