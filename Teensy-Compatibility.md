@@ -1,12 +1,12 @@
 # Teensy Compatibility
-While there are differences between the various ARM (_LC_, _3.0_, _3.1_, _3.2_, _3.5_, _3.6_, _4.0_, and _4.1_) Teensys there is also a lot of commonality.  This commonality can allow you to lay out a basic breadboard or prototype board, and move between different Teensys, and basic sketches would continue to work.
+While there are differences between the various ARM (_LC_, _3.0_, _3.1_, _3.2_, _3.5_, _3.6_, _4.0_, and _4.1_) Teensys there is also a lot of commonality.  This commonality can allow you to lay out a basic breadboard or prototype board, and move between different Teensys, and basic sketches would continue to work.  Note, this document does not cover the Teensy MicroMod processor that Sparkfun sells, since that uses a different infrastructure than the DIP layout.
 
 The areas where ARM Teensys are compatible are:
 * All ARM Teensys use 3.3 volts as their native voltage.  Some Teensys (LC, 3.0, 3.6, 4.0, and 4.1) can be damaged if they get more than 3.3 volts on any pin, while other Teensys (3.1, 3.2, and 3.5) will tolerate 5 volt input for the digital pins (the analog only pins and the reset, program pins cannot tolerate anything more than 3.3 volts).  To be compatible, no Teensy pin except for VIN and VUSB must ever get more than 3.3 volts;
 * The first 28 pins are laid out in a 2x14 grid, with the Teensy being 0.7" wide;
 * All ARM Teensys use a micro-USB connector;
 * The main **Ground** (next to pin 0), **VIN**, and **3.3v** pins are in the same location;
-* The analog ground pin (between the **VIN** and **3.3v** pins) in the Teensy 3.0, 3.1, 3.2, 3.5, and 3.6 is in the same location as the secondary ground pin in the Teensy LC and 4.0.  Thus you should use this ground pin for the analog pins;
+* The analog ground pin (between the **VIN** and **3.3v** pins) in the Teensy 3.0, 3.1, 3.2, 3.5, and 3.6 is in the same location as the secondary ground pin in the Teensy LC, 4.0, and 4.1.  Thus you should use this ground pin for the analog pins;
 * The inner pin **VUSB** that gives the USB voltage is in the same spot in all Teensys;
 * All Teensys have a solder pad that normally connects **VIN** and **VUSB** to power the Teensy, but you can cut the solder pad if you want to separate the USB from the normal power pin;
 * Pins 0/1 are connected to the first serial port (_Serial1_);
