@@ -17,3 +17,5 @@ The areas where ARM Teensys are compatible are:
 * Pins 18/19 are the first I2C port (**SDA**, **SCL**).  See the [[I2C]] page for more details about the I2C pins;
 * Analog inputs can be done on pins 14-23.  These pins have the alternate names of **A0**..**A9**;
 * Pins 3, 4, 6, 22, and 23 are the common _PWM_ (pulse-width modulation) pins across all Teensys.
+
+Note, the audio shield uses different pins for the I2S sub-system on the Teensy 3.2, 3.5 and 3.6 micro-processors compared to the Teensy 4.0 and 4.1 microprocessors.  You want to use audio shield revision A, B, or C on the Teensy 3.2, 3.5, and 3.6 microprocessors, and you want to use audio shield revision D on the Teensy 4.0 and 4.1 microprocessors.  In addition to different I2S pins, the audio shield on the Teensy 3.x needs to remap some of the SPI pins.  The Teensy 4.0 and 4.1 cannot support this re-mapping.
