@@ -17,6 +17,8 @@ The areas where ARM Teensys are compatible are:
 * Pins 18/19 are the first I2C port (**SDA**, **SCL**).  See the [[I2C]] page for more details about the I2C pins;
 * Analog inputs can be done on pins 14-23.  These pins have the alternate names of **A0**..**A9**;
 * Pins 3, 4, 6, 22, and 23 are the common _PWM_ (pulse-width modulation) pins across all Teensys.
+* The 1.4" Teensys (LC, 3.2, and 4.0) have a back row of 5 special pins.  The 2.4" Teensys (3.5, 3.6, and 4.1) have a similar row just before the micro SD card reader, but it is not in the same location as the 1.4" Teensys.  3 of the 5 pins are common between all Teensys (program, ground, and 3.3v power). 
+* The Teensy 3.2 has a single digital to analog (DAC) pin in the back row of pins (A14).  The DAC can be used to make sounds if you hook it up to an amplifier and a speaker.  The Teensy LC has a DAC in the same location, but it is named A12 instead of A14.  The Teensy 3.5 and 3.6 have two DACs (A21 and A22).  The Teensy 4.0 and 4.1 do not have any DACs.
 
 Note, the audio shield uses different pins for the I2S sub-system on the Teensy 3.2, 3.5 and 3.6 micro-processors compared to the Teensy 4.0 and 4.1 microprocessors.  You want to use audio shield revision A, B, or C on the Teensy 3.2, 3.5, and 3.6 microprocessors, and you want to use audio shield revision D on the Teensy 4.0 and 4.1 microprocessors.
 
