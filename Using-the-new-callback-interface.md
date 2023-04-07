@@ -1,3 +1,9 @@
+- [Introduction](introduction)
+- [Why bother?](why-bother)
+- [Examples](examples)
+  - [I don't need that stuff, I want to do it as I'm used to](i-don't-need-that-stuff,-I-want-to-do-it-as-I'm-used-to)
+  - [Do I really need to write a callback function to do something simple as toggling a pin?](do-i-really-need-to-write-a-callback-function-to-do-something-simple-as-toggling-a-pin?)
+
 ## Introduction
 Teensyduino, starting with version 1.59, will replace the traditional function pointer interface for attaching callbacks with a more modern interface using the `inplace_function` facility.
 
@@ -14,7 +20,7 @@ Modern c++ approaches this well known issue by not requiring  a simple pointer t
 - Static and non static member functions
 - Lambda expressions
 
-You find more basic information here .... and here ...
+You find more basic information here [[Fun with modern cpp - Callbacks|Callbacks]] and here [[TeensyTimerTool-Callbacks|https://github.com/luni64/TeensyTimerTool/wiki/Callbacks]].
 
 
 ## Examples
