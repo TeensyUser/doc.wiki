@@ -1,8 +1,10 @@
 - [Introduction](#introduction)
 - [Why bother?](#why-bother)
 - [Examples](#examples)
-  - [I don't need that stuff, I want to do it as I'm used to](#i-don't-need-that-stuff,-I-want-to-do-it-as-I'm-used-to)
+  - [I don't need that stuff, I want to do it as I'm used to](#i-dont-need-that-stuff-I-want-to-do-it-as-Im-used-to)
   - [Do I really need to write a callback function to do something simple as toggling a pin?](#do-i-really-need-to-write-a-callback-function-to-do-something-simple-as-toggling-a-pin)
+  - [I need to write a lot of identical callback functions. Can this be done smarter?](#i-need-to-write-a-lot-of-identical-callback-functions-can-this-be-done-smarter)
+  - [How can I use the new interface to embedd an IntervalTimer in my class](#How-can-I-use-the-new-interface-to-embedd-an-IntervalTimer-in-my-class)
 
 ## Introduction
 Teensyduino, starting with version 1.59, will replace the traditional function pointer interface for attaching callbacks with a more modern interface using the `inplace_function` facility.
