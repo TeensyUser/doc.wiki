@@ -146,6 +146,7 @@
     <li>[[GCC]]</li></li>
     <li>[[Hooking into Yield]]</li> 
     <li>[[How To - stdio (printf - scanf - stdout)]]/>
+    <li>[[Using the new Callback Interface]]</li>
     <li>[[Using the on-chip NVRAM | NVRAM-usage-on-T_3.x-and-T_4.x-and-MicroMod]]</li>
     <li>[[Using the cycle counter]]</li>  
   </ul>
