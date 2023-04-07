@@ -1,10 +1,15 @@
 - [Introduction](#introduction)
 - [Why bother?](#why-bother)
-- [Examples](#examples)
+- [FAQ and Examples](#faq-and-examples)
   - [I don't need that stuff, I want to do it as I'm used to](#i-dont-need-that-stuff-I-want-to-do-it-as-Im-used-to)
   - [Do I really need to write a callback function to do something simple as toggling a pin?](#do-i-really-need-to-write-a-callback-function-to-do-something-simple-as-toggling-a-pin)
   - [I need to write a lot of identical callback functions. Can this be done smarter?](#i-need-to-write-a-lot-of-identical-callback-functions-can-this-be-done-smarter)
-  - [How can I use the new interface to embedd an IntervalTimer in my class](#How-can-I-use-the-new-interface-to-embedd-an-IntervalTimer-in-my-class)
+  - [How can I use the New Interface to Embedd an IntervalTimer in my Class](#How-can-I-use-the-new-interface-to-embedd-an-IntervalTimer-in-my-class)
+  - [What else can I attach as callback?](#what-else-can-i-attach-as-callback)
+    - [Functors](#functors)
+    - [Non Static Member Functions](#non-static-member-functions)
+
+
 
 ## Introduction
 Teensyduino, starting with version 1.59, will replace the traditional function pointer interface for attaching callbacks with a more modern interface using the `inplace_function` facility.
@@ -25,7 +30,7 @@ Modern c++ approaches this well known issue by not requiring  a simple pointer t
 You find more basic information here [[Fun with modern cpp - Callbacks|Callbacks]] and here [[TeensyTimerTool-Callbacks|https://github.com/luni64/TeensyTimerTool/wiki/Callbacks]].
 
 
-## Examples
+## FAQ and Examples
 The following chapters show some use cases and worked out examples.
 
 ### I don't need that stuff, I want to do it as I'm used to
@@ -131,7 +136,7 @@ void someUnknownName()
 ```
 and returns the address of it.
 
-## How can I use the new interface to embedd an IntervalTimer in my class
+## How can I use the new interface to embedd an IntervalTimer in my class?
 
 Using the traditional method of attaching callbacks this task used to be involved and ugly. With the new interface it gets very simple. Assume we want to do a frequency generator which generates a simple square signal on a pin.
 
@@ -185,5 +190,123 @@ void someFunction()
 }
 ```
 and attaches it to the IntervalTimer. Whenever the callback is invoked it calls the `onTimer()` function of the captured address.
+
+## What else can I attach as callback?
+
+### Functors
+
+Functors are classes with an overridden function call operator. Before lambda expressions where available functors where often used to generate functions with state. Let's have a look at an example how to use functors in the context of the new callback system.
+
+```c++
+// Functor, i.e. class with overridden operator()
+// Generates pulses with configurable output pin and duration
+class PulseGenerator
+{
+ public:
+    PulseGenerator(uint8_t _pin, unsigned _duration)
+    {
+        pin      = _pin;
+        duration = _duration;
+        pinMode(pin, OUTPUT);
+    }
+
+    void operator()(void) // this will be called by our timer
+    {
+        digitalWriteFast(pin, HIGH);
+        delayMicroseconds(duration); // for the sake of simplicity, avoid in real code
+        digitalWriteFast(pin, LOW);
+    }
+
+ protected:
+    uint8_t pin;
+    unsigned duration;
+};
+
+//--------------------------------------------------------------
+// User code
+
+PulseGenerator g1(0, 100); // generates 100µs pulses on pin 0;
+IntervalTimer timer;
+
+void setup()
+{
+    timer.begin(generator, 10'000); //we can directly attach the functor, timer will call its operator()
+}
+
+
+void loop()
+{
+}
+```
+
+The IntervalTimer directly accepts functors and uses its operator() as callback. The example generates a 100µs pulse on pin 0 every 10ms.
+
+### Non-Static Member Functions
+
+The interface also accepts static and nonstatic member functions. Static member functions can be used in the same way as free functions as shown in the first example. The syntax for non static member functions is a bit arkward but it works.
+
+```c++
+class TestClass
+{
+ public:
+    TestClass(const char* _id)
+    {
+        strlcpy(id, _id, 8);
+    }
+
+    void doSomething()
+    {
+        Serial.print(id);
+        Serial.println(" called");
+    }
+
+    protected:
+       char id[8];
+};
+
+//--------------------------------------------------------------
+// User code
+
+TestClass m1("first"), m2("second");
+
+IntervalTimer t1, t2;
+
+void setup()
+{
+    t1.begin(std::bind(&TestClass::doSomething, m1), 100'000); // calls the doSomething member of m1 every 100ms
+    t2.begin(std::bind(&TestClass::doSomething, m2), 250'000); // calls the doSomething member of m1 every 250ms
+}
+
+
+void loop()
+{
+}
+```
+
+However, since using a lambda expression is much simpler one doesn't see this syntax often.
+
+```c++
+// same test class as in the last example....
+
+
+//--------------------------------------------------------------
+// User code
+
+TestClass m1("first"), m2("second");
+
+IntervalTimer t1, t2;
+
+void setup()
+{
+    t1.begin([] { m1.doSomething(); }, 100'000); // calls the doSomething member of m1 every 100ms
+    t2.begin([] { m2.doSomething(); }, 250'000); // calls the doSomething member of m1 every 250ms
+}
+
+void loop()
+{
+}
+```
+
+
 
 **To be continued ....**
