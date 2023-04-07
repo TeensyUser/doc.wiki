@@ -64,9 +64,8 @@ So, it will generate the same function as we wrote manually in the example above
 
 ### I need to write a lot of identical callback functions can this be done smarter?
 
-Lets assume you need to handle pin-interrupts for a lot of pins in a similar way. Instead of writing a dedicated callback for each and every pin you'd prefer to have one callback handling all of them.
+Lets assume you need to handle pin-interrupts for a lot of pins in a similar way. Instead of writing a dedicated callback for each and every pin you might prefer to have one callback handling all of them.
 
-Sure:
 ``` c++
 void onPinChange(int pinNr)
 {
@@ -126,7 +125,7 @@ and returns the address of it.
 
 ## How can I use the new interface to embedd an IntervalTimer in my class
 
-Using the traditional method of attaching callbacks using a function pointer this used to be involved and ugly. With the new interface this gets very simple. Assume we want to do a frequency generator which generates a simple square signal on a pin.
+Using the traditional method of attaching callbacks this task used to be involved and ugly. With the new interface it gets very simple. Assume we want to do a frequency generator which generates a simple square signal on a pin.
 
 ```c++
 class FrequencyGenerator
