@@ -1,8 +1,8 @@
-- [Introduction](introduction)
-- [Why bother?](why-bother)
-- [Examples](examples)
-  - [I don't need that stuff, I want to do it as I'm used to](i-don't-need-that-stuff,-I-want-to-do-it-as-I'm-used-to)
-  - [Do I really need to write a callback function to do something simple as toggling a pin?](do-i-really-need-to-write-a-callback-function-to-do-something-simple-as-toggling-a-pin?)
+- [Introduction](#introduction)
+- [Why bother?](#why-bother)
+- [Examples](#examples)
+  - [I don't need that stuff, I want to do it as I'm used to](#i-don't-need-that-stuff,-I-want-to-do-it-as-I'm-used-to)
+  - [Do I really need to write a callback function to do something simple as toggling a pin?](#do-i-really-need-to-write-a-callback-function-to-do-something-simple-as-toggling-a-pin)
 
 ## Introduction
 Teensyduino, starting with version 1.59, will replace the traditional function pointer interface for attaching callbacks with a more modern interface using the `inplace_function` facility.
