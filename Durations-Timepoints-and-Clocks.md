@@ -33,14 +33,14 @@ milliseconds t3 = t0 + t1;  // = 42'010 ms
 ```
 In order to make the syntax more easy to read, `std::chrono` also provides some
 predefined literals like ns, us, ms, s..., which can be used like this:
-```
+```c++
 seconds      t0 = 42s;
 milliseconds t1 = 10ms
 milliseconds t3 = t0 + t1;  // = 42'010 ms
 ```
 
 To simplify further we can let the compiler find out the correct types
-```
+```c++
 auto t0 = 42ms;
 auto t1 = 10us
 auto t3 = t0 + t1;  // = 42'010 ms
@@ -48,7 +48,7 @@ auto t3 = t0 + t1;  // = 42'010 ms
 
 The stored value, i,e. the time ticks, can be accessed by the count() member
 function.
-```
+```c++
 Serial.println(t3.count());  // prints 42010
 ```
 Of course, if we want to interpret the numeric result, we need to know that t3
