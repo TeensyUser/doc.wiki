@@ -200,7 +200,7 @@ Since version 1.52 Teensyduino supports one or two additional virtual USB serial
 
 This is especially useful for debugging or logging if you have an application which already uses the normal serial port for communication with the Teensy.
 
-To use it you need to compile your sketch with USB option `Dual Serial` or `Tripple Serial`. This gives your sketch access to the new serial classes `SerialUSB1` and `SerialUSB2`.
+To use it you need to compile your sketch with USB option `Dual Serial` or `Triple Serial`. This gives your sketch access to the new serial classes `SerialUSB1` and `SerialUSB2`.
 
 Here an example which waits for commands on the standard serial port. If it receives a '+' it switches the on board LED on, if it receives a '-' it switches it off. Other characters are ignored.
 
