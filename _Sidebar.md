@@ -109,6 +109,7 @@
 <details>
   <summary>Debugging</summary>
   <ul>
+     <li> [[Teensy 4.x factory reset]]</li>
      <li> [[Debugging with an LA]]</li>
      <li> [[The Watchdog timer]]</li>
      <li> [[The fault handler on Teensy 4]]</li>
