@@ -1,0 +1,1 @@
+Paul's description of the "15 sec restore" procedure can be found [<here>](https://forum.pjrc.com/index.php?threads/new-teensy-4-0-suddenly-not-recognized.74957/post-342739)
