@@ -1,5 +1,5 @@
 Teensyduino provides the Arduino delay functions `delay(uint32_t ms)`, 
-`delayMicrosecons(uint32_t mus)`. Additionally, you can use
+`delayMicroseconds(uint32_t mus)`. Additionally, you can use
 `delayNanoseconds(uint32_t ns)`. All those functions block the execution of
 the sketch for the specified period.
 
