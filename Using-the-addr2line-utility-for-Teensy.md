@@ -2,4 +2,4 @@ Using **CrashReport()** in your sketch will print an address indicating where a 
 
 Detailed instructions and location of **addr2line** for Arduino IDE 2.3.x: https://forum.pjrc.com/index.php?threads/teensy-4-arduino-2-0-3-addr2line-tutorial.71838/post-318350
 
-Location of addr2line for Arduino IDE 1.8.x: https://forum.pjrc.com/index.php?threads/micromod-beta-testing.66771/post-328201
+Location of addr2line for Arduino IDE 1.8.x: https://forum.pjrc.com/index.php?threads/micromod-beta-testing.66771/post-328196
