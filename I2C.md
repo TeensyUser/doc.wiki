@@ -28,8 +28,7 @@
 - One resistor goes between the **SCL** pin and 3.3v power in parallel to the data connection(s).
 - On I2C buses that support 5 volts, a common value for the pull-up resistors is 4.7K ohms.  On I2C buses that are 3.3 volts only, a common value for the pull-up resistors is 2.2K ohms.  However, complex I2C buses can need different values for the resistors.
 - Many I2C devices provide their own pull-up resistors.
-- You can have multiple pull-up resistors on the I2C bus, and generally they will work together.  However, having multiple pull-up resistors can mean the devices might not be able to handle faster I2C bus speeds.
-- If you have multiple pull-up resistors on an I2C bus, it is similar to having a single resistor of the sum of each of the resistors on the bus.
+- You can have multiple pull-up resistors on the I2C bus, and generally they will work together. If you have multiple pull-up resistors on an I2C bus, it is similar to having a single resistor with a value of the inverse of the sum of each of the resistors on the bus (same calculation as resistors in parallel)
 - In some cases, the combined pull-up resistors may prevent you from achieving higher speeds, and you may need to remove the pull-up resistors from a board.  If you have a choice of boards, it may be useful to use boards with removable pull-up resistors.
 - If no devices have pull-up resistors, I2C requests may hang.
 - Most newer Adafruit and Sparkfun I2C devices provide their own pull-up resistors.
@@ -48,7 +47,7 @@ Therefore the I2C specification gives maximum values for the pull-up resistors a
  ![The minimum values are defined in function of the bus voltage, and should limit the current through the drivers.](https://user-images.githubusercontent.com/2457514/77649626-734f1300-6f6a-11ea-8f27-ca5e7f6b9edb.png)
 - The Adafruit Teensy -> feather adapter does **not** provide pull-up resistors.
 - [NXP I2C Specification](https://www.nxp.com/docs/en/user-guide/UM10204.pdf)
-
+- [TI I2C Pull Up I2C Bus Pullup Resistor Calculation Application Report](https://www.ti.com/lit/an/slva689/slva689.pdf)
 ## Multiple I2C ports
 - Most Teensys have more than one I2C bus.
 - Some Teensys can use alternate pins for some of the I2C pins.  See the *Wire.h* or *i2c_t3.h* documentation for more details.
